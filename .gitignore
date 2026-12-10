@@ -1,0 +1,9 @@
+.venv/
+data/
+staticfiles/
+.env
+*.pyc
+__pycache__/
+build/
+references/
+.coverage

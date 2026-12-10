@@ -1,0 +1,1162 @@
+{
+  "catalog_date": "2026-12-10",
+  "purpose": "Catálogo de demostración con pagos exclusivamente simulados.",
+  "pricing_notice": "Precios, costos, tallas y disponibilidad son fixtures de prueba editables; no son cotizaciones ni inventario real.",
+  "source_notice": "Las páginas enlazadas identifican modelos y fotografías. No se afirma relación comercial, autorización de reventa, licencia de marca ni afiliación del proveedor con esta tienda.",
+  "products": [
+    {
+      "slug": "nike-mercurial-cr7-savage-beauty",
+      "source_product_title": "Nike Mercurial Superfly IV AG CR7 - Elite Savage Beauty",
+      "source_product_id": 15528582840707,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-cr7-savage-beauty-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "85566d2f73335674042b1f90fd7a52a60ae042eb5c76abb234f564c5d1ca687b",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Superfly_IV_AG_ELITE_CR7_Savage_Beauty.jpg?v=1778200297",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Superfly_IV_AG_ELITE_CR7_Savage_Beauty.jpg?v=1778200297&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-savage-beauty-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a0c3880bc1f7f73a8fe6c9b5e71326bcf27ea0dbf5d54ae8708d4e88799843b0",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/81D0EDB7-E988-49D4-BFED-C89806947EEF.png?v=1765502427",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/81D0EDB7-E988-49D4-BFED-C89806947EEF.png?v=1765502427&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-savage-beauty-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "4175701f217619387666d49c2d78fe434264b5dc6be2be609b768dce9aaf7b64",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9DD7438C-781E-462F-ABBB-2E5C0DD2D121.png?v=1765502426",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9DD7438C-781E-462F-ABBB-2E5C0DD2D121.png?v=1765502426&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-cr7-natural-diamond",
+      "source_product_title": "Nike Mercurial Superfly IV AG CR7 - Elite Chapter 2 Natural Diamond - Deep Royal Blue/Metallic Silver/Black",
+      "source_product_id": 16303337046403,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-cr7-natural-diamond-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "4aff47c7713da916ab0c8a33b3a6d65b19e119366bdd764659e25e9db5bd7b9b",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/E546FC15-5870-427C-85C9-6326F95B7129.jpg?v=1788879402",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/E546FC15-5870-427C-85C9-6326F95B7129.jpg?v=1788879402&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-natural-diamond-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "f9bf2223ef77b3a03c806db848ae338f38569d0d0757ea324ea9fbede37f708d",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/6139AC0E-1BD4-4D97-ABF8-DD9F030E3E33.png?v=1788880661",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/6139AC0E-1BD4-4D97-ABF8-DD9F030E3E33.png?v=1788880661&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-natural-diamond-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "2007b113a165534438717e15fa6870d428c559312ac8075395253f3ff1c19394",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/D4CB4949-64C5-40EB-8306-BDC48799647F.png?v=1788880661",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/D4CB4949-64C5-40EB-8306-BDC48799647F.png?v=1788880661&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-cr7-discovery",
+      "source_product_title": "Nike Mercurial Superfly V CR7 FG - Elite Chapter 3: Discovery - Seaweed/Hasta/White/Volt",
+      "source_product_id": 8072334573878,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-cr7-discovery-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "f1b939e237ed9543e20ea497b3e639c4f771ef84f8666955532176622e9f9390",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Superfly_V_FG_CR7_Seaweed_Volt.webp?v=1760782103",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Superfly_V_FG_CR7_Seaweed_Volt.webp?v=1760782103&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-discovery-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "4c0efcf80bc6f769d42220d97aa6b75a793e79c22c71ecdbca814f43fd16a5cc",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_d00dc17e-488a-465e-8da7-2ab994807a0a.webp?v=1672924832",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_d00dc17e-488a-465e-8da7-2ab994807a0a.webp?v=1672924832&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-discovery-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "cbca778ece20cea8ecd9f21a6b82df47f2052cd484f5e294bfad007d842b75ed",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_b068d018-0bc8-4752-be61-ce4daa954fcc.webp?v=1672924835",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_b068d018-0bc8-4752-be61-ce4daa954fcc.webp?v=1672924835&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-cr7-forged-for-greatness",
+      "source_product_title": "Nike Mercurial Superfly V FG CR7 - Elite Chapter 4 Forged For Greatness - Cool Grey/Orange",
+      "source_product_id": 15365146608003,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-cr7-forged-for-greatness-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "d13c2d178001929344f6175420579c3d2bb22574c2736a1659d1dc3c8b847343",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/319D4798-5A6B-4605-BD24-08E3C9ED225D.jpg?v=1757784426",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/319D4798-5A6B-4605-BD24-08E3C9ED225D.jpg?v=1757784426&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-forged-for-greatness-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "7cec46e7771958d1a5dd1ee2fdb9a7cbf9ee1cb0814e1a5aa4453ba78fb0b76c",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C4759809-278E-4213-A118-A8DD1B7CE1CF.jpg?v=1792537699",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C4759809-278E-4213-A118-A8DD1B7CE1CF.jpg?v=1792537699&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-forged-for-greatness-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "43f426fa485793db975ce42be63f10a6524c9893274dfa5030981a600e8882a9",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5BF72159-8980-488E-8CF2-843CBD661790.jpg?v=1792040399",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5BF72159-8980-488E-8CF2-843CBD661790.jpg?v=1792040399&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-cr7-born-leader",
+      "source_product_title": "Nike Mercurial Superfly 6 CR7 FG - Elite Chapter 6 Born Leader - Clear Jade/Vivid Gold/Black",
+      "source_product_id": 15877150605699,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-cr7-born-leader-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ccc5cb667efcbc62ff9ded2ad42d787271abe880599a6084164265ec957971fd",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Superfly_VI_FG_Elite_CR7_Chapter_6_Born_Leader_-_Clear_Jade_Vivid_Gold_Black.jpg?v=1778154850",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Superfly_VI_FG_Elite_CR7_Chapter_6_Born_Leader_-_Clear_Jade_Vivid_Gold_Black.jpg?v=1778154850&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-born-leader-2.jpg",
+          "width": 1080,
+          "height": 1080,
+          "format": "JPEG",
+          "sha256": "2f82f995b005b4fdfd36cc8f5b65909beaf8c5d9f35301061bb33a1d2d4bd94f",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/4C4C26FB-B6CF-406D-AB8C-CF0CCBD559CC.png?v=1775155067",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/4C4C26FB-B6CF-406D-AB8C-CF0CCBD559CC.png?v=1775155067&width=1400"
+        },
+        {
+          "file": "nike-mercurial-cr7-born-leader-3.jpg",
+          "width": 1080,
+          "height": 1080,
+          "format": "JPEG",
+          "sha256": "1a711e6536ebb6b0a34afd66d9906502b4a64124befa7ab9276c9b839ff0b739",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1C6D07FD-1548-4902-BFC6-BF50303194D5.png?v=1775155067",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1C6D07FD-1548-4902-BFC6-BF50303194D5.png?v=1775155067&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-neymar-written-in-the-stars",
+      "source_product_title": "Nike Mercurial Superfly V NJR FG - Elite Written in the Stars - Blue Orbit/White/Armory Navy",
+      "source_product_id": 15471219900803,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-neymar-written-in-the-stars-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "832d6f925e49fd2dfb9d140c396c668b3c905bff9d92525ec3c22d73f16befed",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/299A9A0B-AaNike_Mercurial_Superfly_V_FG_Elite_NJR_Written_in_the_Stars_-_Blue_Orbit_White_Armory_Navy_0C6-4018-9D63-AD6A6D61D680.jpg?v=1777229909",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/299A9A0B-AaNike_Mercurial_Superfly_V_FG_Elite_NJR_Written_in_the_Stars_-_Blue_Orbit_White_Armory_Navy_0C6-4018-9D63-AD6A6D61D680.jpg?v=1777229909&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-written-in-the-stars-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "8989b341203be67a11e25e95e46616908a1a2e15094f8aff74d8afd1d8e512a7",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/0DA1EA6A-0722-4A6E-8857-933F07F8073E.png?v=1763038600",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/0DA1EA6A-0722-4A6E-8857-933F07F8073E.png?v=1763038600&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-written-in-the-stars-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a236c25a064dad2f3a9943f308173800a12d95fff24ac332a97a387893ed25a5",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/3D46EB62-2582-44EC-A147-3696F2823C77.png?v=1763038600",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/3D46EB62-2582-44EC-A147-3696F2823C77.png?v=1763038600&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-neymar-puro-fenomeno",
+      "source_product_title": "Nike Mercurial Vapor XI NJR FG - Elite Puro Fenomeno - Racer Blue/Black/Chrome",
+      "source_product_id": 9500571173174,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-neymar-puro-fenomeno-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "bc9fb758a81f18a4d0a4a99a7e3665fbf63f1f63468525f1adf453a35763e9fa",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Vapor_XI_FG_NJR_Puro_Fenomeno_-_Racer_Blue_Black_Chrome.jpg?v=1778289321",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Nike_Mercurial_Vapor_XI_FG_NJR_Puro_Fenomeno_-_Racer_Blue_Black_Chrome.jpg?v=1778289321&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-puro-fenomeno-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "c48fc17f072f292217ff59c5200f3dfaa81d1607f9996660ee03a290a76a1337",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1566807D-120B-443D-A7E2-6494F57264A4.jpg?v=1774372929",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1566807D-120B-443D-A7E2-6494F57264A4.jpg?v=1774372929&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-puro-fenomeno-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "67b13fefdcd0a437ce98b5cb2065e89725d5e47402945ee90f9af06de44d7d2d",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/05B2AA06-693B-490E-9FF9-28A58783AADF.jpg?v=1774372929",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/05B2AA06-693B-490E-9FF9-28A58783AADF.jpg?v=1774372929&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-neymar-meu-jogo",
+      "source_product_title": "Nike Mercurial Vapor 12 FG NJR - Elite Meu Jogo - Amarillo/White/Black",
+      "source_product_id": 15174804767107,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-neymar-meu-jogo-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "64edad0d8b7fcd67e7e0a413cedc10e25d6536aa3a3ba633184fe48a89d771e1",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/B64E6D45-D73A-4E89-85B0-B53539D8418F.jpg?v=1778284270",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/B64E6D45-D73A-4E89-85B0-B53539D8418F.jpg?v=1778284270&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-meu-jogo-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "4391230b720006a2ff5dc28f42613623eddc63e1347d054f3a4a97bfa377c293",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/A9196C15-C34F-412F-AB4B-FB181F88C5DE.jpg?v=1744274994",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/A9196C15-C34F-412F-AB4B-FB181F88C5DE.jpg?v=1744274994&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-meu-jogo-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0824b4787831199f2e6d3d3f16cadbf53c9f0a54f92fddedf027c21424aee7d6",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/45BBD4BD-1E52-4349-A04F-3B8B054768D2.jpg?v=1744274995",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/45BBD4BD-1E52-4349-A04F-3B8B054768D2.jpg?v=1744274995&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-neymar-silencio",
+      "source_product_title": "Nike Mercurial Vapor 12 FG NJR - Elite Silêncio - White/Challenge Red/Black",
+      "source_product_id": 8072301740342,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-neymar-silencio-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "9aa45671a75182195c32a6c583c777ebe79651fb4e81b74b79126132efb349db",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Vapor_12_FG_NJR_Sil_ncio_-_White_Challenge_Red_Black.webp?v=1760574428",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Vapor_12_FG_NJR_Sil_ncio_-_White_Challenge_Red_Black.webp?v=1760574428&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-silencio-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "8890f5063b20ec39c717d88295163b36972fc145919ddb2f84214f8d4368c6b1",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_3feb2ab0-3dcc-4568-8033-9604651e08a2.webp?v=1672922800",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_3feb2ab0-3dcc-4568-8033-9604651e08a2.webp?v=1672922800&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-silencio-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ca7639efe85f549696e90c3b5542cdec065ab64d4e03117a79723d740f6f1a44",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_43c9440b-eac4-48a8-98eb-88265302afa9.webp?v=1672922803",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_43c9440b-eac4-48a8-98eb-88265302afa9.webp?v=1672922803&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "nike-mercurial-neymar-jogo-prismatico",
+      "source_product_title": "Nike Mercurial Vapor 13 FG NJR - Elite Jogo Prismatico - White/Black/Racer Blue/Volt",
+      "source_product_id": 8072314880310,
+      "reference_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "nike-mercurial-neymar-jogo-prismatico-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "231c3b27f9036c35d23e16a47484c27d28f3112a567e4aba503baf123cb09c4f",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Vapor_13_FG_NJR_NJR_Jogo_Prismatico_-_White_Black_Racer_Blue_Volt.webp?v=1760636082",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Nike_Mercurial_Vapor_13_FG_NJR_NJR_Jogo_Prismatico_-_White_Black_Racer_Blue_Volt.webp?v=1760636082&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-jogo-prismatico-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "82f5d467272dc4fef33665955ad33e760677e2bdc777d31a7656f1d8784b37e7",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f74a9c47-7b51-417a-8080-a9c8a8247a60.webp?v=1672923520",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f74a9c47-7b51-417a-8080-a9c8a8247a60.webp?v=1672923520&width=1400"
+        },
+        {
+          "file": "nike-mercurial-neymar-jogo-prismatico-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0e371a93221f2eac821da180e4c6b2de8827e0f78dd8ba768b823f7ce377de80",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_149a812e-d8d7-4d5b-a3b8-263505018b89.webp?v=1672923522",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_149a812e-d8d7-4d5b-a3b8-263505018b89.webp?v=1672923522&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-17-1-dust-storm",
+      "source_product_title": "Adidas Nemeziz 17.1 FG - Elite Dust Storm - White/Solar Yellow/Core Black",
+      "source_product_id": 9578751033654,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-17-1-dust-storm-1.jpg",
+          "width": 1193,
+          "height": 603,
+          "format": "JPEG",
+          "sha256": "8025887c60e847ca9e94983531c12ab8ab3b97b8d9f7f7cc36ac69b94bdbdb58",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/adidas_Nemeziz_17.1_FG_Dust_Storm_-_Footwear_White_Solar_Yellow_Core_Black.jpg?v=1761569861",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/adidas_Nemeziz_17.1_FG_Dust_Storm_-_Footwear_White_Solar_Yellow_Core_Black.jpg?v=1761569861&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-17-1-dust-storm-2.jpg",
+          "width": 1455,
+          "height": 825,
+          "format": "JPEG",
+          "sha256": "4f03f9644c272a69dfe2d14547b4d533bf2d1e61482f32389c78668fbaa255a9",
+          "source_url": "https://www.soccerbible.com/media/52073/nemeziz-17-1-5.jpg",
+          "delivery_url": "https://www.soccerbible.com/media/52073/nemeziz-17-1-5.jpg",
+          "reference_page": "https://www.soccerbible.com/performance/football-boots/2017/05/adidas-nemeziz-171-whitesolar-yellowblack/"
+        },
+        {
+          "file": "adidas-nemeziz-17-1-dust-storm-3.jpg",
+          "width": 1455,
+          "height": 825,
+          "format": "JPEG",
+          "sha256": "b6c49bec4ea70cbc07bae05140eecf2be715c29bc7cbe0e8e0d27597bc2ad552",
+          "source_url": "https://www.soccerbible.com/media/52076/nemeziz-17-1-8.jpg",
+          "delivery_url": "https://www.soccerbible.com/media/52076/nemeziz-17-1-8.jpg",
+          "reference_page": "https://www.soccerbible.com/performance/football-boots/2017/05/adidas-nemeziz-171-whitesolar-yellowblack/"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-17-plus-dust-storm",
+      "source_product_title": "Adidas Nemeziz 17+ 360 Agility FG - Elite Dust Storm - White/Solar Yellow/Core Black",
+      "source_product_id": 15471219081603,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-17-plus-dust-storm-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "3ee9a3c003a9b5a399491f110a6faf10b78eb5b99d330ffbe798e96f3ad9d3a0",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz_17_FG_Elite_Dust_Storm_-_Footwear_White_Solar_Yellow_Core_Black.jpg?v=1777230119",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz_17_FG_Elite_Dust_Storm_-_Footwear_White_Solar_Yellow_Core_Black.jpg?v=1777230119&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-17-plus-dust-storm-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "fb037e81cd8baeb0673fd01729c7cf865c411a243c22e23c10ba4a88fec9931a",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/08DE38EC-D285-44E3-A66E-66776226EF4A.png?v=1763038307",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/08DE38EC-D285-44E3-A66E-66776226EF4A.png?v=1763038307&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-17-plus-dust-storm-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "c96f7eaab9392fefae40f35a237eb225ca413806f324d535b7c9c41a20088de6",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/767D2ACD-56FB-46C8-BC7C-CDE134985312.png?v=1763038306",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/767D2ACD-56FB-46C8-BC7C-CDE134985312.png?v=1763038306&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-messi-17-1-cold-blooded",
+      "source_product_title": "Adidas Nemeziz Messi 17.1 FG - Elite Cold Blooded - Grey/White/Core Black",
+      "source_product_id": 16303195619715,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-messi-17-1-cold-blooded-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "7d34e307c73c7e4e57cbe199aaf223112a148f44bcf87640ef2e1e07b72b43ea",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/B661C639-0CC9-4AE2-88F0-B2E1617D585F.jpg?v=1788879336",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/B661C639-0CC9-4AE2-88F0-B2E1617D585F.jpg?v=1788879336&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-messi-17-1-cold-blooded-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "e0a61445be41be053989bc0a22656e8a935df1d2bb4192f0dff12c221606833e",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/7B2DE956-7306-4E2F-9F72-AACCB6231D01.png?v=1788880659",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/7B2DE956-7306-4E2F-9F72-AACCB6231D01.png?v=1788880659&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-messi-17-1-cold-blooded-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "1196ce044f81f9731177d90bb7a37965d13d297a518a88855e215fb33fb97fcd",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5F78D1C4-865D-4DF8-B88B-A719C4970C7E.png?v=1788880659",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5F78D1C4-865D-4DF8-B88B-A719C4970C7E.png?v=1788880659&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-18-1-energy-mode",
+      "source_product_title": "Adidas Nemeziz 18.1 FG - Elite Energy Mode - Zest/Core Black/Solar Red",
+      "source_product_id": 16229607244163,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-18-1-energy-mode-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "2eaae48a275c19089a53b69fb0ac515659e1ed46b09caafeaf55e1e949ee0f7c",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/EB2A3C60-F7BF-419D-93A1-9C4ACE1C37AB.jpg?v=1785863441",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/EB2A3C60-F7BF-419D-93A1-9C4ACE1C37AB.jpg?v=1785863441&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-18-1-energy-mode-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ad159396bb3625746940b9eaba2bb82db3a18c9390512a2279e6053a2cbc6906",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/958C6504-C4B1-4760-8BB6-50917E473259.png?v=1785863515",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/958C6504-C4B1-4760-8BB6-50917E473259.png?v=1785863515&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-18-1-energy-mode-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "2110d25ae27778d1669ef5bf39baff379cb210844a3122de186cea5bbdfac65e",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9A93136C-E777-4323-96F8-29839B27B6FA.png?v=1785863515",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9A93136C-E777-4323-96F8-29839B27B6FA.png?v=1785863515&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-18-plus-team-mode",
+      "source_product_title": "Adidas Nemeziz 18+ FG - Elite Team Mode - Blue/White",
+      "source_product_id": 8377453510966,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-18-plus-team-mode-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "b2e580f41b3076e9e0fcdda7555abf4bef6fd6c65c8f3cfbd0ed5fb593216c45",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz_18_FG_Team_Mode_-_Blue_Footwear_White.jpg?v=1760988113",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz_18_FG_Team_Mode_-_Blue_Footwear_White.jpg?v=1760988113&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-18-plus-team-mode-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0726514d171233bfed633867d530802e00553d60f0f7799340659a90787f5d43",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_c03a0bbc-5f30-4fd1-bf82-ae45ec4c445d.jpg?v=1684946146",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_c03a0bbc-5f30-4fd1-bf82-ae45ec4c445d.jpg?v=1684946146&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-18-plus-team-mode-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "28265b3c501ed0473a442dda07059d7552c33dbe772ea10ff0d23091cfc80c9a",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_721def8f-4c78-4821-8871-0ff04882e531.jpg?v=1684946146",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_721def8f-4c78-4821-8871-0ff04882e531.jpg?v=1684946146&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-19-1-hard-wired",
+      "source_product_title": "Adidas Nemeziz 19.1 FG - Elite Hard Wired - Shock Pink/Core Black",
+      "source_product_id": 8072341553462,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-19-1-hard-wired-1.png",
+          "width": 1400,
+          "height": 1400,
+          "format": "PNG",
+          "sha256": "5cc2a85de4f4ac5b87336e34859b0b00fc452b36207943aec3533f796b88043d",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19.1_FG_Hard_Wired_-_Shock_Pink_Core_Black.webp?v=1760869389",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19.1_FG_Hard_Wired_-_Shock_Pink_Core_Black.webp?v=1760869389&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-1-hard-wired-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "26df28ee8d8def1040209966160a5396f2940339640ba35a1b8423f8966e539d",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_bf0f69b0-0116-4cd2-97df-8812eecc64a1.webp?v=1672925326",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_bf0f69b0-0116-4cd2-97df-8812eecc64a1.webp?v=1672925326&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-1-hard-wired-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "f1e4818da6a1ff8bd72fc8d16032cfd0c646417bf065bca28af0a09113b1fb28",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f960f88a-cc5c-4438-81c3-38762eaff979.webp?v=1672925329",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f960f88a-cc5c-4438-81c3-38762eaff979.webp?v=1672925329&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-19-plus-mutator",
+      "source_product_title": "Adidas Nemeziz 19+ FG - Elite Mutator - White/Royal Blue",
+      "source_product_id": 8072322908470,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-19-plus-mutator-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "51f3ddd1df80c2f94c41082edb310b9f473313876b2ba75abc1019edc3ae2a00",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19_FG_Mutator_-_Footwear_White_Royal_Blue.webp?v=1760657179",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19_FG_Mutator_-_Footwear_White_Royal_Blue.webp?v=1760657179&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-plus-mutator-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "f5bcead9310361dc6b030684980f295491373f33ced47ddf524e29ab92bf5105",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_98891697-ced3-4ff8-b378-a7e38bad92a3.webp?v=1672923921",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_98891697-ced3-4ff8-b378-a7e38bad92a3.webp?v=1672923921&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-plus-mutator-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "dbf081adc88894a090df699066eb3ca79f52d51b5492837cb74dc8f1bc5e484c",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_30190ce9-be42-4c06-88b0-307091c56e14.webp?v=1672923924",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_30190ce9-be42-4c06-88b0-307091c56e14.webp?v=1672923924&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-19-1-mutator",
+      "source_product_title": "Adidas Nemeziz 19.1 FG - Elite Mutator - White/Royal Blue",
+      "source_product_id": 8107856265526,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-19-1-mutator-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "6062d339c770bf094d3a43749c7115f30098ef46131553e21fd13cc2f88c608f",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19.1_FG_Mutator_-_Footwear_White_Royal_Blue.jpg?v=1760934820",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_19.1_FG_Mutator_-_Footwear_White_Royal_Blue.jpg?v=1760934820&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-1-mutator-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "b5c54028cce41fc7f5436c6db300a3be4e31a5388844503432e3161bf92ddaeb",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_752a0efb-6e65-43d4-8f2d-97391d28d82e.jpg?v=1676061362",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_752a0efb-6e65-43d4-8f2d-97391d28d82e.jpg?v=1676061362&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-19-1-mutator-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a833771ee0840bdea8724efcbc24321a61778a9fd7a006d08b12966576bc7504",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_d32b5e41-4ad6-4968-90b1-e37809e52d91.jpg?v=1676072754",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_d32b5e41-4ad6-4968-90b1-e37809e52d91.jpg?v=1676072754&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-plus-precision-to-blur",
+      "source_product_title": "Adidas Nemeziz + FG - Elite Precision To Blur - Energy Ink/Signal Pink/Signal Green",
+      "source_product_id": 8168396882230,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-plus-precision-to-blur-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a4bf889d67739fd3c1dda55c1913b927415181d309cf3f653775e606bea05f9c",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_FG_Precision_To_Blur_-_Energy_Ink_Signal_Pink_Signal_Green.jpg?v=1760959096",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/Adidas_Nemeziz_FG_Precision_To_Blur_-_Energy_Ink_Signal_Pink_Signal_Green.jpg?v=1760959096&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-plus-precision-to-blur-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "dbaec7f1d0937d8ef37b6563089e28504756b1947a1b85f20782a387661d4b78",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_1b972677-7a3b-4f00-8568-9c0972de3837.jpg?v=1683009695",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_1b972677-7a3b-4f00-8568-9c0972de3837.jpg?v=1683009695&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-plus-precision-to-blur-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "7d0faa977e6787eca8664466faaa0ff6c197f8ecd576032d53700d83a7ea4072",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f9a61441-eec5-4022-a64b-a23c0d8da819.jpg?v=1683009695",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/products/image_f9a61441-eec5-4022-a64b-a23c0d8da819.jpg?v=1683009695&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "adidas-nemeziz-1-superlative",
+      "source_product_title": "Adidas Nemeziz.1 FG - Elite Superlative - Royal Blue/White/Solar Yellow",
+      "source_product_id": 9543417790774,
+      "reference_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "adidas-nemeziz-1-superlative-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "30a4c7a6ba6d0b0f25db1c08833b81e29c8f6d0a46337a0eada96e14491418c9",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz.1_FG_Superlative_-_Royal_Blue_Footwear_White_Solar_Yellow.jpg?v=1761266664",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Adidas_Nemeziz.1_FG_Superlative_-_Royal_Blue_Footwear_White_Solar_Yellow.jpg?v=1761266664&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-1-superlative-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "d0511a8d3525e2609b024aa194b09277c0c757a651b47f0c5d29e0d4497b39d0",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5EBED081-17B6-4E99-80A3-9843A888F648.jpg?v=1721575958",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/5EBED081-17B6-4E99-80A3-9843A888F648.jpg?v=1721575958&width=1400"
+        },
+        {
+          "file": "adidas-nemeziz-1-superlative-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "fbe48bbbb89ad9fdce23495d135dffbccd4645c25f822b191ee296888ccaa7b5",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1CC7AD33-DAA4-46A6-B9A1-8BC3078CAB50.jpg?v=1721575958",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1CC7AD33-DAA4-46A6-B9A1-8BC3078CAB50.jpg?v=1721575958&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-ultra-1-2-spectra",
+      "source_product_title": "Puma Ultra 1.2 FG - Elite Spectra - PUMA White/Red Blast/Puma Silver",
+      "source_product_id": 15598809842051,
+      "reference_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-ultra-1-2-spectra-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ee261660a74456564dcebf21123ca70d0de098d4d0964960e18810901d9317b3",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_1.2_FG_Elite_Spectra_-_PUMA_White_Red_Blast_Puma_Silver.jpg?v=1778122581",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_1.2_FG_Elite_Spectra_-_PUMA_White_Red_Blast_Puma_Silver.jpg?v=1778122581&width=1400"
+        },
+        {
+          "file": "puma-ultra-1-2-spectra-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "528ac233f9c2d56b0a5eb1d8de17a97bb805ef372d21ab36eb625827ba897c1e",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9DBB046C-05B6-43E5-BBBC-7568A3FD2196.png?v=1769395079",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/9DBB046C-05B6-43E5-BBBC-7568A3FD2196.png?v=1769395079&width=1400"
+        },
+        {
+          "file": "puma-ultra-1-2-spectra-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "fb86be3be83495b2bde338f41912e97c892344659a51d771ee3dddc54a3fc309",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C4544D41-67CF-4A2A-A2F1-0D134E735424.png?v=1769395078",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C4544D41-67CF-4A2A-A2F1-0D134E735424.png?v=1769395078&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-ultra-ultimate-energy",
+      "source_product_title": "Puma Ultra Ultimate FG - Elite Energy - Luminous Pink/Ultra Blue/Yellow Alert",
+      "source_product_id": 15471489155459,
+      "reference_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-ultra-ultimate-energy-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "da49b8c79b87852369b0e673702cbdeaa135c06da714839bc052e315c181b32e",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_Ultimate_FG_Elite_Energy_-_Luminous_Pink_Ultra_Blue_Yellow_Alert.jpg?v=1778209915",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_Ultimate_FG_Elite_Energy_-_Luminous_Pink_Ultra_Blue_Yellow_Alert.jpg?v=1778209915&width=1400"
+        },
+        {
+          "file": "puma-ultra-ultimate-energy-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "2dbd29c8b383f0b0a84fda06670d0e6f12d85608b6009ec6290de05cb31dac57",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1D9F7940-D6B7-435A-94CC-85E301EDFE6B.png?v=1763045624",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1D9F7940-D6B7-435A-94CC-85E301EDFE6B.png?v=1763045624&width=1400"
+        },
+        {
+          "file": "puma-ultra-ultimate-energy-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "1f006475d70a7f49d2fdaabb24592048ceae598b0c83f7c2ede3e1c4d30b46d4",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/946E2AC0-5330-442F-A212-A8949219E308.png?v=1763045624",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/946E2AC0-5330-442F-A212-A8949219E308.png?v=1763045624&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-ultra-6-ultimate-untamed",
+      "source_product_title": "Puma Ultra 6 Ultimate FG - Elite Untamed - Ultra Blue/PUMA White/Glowing Red",
+      "source_product_id": 15528510161283,
+      "reference_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-ultra-6-ultimate-untamed-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "33c1badeb36f58a37e97654fae115b99d585153aa878e242c31739d664431d65",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_Ultimate_FG_Elite_Untamed_-_Ultra_Blue_PUMA_White_Glowing_Red.jpg?v=1778131630",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_Ultra_Ultimate_FG_Elite_Untamed_-_Ultra_Blue_PUMA_White_Glowing_Red.jpg?v=1778131630&width=1400"
+        },
+        {
+          "file": "puma-ultra-6-ultimate-untamed-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0f25677f7216d3874dcdc45a21969d06f3a74c170b66ec1293b36ef94df5673a",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/DDB24B1D-99B7-40D2-89B6-84CC1E6E09D2.png?v=1765497501",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/DDB24B1D-99B7-40D2-89B6-84CC1E6E09D2.png?v=1765497501&width=1400"
+        },
+        {
+          "file": "puma-ultra-6-ultimate-untamed-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0e106e2792ac523cb413125a0180fb7342ab0cb0cc7ed63cd945f07ef3a6f9fd",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/CDF73AB8-D4B3-4252-A246-D934A8BD1682.png?v=1765497501",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/CDF73AB8-D4B3-4252-A246-D934A8BD1682.png?v=1765497501&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-future-z-2-3-instinct",
+      "source_product_title": "Puma Future Z 2.3 FG - Instinct - Neon Citrus/Diamond Silver/PUMA Black",
+      "source_product_id": 16357725569411,
+      "reference_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-future-z-2-3-instinct-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "c318c7993087f758a0ed4e3eb288d0d2514f4f0c7f292e443a7c70dd7f35fef2",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/FEC24113-CE03-4334-AB6E-E1117A27BDBB.jpg?v=1790828732",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/FEC24113-CE03-4334-AB6E-E1117A27BDBB.jpg?v=1790828732&width=1400"
+        },
+        {
+          "file": "puma-future-z-2-3-instinct-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ba137f513ff197f573ade9952ff25f86a5fcd90bf265ca4b22b1dc3b809f84bb",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/08CD1FE8-E3BB-473C-9956-518D2F76DAB7.png?v=1790828733",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/08CD1FE8-E3BB-473C-9956-518D2F76DAB7.png?v=1790828733&width=1400"
+        },
+        {
+          "file": "puma-future-z-2-3-instinct-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "4af97008d247a672f91f7e111e228215f05af47275adc44c281ca2a6560030f3",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/E1F05FC2-1F04-413F-9321-B39E7FFF6D01.png?v=1790828733",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/E1F05FC2-1F04-413F-9321-B39E7FFF6D01.png?v=1790828733&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-future-z-1-4-fastest",
+      "source_product_title": "Puma Future Z 1.4 FG - Elite Fastest - Parisian Night/Fizzy Light/Pistachio",
+      "source_product_id": 15278357578115,
+      "reference_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-future-z-1-4-fastest-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "0dea53ef0a88c0dca2d1d2d581093f1bfc17d404ac38bfe2ef90c94f24a5f625",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/F58B2FFC-EA53-4036-87C7-E8DA868A32EB.jpg?v=1778283889",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/F58B2FFC-EA53-4036-87C7-E8DA868A32EB.jpg?v=1778283889&width=1400"
+        },
+        {
+          "file": "puma-future-z-1-4-fastest-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a62e5fb12ff5bfaa119f2ec29402f17c00656c1016d0d71481b22064c52d4543",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1C9AE420-1FED-4D95-88C0-26C586CEFC12.jpg?v=1751037074",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/1C9AE420-1FED-4D95-88C0-26C586CEFC12.jpg?v=1751037074&width=1400"
+        },
+        {
+          "file": "puma-future-z-1-4-fastest-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "06a5c785aae31290f9b8591fa8b8587c1b00e7d295141067bb10f0fa4188cb72",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/F072F303-8333-484F-8BA6-369422717F36.jpg?v=1751037073",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/F072F303-8333-484F-8BA6-369422717F36.jpg?v=1751037073&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-future-ultimate-pursuit",
+      "source_product_title": "Puma Future Ultimate FG - Elite Pursuit - Fast Yellow/PUMA Black/Electric Peppermint",
+      "source_product_id": 15278347977091,
+      "reference_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-future-ultimate-pursuit-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "9d55ebd6e548b90cc92d90a5650efaaa6a16cfcd11d0d6f45e36415afdec8d41",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/2B62F4C3-A294-427F-991A-03B02342E618.jpg?v=1778283947",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/2B62F4C3-A294-427F-991A-03B02342E618.jpg?v=1778283947&width=1400"
+        },
+        {
+          "file": "puma-future-ultimate-pursuit-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "9e702d29e4152606cf1e9c4bb8773de0c39a1893cd02fe99398ea2766279ce11",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/FDB21A74-510A-4876-924D-18CFE4827CEC.jpg?v=1751037074",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/FDB21A74-510A-4876-924D-18CFE4827CEC.jpg?v=1751037074&width=1400"
+        },
+        {
+          "file": "puma-future-ultimate-pursuit-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "ddb84fc465423ef26ea037ade2392f634e672441aaf43b21153863705389ccca",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/CF7D267D-F78B-4CEF-BA32-9810D2D95CBB.jpg?v=1751037073",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/CF7D267D-F78B-4CEF-BA32-9810D2D95CBB.jpg?v=1751037073&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-future-8-ultimate-hot-pursuit",
+      "source_product_title": "Puma Future 8 Ultimate FG - Elite Hot Pursuit - Heat Fire/PUMA Black/Ravish",
+      "source_product_id": 16037694407043,
+      "reference_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-future-8-ultimate-hot-pursuit-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a6812f8caf5c38cc653d97bb53826b1d9969bf1d38e093dfab7a84d6d3dfd9e1",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/550BB692-23D9-44BB-B250-067354263189.jpg?v=1781781682",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/550BB692-23D9-44BB-B250-067354263189.jpg?v=1781781682&width=1400"
+        },
+        {
+          "file": "puma-future-8-ultimate-hot-pursuit-2.jpg",
+          "width": 1080,
+          "height": 1080,
+          "format": "JPEG",
+          "sha256": "8afd7dc83a46253d674b2270d0cbe4b6cc3e01c8bb9288965d61f1a5bb55bb18",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/A0F27D60-B516-4E50-AC7C-8E6D5961B9C9.png?v=1781781587",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/A0F27D60-B516-4E50-AC7C-8E6D5961B9C9.png?v=1781781587&width=1400"
+        },
+        {
+          "file": "puma-future-8-ultimate-hot-pursuit-3.jpg",
+          "width": 1080,
+          "height": 1080,
+          "format": "JPEG",
+          "sha256": "961eae576528fd42e3f362869ddd4334dd3fa4e48ec404d3d195852f2e6795ba",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/BED1C53A-196A-4556-8546-6DEB8C9EDBB5.png?v=1781781587",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/BED1C53A-196A-4556-8546-6DEB8C9EDBB5.png?v=1781781587&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-king-ultimate-forever-faster",
+      "source_product_title": "Puma King Ultimate FG/AG - Elite Forever Faster - Sun Stream/PUMA Black/Sunset Glow",
+      "source_product_id": 15471003894147,
+      "reference_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-king-ultimate-forever-faster-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "1e6bbb9be18a34d214a15a8e9fe8ff7a62b431b6a3ec9816a5e9880f465d0f32",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_King_Ultimate_FG_Elite_Forever_Faster_-_Sun_Stream_PUMA_Black_Sunset_Glow_Puma_King_Ultimate_FG_Elite_Forever_Faster_-_Sun_Stream_PUMA_Black_Sunset_Glow.jpg?v=1778219068",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_King_Ultimate_FG_Elite_Forever_Faster_-_Sun_Stream_PUMA_Black_Sunset_Glow_Puma_King_Ultimate_FG_Elite_Forever_Faster_-_Sun_Stream_PUMA_Black_Sunset_Glow.jpg?v=1778219068&width=1400"
+        },
+        {
+          "file": "puma-king-ultimate-forever-faster-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "fc24f4a66aac7f77fcabe8c95e04d602408b1829fd7cc49a0b6d60af66a4bad0",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/69EE3243-0815-4ABC-91D5-E71119D508D2.png?v=1763219178",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/69EE3243-0815-4ABC-91D5-E71119D508D2.png?v=1763219178&width=1400"
+        },
+        {
+          "file": "puma-king-ultimate-forever-faster-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "87d2cdbf0a5a89877c714c30ad9139e129af3d5961db64722d78362733932036",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C5A34064-D423-46DC-B6FF-F376B4E79714.png?v=1763219178",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/C5A34064-D423-46DC-B6FF-F376B4E79714.png?v=1763219178&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-one-1-illuminate",
+      "source_product_title": "Puma One 1 IL AG - Elite Illuminate - Color Shift/Biscay Green",
+      "source_product_id": 8377525666102,
+      "reference_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-one-1-illuminate-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "9a7277939c6f7c354b5d916e11134cd7624632a4bc29a8db1fb41a4b7313eda4",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_One_1_IL_AG_Illuminate_Pack_-_Color_Shift_Biscay_Green.jpg?v=1761016276",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/Puma_One_1_IL_AG_Illuminate_Pack_-_Color_Shift_Biscay_Green.jpg?v=1761016276&width=1400"
+        },
+        {
+          "file": "puma-one-1-illuminate-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "e8f8d5a126b6d9138726e4093a6f0a0a7385a146b02e747c8b412f6292894513",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_3d0fc2e4-6e69-4642-866b-5330a2c52bb3.jpg?v=1684945008",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_3d0fc2e4-6e69-4642-866b-5330a2c52bb3.jpg?v=1684945008&width=1400"
+        },
+        {
+          "file": "puma-one-1-illuminate-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "a0e3672a4aa922e78966e623ba26326e0ba6a9ae20efc93db81284d0c4d94e9b",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_4cf72863-dc49-4196-9795-3212ea4922b5.jpg?v=1684947235",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/image_4cf72863-dc49-4196-9795-3212ea4922b5.jpg?v=1684947235&width=1400"
+        }
+      ]
+    },
+    {
+      "slug": "puma-evospeed-1-4-electric-blue",
+      "source_product_title": "Puma EvoSpeed 1.4 FG - Elite Electric Blue Lemonade/White/Orange Clown Fish",
+      "source_product_id": 15222108029315,
+      "reference_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+      "downloaded_on": "2026-12-10",
+      "source_is_supplier_contract": false,
+      "images": [
+        {
+          "file": "puma-evospeed-1-4-electric-blue-1.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "dbf39762436746cefb9fc4573329c7ad04135524da6feec8209943b24edd2637",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/BCA1F47F-2A1A-4E5C-8971-C9FD01DFCAF4.jpg?v=1778284091",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/BCA1F47F-2A1A-4E5C-8971-C9FD01DFCAF4.jpg?v=1778284091&width=1400"
+        },
+        {
+          "file": "puma-evospeed-1-4-electric-blue-2.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "d89f4606c38f2d5eeaad5b8682c269dfb192c00bfbf6ce3ae72b5efaa4b4420f",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/96456904-E32B-4F2F-A110-A4A89C1D2B91.jpg?v=1747561799",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/96456904-E32B-4F2F-A110-A4A89C1D2B91.jpg?v=1747561799&width=1400"
+        },
+        {
+          "file": "puma-evospeed-1-4-electric-blue-3.jpg",
+          "width": 1400,
+          "height": 1400,
+          "format": "JPEG",
+          "sha256": "23cc440a93c0037accafae81f822f9e4b1b786425f4761aba493a1b918676679",
+          "source_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/2F0A8CE1-173C-4F85-8F4A-E04173FCB6CA.jpg?v=1747561799",
+          "delivery_url": "https://cdn.shopify.com/s/files/1/0681/2110/0598/files/2F0A8CE1-173C-4F85-8F4A-E04173FCB6CA.jpg?v=1747561799&width=1400"
+        }
+      ]
+    }
+  ],
+  "factual_references": [
+    {
+      "scope": "Generaciones Nemeziz 2017–2021",
+      "url": "https://www.bootsplug.com/pages/nemeziz-history"
+    },
+    {
+      "scope": "Nemeziz 17.1 Dust Storm y sus tecnologías",
+      "url": "https://www.footyheadlines.com/2016/12/all-new-adidas-nemeziz-2017-dust-storm-boots.html"
+    },
+    {
+      "scope": "Nemeziz 17.1 Dust Storm; fotografías adicionales",
+      "url": "https://www.soccerbible.com/performance/football-boots/2017/05/adidas-nemeziz-171-whitesolar-yellowblack/"
+    },
+    {
+      "scope": "NJR Meu Jogo, Silêncio y Jogo Prismatico; cronología Mercurial",
+      "url": "https://www.bootsplug.com/pages/mercurial-vapor-history"
+    },
+    {
+      "scope": "Neymar Puro Fenômeno, edición de diciembre 2017",
+      "url": "https://www.soccer.com/guide/nike-mercurial-puro-fenomeno-NJR"
+    },
+    {
+      "scope": "Puma Future Z 2.3 Instinct 2022",
+      "url": "https://www.bootsplug.com/en-us/collections/shop-all/products/puma-future-z-2-3-fg-orange-black"
+    },
+    {
+      "scope": "Puma Ultra Ultimate Energy 2023",
+      "url": "https://www.footyheadlines.com/2023/12/all-2023-puma-ultra-colorways.html"
+    },
+    {
+      "scope": "Puma Future 8 Hot Pursuit 2025",
+      "url": "https://www.footyheadlines.com/2025/10/puma-hot-pursuit-pack.html"
+    },
+    {
+      "scope": "Puma Ultra 6 generación 2025",
+      "url": "https://pannavia.com/en/boots/year/2025/"
+    },
+    {
+      "scope": "Puma ONE 1 Illuminate 2018",
+      "url": "https://www.soccerbible.com/performance/football-boots/2018/05/puma-launch-the-one-191-illuminate-pack/"
+    }
+  ]
+}

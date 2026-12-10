@@ -1,0 +1,1 @@
+{% extends 'shop/base.html' %}{% block content %}<div class="narrow"><a class="breadcrumb" href="{% url 'account' %}">Mi cuenta</a><section class="panel"><h1>{{ title }}</h1><p class="muted">{{ subtitle }}</p><form method="post" class="stack-form">{% csrf_token %}{% include 'shop/fields.html' %}<button class="button primary">Guardar</button></form></section></div>{% endblock %}
