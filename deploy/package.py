@@ -3,7 +3,8 @@ import hashlib,json,tarfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 output=ROOT/'build/willyam-store.tar.gz'
-names=['config','shop','templates','static','catalog','deploy','manage.py','requirements.txt','README.md']
+output.parent.mkdir(parents=True,exist_ok=True)
+names=['config','shop','templates','static','catalog','deploy','docs','manage.py','requirements.txt','README.md']
 files=[]
 for name in names:
     p=ROOT/name

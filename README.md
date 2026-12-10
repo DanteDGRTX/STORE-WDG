@@ -1,24 +1,118 @@
+<div align="center">
+
+![Zapatillas Willyam Store: tu estilo, tu cancha, tu próxima jugada.](docs/assets/cover.png)
+
 # Zapatillas Willyam Store
 
-Tienda web responsive con backend Django 5.2 LTS y PostgreSQL 16 en AWS. El catálogo inicial incluye 30 modelos: 10 Nike Mercurial (CR7 y Neymar), 10 Adidas Nemeziz y 10 Puma. Cada ficha conserva tres fotografías reales y su referencia de procedencia. El logo original identifica la cabecera y el icono de la pestaña.
+**Una tienda de fútbol con catálogo, cuentas y pedidos en una sola experiencia.**
 
-Todos los precios, la disponibilidad, los pagos, las compras al proveedor y los envíos son demostrativos. No existe conexión a una pasarela real ni un campo para recoger datos de tarjetas. No hay cobros reales.
+[Ver tienda](https://willyam.3.139.210.116.sslip.io) · [Instalación](#ejecución-local) · [Despliegue en AWS](docs/DEPLOYMENT.md) · [Arquitectura](#arquitectura)
 
-## Funciones
+**Django 5.2 LTS · PostgreSQL 16 · AWS EC2 · Diseño responsive**
 
-Catálogo con búsqueda, marcas, suelas, tallas, rango de precios, ordenación y paginación. Ficha con galería, variantes, favoritos y elección de talla. Carrito anónimo y persistente al iniciar sesión. Registro, inicio y cierre de sesión, cambio de contraseña, código privado de recuperación de un solo uso, direcciones y exportación/eliminación de la cuenta.
+</div>
 
-Checkout con tres modalidades: flexible (20% de adelanto, 8% de recargo demostrativo), preferente (50% de adelanto, 4% de recargo) y completo (100%, sin recargo). Los porcentajes y costos se editan en Administración. El servidor calcula precios y saldo mediante Decimal, conserva el precio aceptado y evita pagos duplicados. Cada usuario ve únicamente sus pedidos.
+> **Pagos 100 % simulados.** Esta tienda permite probar compras, adelantos, saldos y devoluciones. No está conectada a una pasarela de pagos y no solicita datos de tarjetas reales. Los precios, el stock, las compras al proveedor y los envíos son demostrativos.
 
-El administrador verifica la variante y el proveedor, registra la compra, el transportista y el tracking, gestiona incidencias y cierra la entrega. Se exige completar el saldo simulado antes de entregar. Cancelar un pedido permitido devuelve el stock reservado y registra una devolución ficticia.
+## La experiencia
 
-El panel muestra ventas, adelantos recibidos, saldos, pagos a proveedores, capital comprometido y margen estimado. El catálogo admite como máximo 30 fichas activas. El piloto acepta por defecto 3 pedidos nuevos pagados por día y 30 simultáneos; el límite de capital de demostración inicial es S/ 5000 y se puede editar. Ese monto no corresponde al presupuesto de desarrollo de S/ 100 mencionado en la propuesta conceptual.
+Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. El catálogo, la ficha del producto y el proceso de compra se adaptan a computadoras y teléfonos.
 
-Se incluye carga asistida por CSV o ficha manual con URL, costos y variantes. Un CSV crea borradores inactivos sujetos a revisión; no descarga páginas externas ni afirma acceso a una API de inventario. No se integró SHEIN porque el alcance aceptado se limitó expresamente a Nike, Adidas y Puma.
+![Ficha real de Adidas Nemeziz 17.1 en la tienda](docs/assets/product-desktop.png)
+
+<details>
+<summary><strong>Ver el inicio y la versión móvil</strong></summary>
+
+<p align="center">
+  <img src="docs/assets/home-desktop.png" alt="Inicio de la tienda en computadora" width="740">
+</p>
+<p align="center">
+  <img src="docs/assets/product-mobile.png" alt="Ficha de producto en un teléfono" width="320">
+</p>
+
+Las capturas corresponden a la aplicación implementada, con una sesión pública sin datos personales.
+
+</details>
+
+## Catálogo
+
+| Marca | Selección inicial | Modelos | Fotografías |
+| --- | --- | ---: | ---: |
+| Nike | Mercurial de Cristiano Ronaldo y Neymar | 10 | 30 |
+| Adidas | Serie Nemeziz, incluida la 17.1 Dust Storm | 10 | 30 |
+| Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 30 |
+| **Total** | **Tres marcas de fútbol** | **30** | **90** |
+
+Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. El catálogo inicial crea 210 variantes. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+
+## Funcionalidades
+
+| Para el cliente | Para administración |
+| --- | --- |
+| Registro e ingreso por correo y contraseña | Acceso administrativo con segundo factor TOTP |
+| Búsqueda, filtros, ordenación y paginación | Productos, fotografías, variantes y proveedores |
+| Favoritos y carrito que se conserva al ingresar | Verificación de disponibilidad y costo del proveedor |
+| Direcciones y elección de modalidad de pago | Compra al proveedor, transportista y seguimiento |
+| Simulador de pagos aprobados o rechazados | Ventas, adelantos, saldos y capital comprometido |
+| Pedidos, saldo pendiente e incidencias | Gestión de incidencias y respuestas |
+| Opiniones después de recibir un pedido | Importación asistida por CSV con revisión previa |
+| Recuperación, exportación y eliminación de cuenta | Límites de pedidos diarios, simultáneos y capital |
+
+### Tres modalidades, un cálculo en el servidor
+
+Ejemplo con un precio base de **S/ 250.00**, una unidad y sin costo de envío:
+
+| Modalidad | Recargo de demostración | Total | Adelanto | Saldo |
+| --- | ---: | ---: | ---: | ---: |
+| Flexible | 8 % | S/ 270.00 | 20 %: S/ 54.00 | S/ 216.00 |
+| Preferente | 4 % | S/ 260.00 | 50 %: S/ 130.00 | S/ 130.00 |
+| Completo | 0 % | S/ 250.00 | 100 %: S/ 250.00 | S/ 0.00 |
+
+Los porcentajes son configurables. El backend calcula los importes con `Decimal` y conserva el precio aceptado en el pedido. Las transacciones, los bloqueos de PostgreSQL y las claves de idempotencia evitan duplicar una operación o reservar dos veces la última unidad.
+
+El flujo permite confirmar el adelanto simulado, verificar al proveedor, registrar la compra, despachar, completar el saldo y entregar. Una cancelación permitida restituye la reserva y registra una devolución ficticia.
+
+## Arquitectura
+
+```mermaid
+flowchart LR
+    C["Computadora o teléfono"] -->|"HTTPS"| N["Nginx"]
+    N --> G["Gunicorn · 127.0.0.1:8011"]
+    G --> D["Django · vistas y reglas del negocio"]
+    D -->|"Transacciones y bloqueos"| P[("PostgreSQL 16 · Docker")]
+    N --> A["Estáticos y fotografías públicas"]
+    D --> M["Archivos de producto verificados"]
+    E["Variables privadas del servidor"] -.-> D
+```
+
+La interfaz usa plantillas Django, CSS y JavaScript propio. SQLite permite ejecutar el proyecto localmente; PostgreSQL sostiene el despliegue en AWS. Nginx recibe el tráfico HTTPS y los puertos del backend y la base solo escuchan en la interfaz local del servidor.
+
+```text
+STORE-WDG/
+├── catalog/             # Catálogo inicial y procedencia de fotografías
+├── config/              # Configuración, rutas y WSGI/ASGI
+├── deploy/              # Empaquetado, instalación y actualización en AWS
+├── docs/                # Guía de despliegue y recursos del README
+├── shop/
+│   ├── management/      # Catálogo inicial y creación del administrador
+│   ├── migrations/      # Evolución de la base de datos
+│   ├── models.py        # Usuarios, productos, pedidos y pagos simulados
+│   ├── services.py      # Precios, reservas, pagos y estados del pedido
+│   ├── views.py         # Tienda, cuenta y gestión
+│   └── tests.py         # Pruebas de negocio, permisos y concurrencia
+├── static/store/        # Logo, estilos, JavaScript y fotografías
+├── templates/           # Páginas públicas y paneles
+├── manage.py
+└── requirements.txt
+```
 
 ## Ejecución local
 
+Requisitos: **Python 3.12 o superior**, Git y acceso para instalar las dependencias. La verificación local se realizó con Python 3.13.
+
 ```powershell
+git clone https://github.com/DanteDGRTX/STORE-WDG.git
+cd STORE-WDG
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe manage.py migrate
@@ -27,71 +121,70 @@ python -m venv .venv
 .\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8010
 ```
 
-El entorno local usa SQLite. La base de producción es PostgreSQL y no se copia desde la base local. El registro no envía correos: la recuperación disponible usa el código secreto mostrado al crear la cuenta. Un código nuevo invalida el anterior; no se guarda en texto plano. El administrador recupera su acceso desde el servidor si pierde el segundo factor.
+Abrir [localhost:8010](http://127.0.0.1:8010). Reemplazar `TU_CORREO` por el correo del propietario. El comando de administración genera una contraseña aleatoria y la guarda en un archivo privado dentro de `data/`, excluido de Git. Al ingresar a administración por primera vez, se configura una aplicación autenticadora.
 
-## Despliegue inicial en AWS
-
-La instalación se encuentra en `deploy/deploy_aws.py`. Se ejecuta como propietario en el EC2 Ubuntu existente. Crea su propio usuario de servicio, base, volumen Docker, virtualenv, Nginx y systemd. No habilita ningún servicio de DispenSalud ni comparte su base de datos. Requiere Docker, Python con venv, Nginx y Certbot ya instalados.
-
-```powershell
-.\.venv\Scripts\python.exe deploy/package.py
-```
-
-Transferir `build/willyam-store.tar.gz` al servidor y verificar su SHA256 contra `build/package.json`. Transferir también `deploy/deploy_aws.py` y ejecutar:
+<details>
+<summary><strong>Comandos equivalentes para Linux y macOS</strong></summary>
 
 ```sh
-sudo python3 /ruta/deploy_aws.py /ruta/willyam-store.tar.gz SHA256_DEL_PAQUETE
+git clone https://github.com/DanteDGRTX/STORE-WDG.git
+cd STORE-WDG
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python manage.py migrate
+.venv/bin/python manage.py seed_catalog
+.venv/bin/python manage.py bootstrap_admin --email TU_CORREO --output data/admin-private.json
+.venv/bin/python manage.py runserver 127.0.0.1:8010
 ```
 
-El instalador se detiene si la tienda ya existe para impedir una sobrescritura accidental. Para una actualización con las mismas dependencias, generar un paquete nuevo, transferirlo junto con `deploy/update_aws.py` y ejecutar:
+</details>
 
-```sh
-sudo python3 /ruta/update_aws.py /ruta/willyam-store.tar.gz SHA256_DEL_PAQUETE
-```
+| Sección | Ruta |
+| --- | --- |
+| Inicio y catálogo | `/` y `/productos/` |
+| Ingreso y cuenta | `/cuenta/ingresar/` y `/cuenta/` |
+| Gestión del negocio | `/gestion/` |
+| Administración de datos | `/administracion/` |
+| Comprobación HTTP | `/salud/` |
 
-Este actualizador verifica el paquete, guarda un respaldo privado de PostgreSQL, prepara una release nueva, ejecuta migraciones, pruebas y la comprobación de producción, y recopila los estáticos antes de activar el enlace `current`. Revoca el permiso temporal para crear la base de pruebas. Si falla el arranque o la verificación HTTP, restaura el código anterior. Las migraciones de base de datos requieren su propia estrategia de reversión y el respaldo no sustituye esa revisión. Un cambio de dependencias requiere preparar y verificar un entorno nuevo; el actualizador se detiene en ese caso. Respaldar también los archivos de `media` antes de una actualización que los modifique.
+El registro no envía correos de recuperación. La aplicación entrega un código privado de un solo uso al crear la cuenta; debe guardarse. Un código nuevo invalida el anterior y el servidor conserva su hash.
 
-Directorio de aplicación: `/srv/willyam-store`. Entorno privado: `/etc/willyam-store/store.env`. PostgreSQL se publica solo en `127.0.0.1:5544`, contenedor `willyam-store-db` y volumen `willyam_store_postgres`. Gunicorn escucha solo en `127.0.0.1:8011`; el acceso público pasa por Nginx y HTTPS. Los archivos de producto subidos se guardan en `/srv/willyam-store/media`. El usuario de aplicación no tiene SSH ni privilegios administrativos.
+## Seguridad implementada
 
-El primer despliegue utiliza `https://willyam.3.139.210.116.sslip.io` para probar desde distintos equipos mientras se registra/configura el dominio comercial. El servicio DNS temporal depende de sslip.io. La IP y el nombre deben actualizarse si cambia la dirección pública del servidor.
+- Contraseñas con Argon2 y validación de un mínimo de 12 caracteres.
+- Limitación de intentos de ingreso y segundo factor TOTP para el personal.
+- Protección CSRF y comprobación de que cada usuario sea propietario de sus pedidos.
+- Cookies `Secure`, `HttpOnly` y `SameSite`, HSTS y cabeceras CSP en producción.
+- Cálculos monetarios en el servidor, validación de estados y pagos idempotentes.
+- Bloqueos y transacciones para stock, límites de pedidos y capital.
+- Verificación de formato y tamaño de las imágenes subidas por el personal.
+- CSV revisado antes de activar productos y exportaciones que neutralizan fórmulas.
+- Credenciales, bases, respaldos y archivos de usuarios excluidos del repositorio.
 
-## Conectar el dominio comercial
+La recuperación administrativa si se pierde el segundo factor requiere acceso del propietario al servidor. La operación del sitio incluye mantener actualizaciones y copias privadas; las medidas implementadas no sustituyen ese mantenimiento.
 
-Confirmar la escritura definitiva y la titularidad del dominio. El logo indica `zapatillaswillyamstorel.com`; en un mensaje anterior figuraba `zaptillaswillyamstorel.com`. No se compró ni registró ningún dominio automáticamente.
-
-En DreamHost, mantener DNS Only y crear registros A para `@` y `www` apuntando a `3.139.210.116`. Comprobar que ambos resuelvan al EC2. Añadir los dos nombres a `server_name` en el virtualhost de la tienda, emitir el certificado con Certbot, añadirlos a `STORE_ALLOWED_HOSTS` y `STORE_CSRF_ORIGINS` y elegir la dirección canónica. Validar `nginx -t`, recargar Nginx y reiniciar únicamente `willyam-store`. Mantener los dominios DispenSalud suspendidos.
-
-## Administración y seguridad
-
-Entrada: `/cuenta/ingresar/`. Panel: `/gestion/`. CRUD: `/administracion/`. El propietario obtiene una contraseña aleatoria en `/root/willyam-store-admin.json`; no se publica dentro del repositorio ni del sitio. Al primer acceso administrativo debe configurar TOTP con una aplicación autenticadora. Los códigos usados no se pueden repetir. No hay una cuenta pública de administrador ni una contraseña predeterminada en el catálogo.
-
-Contraseñas Argon2, validación de 12 caracteres, limitación de intentos con django-axes, CSRF, sesiones HttpOnly/SameSite/Secure, HSTS, CSP y cabeceras contra incrustación. Las operaciones financieras usan transacciones y bloqueos PostgreSQL, importes calculados en servidor, claves de idempotencia y validaciones de estado, stock, capacidad y propiedad. CSV se valida sin ejecutar contenido; la exportación neutraliza fórmulas. Las imágenes subidas son exclusivas del personal, se verifican con Pillow y tienen límites de formato y tamaño.
-
-`manage.py check --deploy --fail-level WARNING` debe pasar con las variables de producción. La aplicación no promete seguridad absoluta: conservar actualizaciones, copias y credenciales privadas forma parte de su operación. Este es un entorno demostrativo, no una tienda habilitada para ventas reales.
-
-## Pruebas
+## Pruebas y validación
 
 ```powershell
 .\.venv\Scripts\python.exe manage.py test shop --noinput
 ```
 
-Las pruebas verifican cálculo monetario, idempotencia, rechazos sin reserva, límites de capital/diarios, stock, cancelación y devoluciones, acceso a pedidos ajenos, CSRF, MFA, recuperación, filtros, imágenes y las 30 fichas. Dos pruebas adicionales se ejecutan en PostgreSQL: dos compradores compitiendo por la última unidad y dos pagos simultáneos con la misma clave. Los datos de prueba se guardan en una base distinta y se destruyen al terminar.
+**Resultado verificado: 37 pruebas aprobadas con PostgreSQL.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación y las 30 fichas del catálogo. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
 
-La verificación de navegador incluye registro, favoritos, compra móvil, los dos resultados del simulador, verificación administrativa, tracking, pago del saldo, entrega, incidencia, opinión, recuperación y eliminación de los datos del cliente de prueba.
+La validación de navegador recorrió registro, favoritos, carrito, compra, rechazo y aprobación simulados, gestión del proveedor, seguimiento, saldo, entrega, incidencias, opiniones, recuperación y eliminación de la cuenta de prueba. También se verificó el acceso público HTTPS y la visualización en computadora y móvil.
 
-## Operación y respaldo
+## AWS y dominio
 
-```sh
-sudo systemctl status willyam-store --no-pager
-sudo journalctl -u willyam-store -n100 --no-pager
-sudo docker exec willyam-store-db pg_isready -U postgres
-sudo docker exec willyam-store-db pg_dump -U postgres -Fc willyam_store > RESPALDO_PRIVADO.dump
-```
+La tienda está desplegada con Nginx, Gunicorn, systemd y PostgreSQL en el EC2 del propietario. Su dirección temporal es [willyam.3.139.210.116.sslip.io](https://willyam.3.139.210.116.sslip.io). El dominio comercial mostrado en la identidad, `zapatillaswillyamstorel.com`, está pendiente de conexión.
 
-El destino del respaldo debe estar en un directorio privado del propietario y tener permisos 0600. Respaldar también media y `/etc/willyam-store`; esos archivos contienen datos o credenciales y no deben entrar en Git. Para detener solo la tienda: `sudo systemctl disable --now willyam-store` y `sudo docker stop willyam-store-db`. El EC2 continuará encendido y su facturación depende del plan y de los créditos.
+La [guía de despliegue](docs/DEPLOYMENT.md) documenta instalación, variables, actualización con respaldo, configuración DNS, HTTPS, registros y restauración. El servidor de desarrollo de Django se usa únicamente para trabajar en local.
 
-## Referencias
+## Fotografías e identidad
 
-Las fotografías, modelos y procedencia están documentados en `catalog/ATTRIBUTION.json`. Las tres modalidades y el flujo bajo pedido proceden del documento conceptual entregado por el propietario, adaptados al catálogo de 30 chimpunes y a pagos exclusivamente simulados. Las imágenes de diseño y el PDF originales se conservan localmente en `references/`, excluidos del paquete público y de Git.
+El logo fue proporcionado por el propietario. Las 90 fotografías del catálogo conservan sus fuentes en [ATTRIBUTION.json](catalog/ATTRIBUTION.json); el archivo [products.json](catalog/products.json) contiene las fichas iniciales. La imagen principal del Nemeziz tiene una versión recortada para la portada de la tienda.
 
-Documentación técnica: [Django](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/), [django-axes](https://django-axes.readthedocs.io/), [PostgreSQL](https://www.postgresql.org/support/versioning/), [DNS temporal](https://sslip.io/).
+Nike, Adidas, Puma y los modelos se identifican para describir el catálogo de demostración. La atribución de una imagen no equivale a conceder derechos de uso comercial y este repositorio no declara afiliación con las marcas. No se ha añadido una licencia general que otorgue derechos sobre los recursos de terceros.
+
+---
+
+<p align="center"><strong>ZWS · Tres marcas. Tu próxima jugada.</strong><br>Precios en soles peruanos · Compras y pagos de demostración</p>

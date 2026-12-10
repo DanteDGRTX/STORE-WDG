@@ -7,3 +7,10 @@ __pycache__/
 build/
 references/
 .coverage
+.env.*
+!.env.example
+*.sqlite3
+*.ppk
+*.pem
+*.key
+*.dump
