@@ -5,8 +5,8 @@ from django.core.exceptions import ValidationError
 from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 from django.db.models.functions import Lower
-from django.templatetags.static import static
 from django.utils import timezone
+from .catalog_media import catalog_image_url
 
 def money(value): return Decimal(value).quantize(Decimal('.01'),rounding=ROUND_HALF_UP)
 class UserManager(BaseUserManager):
@@ -91,11 +91,11 @@ class Product(models.Model):
     @property
     def photo(self):
         photo=self.photos.first()
-        return photo.image.url if photo else (static(self.images[0]) if self.images else '')
+        return photo.image.url if photo else (catalog_image_url(self.images[0]) if self.images else '')
     @property
     def gallery(self):
         uploads=[x.image.url for x in self.photos.all()]
-        return uploads or [static(x) for x in self.images]
+        return uploads or [catalog_image_url(x) for x in self.images]
     def __str__(self): return self.name
     @property
     def landed_cost(self): return money(sum((Decimal(v or 0) for v in [self.cost_price,self.logistics_cost,self.tax_reserve,self.payment_fee,self.operating_cost]),Decimal(0)))

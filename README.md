@@ -18,13 +18,16 @@
 
 Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de Nike, Adidas, Puma y todas las marcas. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
 
-![Ficha real de Adidas Nemeziz 17.1 en la tienda](docs/assets/product-desktop.png)
+![Ficha de Nike Mercurial CR7 Born Leader con fotografías transparentes](docs/assets/product-desktop.png)
 
 <details>
 <summary><strong>Ver el inicio y la versión móvil</strong></summary>
 
 <p align="center">
   <img src="docs/assets/home-desktop.png" alt="Inicio de la tienda en computadora" width="740">
+</p>
+<p align="center">
+  <img src="docs/assets/catalog-transparent.png" alt="Catálogo con las fotografías sin fondo" width="740">
 </p>
 <p align="center">
   <img src="docs/assets/product-mobile.png" alt="Ficha de producto en un teléfono" width="320">
@@ -43,7 +46,7 @@ Las capturas corresponden a la aplicación implementada, con una sesión públic
 | Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 30 |
 | **Total** | **Tres marcas de fútbol** | **30** | **90** |
 
-Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. El catálogo inicial crea 210 variantes. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda, también en miniaturas, carrito y resumen de compra. El catálogo inicial crea 210 variantes. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
 
 ## Funcionalidades
 
@@ -169,7 +172,7 @@ La recuperación administrativa si se pierde el segundo factor requiere acceso d
 .\.venv\Scripts\python.exe manage.py test shop --noinput
 ```
 
-**La suite incluye 38 pruebas.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación, filtros de la lista lateral y las 30 fichas del catálogo. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
+**La suite incluye 39 pruebas.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación, filtros de la lista lateral, las 30 fichas del catálogo y el canal alfa de las 90 imágenes. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
 
 La validación de navegador recorrió registro, favoritos, carrito, compra, rechazo y aprobación simulados, gestión del proveedor, seguimiento, saldo, entrega, incidencias, opiniones, recuperación y eliminación de la cuenta de prueba. También se verificó el acceso público HTTPS y la visualización en computadora y móvil.
 
@@ -181,7 +184,7 @@ La [guía de despliegue](docs/DEPLOYMENT.md) documenta instalación, variables, 
 
 ## Fotografías e identidad
 
-El logo fue proporcionado por el propietario. Las 90 fotografías del catálogo conservan sus fuentes en [ATTRIBUTION.json](catalog/ATTRIBUTION.json); el archivo [products.json](catalog/products.json) contiene las fichas iniciales. La imagen principal del Nemeziz tiene una versión recortada para la portada de la tienda.
+El logo fue proporcionado por el propietario. Las 90 fotografías del catálogo conservan sus fuentes en [ATTRIBUTION.json](catalog/ATTRIBUTION.json); el archivo [products.json](catalog/products.json) contiene las fichas iniciales. Las versiones sin fondo se documentan en [cutouts.json](catalog/cutouts.json), con su procedencia, método, instrucciones de edición y comprobaciones de transparencia. Las fotos originales permanecen sin modificaciones; el catálogo resuelve sus referencias a los recortes sin cambiar los registros de productos. La edición de los fondos se realizó con image_gen integrado y conserva las 90 vistas del catálogo.
 
 Nike, Adidas, Puma y los modelos se identifican para describir el catálogo de demostración. La atribución de una imagen no equivale a conceder derechos de uso comercial y este repositorio no declara afiliación con las marcas. No se ha añadido una licencia general que otorgue derechos sobre los recursos de terceros.
 

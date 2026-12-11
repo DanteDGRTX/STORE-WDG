@@ -179,6 +179,29 @@ class StoreTests(TestCase):
 class CatalogTests(TestCase):
     @classmethod
     def setUpTestData(cls): call_command('seed_catalog',verbosity=0)
+    def test_catalog_renders_ninety_transparent_cutouts(self):
+        from PIL import Image
+        from django.conf import settings
+        from django.templatetags.static import static
+        manifest=json.loads((settings.BASE_DIR/'catalog/cutouts.json').read_text(encoding='utf-8'))
+        images={item['source']:item['cutout'] for item in manifest['images']}
+        sources={source for product in Product.objects.all() for source in product.images}
+        self.assertEqual(len(manifest['images']),90)
+        self.assertEqual(set(images),sources)
+        for product in Product.objects.all():
+            self.assertEqual(product.photo,static(images[product.images[0]]))
+            self.assertEqual(product.gallery,[static(images[source]) for source in product.images])
+        for source,cutout in images.items():
+            with self.subTest(source=source):
+                with Image.open(settings.BASE_DIR/'static'/cutout) as image:
+                    self.assertEqual(image.format,'PNG')
+                    self.assertIn('A',image.getbands())
+                    alpha=image.getchannel('A')
+                    self.assertEqual(alpha.getextrema()[0],0)
+                    self.assertGreaterEqual(alpha.getextrema()[1],250)
+                    self.assertGreater(alpha.histogram()[0]/(image.width*image.height),0.03)
+                    for point in [(0,0),(image.width-1,0),(0,image.height-1),(image.width-1,image.height-1)]:
+                        self.assertLessEqual(alpha.getpixel(point),2)
     def test_thirty_models_and_ninety_existing_product_images(self):
         from django.conf import settings
         self.assertEqual(Product.objects.count(),30)
