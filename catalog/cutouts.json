@@ -1,0 +1,1725 @@
+{
+  "version": 1,
+  "created_on": "2026-12-11",
+  "purpose": "Versiones transparentes de las 90 fotografías del catálogo. Los originales se conservan sin modificaciones.",
+  "method": "Edición con image_gen integrado: extracción de fondo con canal alfa real en las 90 fotografías.",
+  "prompt": "Use case: background-extraction. Remove only the entire background and floor shadow. Preserve every visible football boot, including the inverted second boot/sole when present, in its exact original pose, proportions, colors, knit textures, laces, studs, logos, crests and lettering. Do not invent, redraw, rotate or simplify any boot details. White areas of the boots must remain opaque white; they are not background. Keep all footwear completely in frame. Output a clean photorealistic cutout with a real transparent alpha background, no backdrop, no floor, no checkerboard, no decorative elements, no new shadows or text.",
+  "location_photos_instruction": "Remove the shelf, display stand, glass, reflections, lights, foliage and environmental objects, retaining only the visible football boots.",
+  "images": [
+    {
+      "source": "store/products/nike-mercurial-cr7-savage-beauty-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-savage-beauty-1.png",
+      "source_sha256": "85566d2f73335674042b1f90fd7a52a60ae042eb5c76abb234f564c5d1ca687b",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.47562,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "2318b6170bcd811bf52756997ca7578bdb078f29b15f91b14d17d75412c6fc01",
+      "bytes": 1862560
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-savage-beauty-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-savage-beauty-2.png",
+      "source_sha256": "a0c3880bc1f7f73a8fe6c9b5e71326bcf27ea0dbf5d54ae8708d4e88799843b0",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.464652,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "6362f2322a09d701fadfba1bcca852a17c07281c595a1bc03376f25dbc249f64",
+      "bytes": 2341851
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-savage-beauty-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-savage-beauty-3.png",
+      "source_sha256": "4175701f217619387666d49c2d78fe434264b5dc6be2be609b768dce9aaf7b64",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.524589,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "5643cb0371cb39a494dbecfe2bb3ee0950f0f3550012428257fd28e45a6c388c",
+      "bytes": 2355425
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-natural-diamond-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-natural-diamond-1.png",
+      "source_sha256": "4aff47c7713da916ab0c8a33b3a6d65b19e119366bdd764659e25e9db5bd7b9b",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.5466,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "eb5b544de0989c6ef68e44ecb2242f588a0f79604d70cd72663c0fc6dc2732ff",
+      "bytes": 1697829
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-natural-diamond-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-natural-diamond-2.png",
+      "source_sha256": "f9bf2223ef77b3a03c806db848ae338f38569d0d0757ea324ea9fbede37f708d",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.71024,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "bd7262c052799f605abd345e0802a77e22cbb768f8dd4353b1addb8ffca72d40",
+      "bytes": 1108238
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-natural-diamond-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-natural-diamond-3.png",
+      "source_sha256": "2007b113a165534438717e15fa6870d428c559312ac8075395253f3ff1c19394",
+      "method": "image_gen_background_extraction",
+      "width": 1586,
+      "height": 992,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.456553,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "0c45e36eac5bc69956a591a5f16b5f54237f68d396d812cfc3681000608ebad5",
+      "bytes": 2028112
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-discovery-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-discovery-1.png",
+      "source_sha256": "f1b939e237ed9543e20ea497b3e639c4f771ef84f8666955532176622e9f9390",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.465032,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "9615bcddc48dc9479f48f8633907e57ba7220192ab8c839f60409d3775a38e58",
+      "bytes": 1938404
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-discovery-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-discovery-2.png",
+      "source_sha256": "4c0efcf80bc6f769d42220d97aa6b75a793e79c22c71ecdbca814f43fd16a5cc",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.461438,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "7b01d9f27b937b3e10af84f3b693f24ca97781443584703a4dceaf9387a3c75f",
+      "bytes": 2409821
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-discovery-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-discovery-3.png",
+      "source_sha256": "cbca778ece20cea8ecd9f21a6b82df47f2052cd484f5e294bfad007d842b75ed",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.507497,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c04487d2a00815f28e1d1c9cc8d07cce5b81af3484ae4ddb6d91dcee2dd8200f",
+      "bytes": 2452693
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-forged-for-greatness-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-forged-for-greatness-1.png",
+      "source_sha256": "d13c2d178001929344f6175420579c3d2bb22574c2736a1659d1dc3c8b847343",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.533964,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "aeeb92327b80bff6cb7b50ded9c531f022a2f2d50de3a80cc4c8a09d1c6132c5",
+      "bytes": 1925751
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-forged-for-greatness-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-forged-for-greatness-2.png",
+      "source_sha256": "7cec46e7771958d1a5dd1ee2fdb9a7cbf9ee1cb0814e1a5aa4453ba78fb0b76c",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.505198,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "9caa79ec607e6556afd5ff50e07fb39013f67936dcb451d20fe24daa3fac9ce3",
+      "bytes": 2710682
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-forged-for-greatness-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-forged-for-greatness-3.png",
+      "source_sha256": "43f426fa485793db975ce42be63f10a6524c9893274dfa5030981a600e8882a9",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.527216,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "3c212f87b0c0e74e4e3541c7472a014d523bba6f4ee8d6c3bfc6713823f03d83",
+      "bytes": 2587348
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-born-leader-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-born-leader-1.png",
+      "source_sha256": "ccc5cb667efcbc62ff9ded2ad42d787271abe880599a6084164265ec957971fd",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.488995,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f0c2e16c885d23b620afc38d95c74fa7c89747bb19b426603cba6c9b8a3a05ff",
+      "bytes": 2261883
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-born-leader-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-born-leader-2.png",
+      "source_sha256": "2f82f995b005b4fdfd36cc8f5b65909beaf8c5d9f35301061bb33a1d2d4bd94f",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.44683,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "3cb92223fbd11783ec09b1a9a0958ca0c305a88a775632a788396e89517e7da4",
+      "bytes": 2568953
+    },
+    {
+      "source": "store/products/nike-mercurial-cr7-born-leader-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-cr7-born-leader-3.png",
+      "source_sha256": "1a711e6536ebb6b0a34afd66d9906502b4a64124befa7ab9276c9b839ff0b739",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.467923,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "d5a0280f578aa9d1cf03e297b11984b943229e2e8b7bb2ce9bce256def1f29dc",
+      "bytes": 2272582
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-written-in-the-stars-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-written-in-the-stars-1.png",
+      "source_sha256": "832d6f925e49fd2dfb9d140c396c668b3c905bff9d92525ec3c22d73f16befed",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.474807,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "3efe8ca9e039782412ee75d2bee38dfe82ab33aa3bf7e3a19bc1120efd00fe70",
+      "bytes": 1805371
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-written-in-the-stars-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-written-in-the-stars-2.png",
+      "source_sha256": "8989b341203be67a11e25e95e46616908a1a2e15094f8aff74d8afd1d8e512a7",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.4697,
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "09a27a1e20cf7aece3b24ec9ebaf3366451d109130cfb8e85dbbeb5e1eb1cbb5",
+      "bytes": 2392573
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-written-in-the-stars-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-written-in-the-stars-3.png",
+      "source_sha256": "a236c25a064dad2f3a9943f308173800a12d95fff24ac332a97a387893ed25a5",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.513046,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "fb1e5620cb19c05fdbbdfd078c220abaabb9575222ff45e1fa5520cc53954dee",
+      "bytes": 2309032
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-puro-fenomeno-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-puro-fenomeno-1.png",
+      "source_sha256": "bc9fb758a81f18a4d0a4a99a7e3665fbf63f1f63468525f1adf453a35763e9fa",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.330956,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "cbb3d55d76e86719b0cd2d11b76abb65957f39ca7982bcd3da14155112b673d2",
+      "bytes": 2752326
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-puro-fenomeno-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-puro-fenomeno-2.png",
+      "source_sha256": "c48fc17f072f292217ff59c5200f3dfaa81d1607f9996660ee03a290a76a1337",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.416624,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f1b5ba884ec55636229def841b0ec439ab1f37f7e2795c045e0365142535c1e5",
+      "bytes": 2181887
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-puro-fenomeno-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-puro-fenomeno-3.png",
+      "source_sha256": "67b13fefdcd0a437ce98b5cb2065e89725d5e47402945ee90f9af06de44d7d2d",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.453531,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1b90465d3fb74cd42091668ab67c89410427a54e7dcc7d2f7c59eee12426ffd7",
+      "bytes": 2072745
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-meu-jogo-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-meu-jogo-1.png",
+      "source_sha256": "64edad0d8b7fcd67e7e0a413cedc10e25d6536aa3a3ba633184fe48a89d771e1",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.319845,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "e5e0d58f92735fb8014b0f991eba82dd44ea8dd247c8ba6e0155df2e2c032020",
+      "bytes": 2995667
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-meu-jogo-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-meu-jogo-2.png",
+      "source_sha256": "4391230b720006a2ff5dc28f42613623eddc63e1347d054f3a4a97bfa377c293",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.458359,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "6c50a8f41cb7a47b2fa425ef22b6081751f63a3eaf7e22f41918ebdf7638de93",
+      "bytes": 1796728
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-meu-jogo-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-meu-jogo-3.png",
+      "source_sha256": "0824b4787831199f2e6d3d3f16cadbf53c9f0a54f92fddedf027c21424aee7d6",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.49382,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f0ca96a74c9d8afe89c7a6d6f9663d07971d2345fcbfdeb174a156f0479ffa4e",
+      "bytes": 1712460
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-silencio-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-silencio-1.png",
+      "source_sha256": "9aa45671a75182195c32a6c583c777ebe79651fb4e81b74b79126132efb349db",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.484955,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c3b52604bc8507eb1547636d90f52cc4afa64e40b74770a011b182a3125b863b",
+      "bytes": 2273884
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-silencio-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-silencio-2.png",
+      "source_sha256": "8890f5063b20ec39c717d88295163b36972fc145919ddb2f84214f8d4368c6b1",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.465963,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "58ed3590d5116c997c29e7a697ef0166a454d22851a3119aaaae905a2d9ddae4",
+      "bytes": 2633250
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-silencio-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-silencio-3.png",
+      "source_sha256": "ca7639efe85f549696e90c3b5542cdec065ab64d4e03117a79723d740f6f1a44",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.504172,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "7861c3becf2cd1bd47b7e5a57da3931e2ab314d8b6160f0ceedc81580a85ad25",
+      "bytes": 2340421
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-jogo-prismatico-1.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-jogo-prismatico-1.png",
+      "source_sha256": "231c3b27f9036c35d23e16a47484c27d28f3112a567e4aba503baf123cb09c4f",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.51855,
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "cutout_sha256": "88d1168030397f96c45815d6be69ad64d564ca8c224dfe71686608354aa3b9a8",
+      "bytes": 1833619
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-jogo-prismatico-2.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-jogo-prismatico-2.png",
+      "source_sha256": "82f5d467272dc4fef33665955ad33e760677e2bdc777d31a7656f1d8784b37e7",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.477598,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "989d88382fff4c0e6b484b6721b6d1c0cc627fdb6c03d2728015c1e154e458c2",
+      "bytes": 1971048
+    },
+    {
+      "source": "store/products/nike-mercurial-neymar-jogo-prismatico-3.jpg",
+      "cutout": "store/cutouts/nike-mercurial-neymar-jogo-prismatico-3.png",
+      "source_sha256": "0e371a93221f2eac821da180e4c6b2de8827e0f78dd8ba768b823f7ce377de80",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.483451,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "56a770ab9e15f6d0020aeccdbd88c0c2259c8472c7059b8dc3453f46c2ae1c5b",
+      "bytes": 1954424
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-1-dust-storm-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-1-dust-storm-1.png",
+      "source_sha256": "8025887c60e847ca9e94983531c12ab8ab3b97b8d9f7f7cc36ac69b94bdbdb58",
+      "method": "image_gen_background_extraction",
+      "width": 1764,
+      "height": 892,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.469205,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1e461b657750c9dcea08fad83622dd2d4cda62ee6e1a130161ecc8688580d844",
+      "bytes": 2113774
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-1-dust-storm-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-1-dust-storm-2.png",
+      "source_sha256": "4f03f9644c272a69dfe2d14547b4d533bf2d1e61482f32389c78668fbaa255a9",
+      "method": "image_gen_background_extraction",
+      "width": 1665,
+      "height": 944,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.671694,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "e44cf89caf907fdf47542d1e6e764c8f31b5343483313d5e1234c1f17eb9b7bb",
+      "bytes": 1336925
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-1-dust-storm-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-1-dust-storm-3.png",
+      "source_sha256": "b6c49bec4ea70cbc07bae05140eecf2be715c29bc7cbe0e8e0d27597bc2ad552",
+      "method": "image_gen_background_extraction",
+      "width": 1665,
+      "height": 944,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.512078,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "94ede0319361ba6c01be1245150ca7e486f5d85bf1d7cbffbbf68f753e6567ab",
+      "bytes": 1649375
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-plus-dust-storm-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-plus-dust-storm-1.png",
+      "source_sha256": "3ee9a3c003a9b5a399491f110a6faf10b78eb5b99d330ffbe798e96f3ad9d3a0",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.555445,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f4077c2149c84410c32d362ff744ef94841082c0c7ed85aa92b7b48e7e7578d1",
+      "bytes": 1653172
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-plus-dust-storm-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-plus-dust-storm-2.png",
+      "source_sha256": "fb037e81cd8baeb0673fd01729c7cf865c411a243c22e23c10ba4a88fec9931a",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.588891,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "0a9c864ed3c7129b6e2a72433c994c88177366b33f4b49d334e520c9667f397f",
+      "bytes": 2170412
+    },
+    {
+      "source": "store/products/adidas-nemeziz-17-plus-dust-storm-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-17-plus-dust-storm-3.png",
+      "source_sha256": "c96f7eaab9392fefae40f35a237eb225ca413806f324d535b7c9c41a20088de6",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.461565,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c126a607ba8444d0bbbc70675926a3e0ecc3cebf8b360d6b286f76fef79ebe32",
+      "bytes": 2105537
+    },
+    {
+      "source": "store/products/adidas-nemeziz-messi-17-1-cold-blooded-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-messi-17-1-cold-blooded-1.png",
+      "source_sha256": "7d34e307c73c7e4e57cbe199aaf223112a148f44bcf87640ef2e1e07b72b43ea",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.544768,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "90cabf2d281f7237b7d32609bfe9db50eb12a77460c420ccea2ffcc54df4c78d",
+      "bytes": 1687549
+    },
+    {
+      "source": "store/products/adidas-nemeziz-messi-17-1-cold-blooded-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-messi-17-1-cold-blooded-2.png",
+      "source_sha256": "e0a61445be41be053989bc0a22656e8a935df1d2bb4192f0dff12c221606833e",
+      "method": "image_gen_background_extraction",
+      "width": 1780,
+      "height": 884,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.415336,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "965cea475fee9d1ab2e045952d26409f4e4bfeb0b7a5f57769e27591cde0513a",
+      "bytes": 2292633
+    },
+    {
+      "source": "store/products/adidas-nemeziz-messi-17-1-cold-blooded-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-messi-17-1-cold-blooded-3.png",
+      "source_sha256": "1196ce044f81f9731177d90bb7a37965d13d297a518a88855e215fb33fb97fcd",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.471764,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "bb08c0c773563d67fa23b0b85ba1d59c799f67dd53d9bb47c901952a510b7730",
+      "bytes": 2030095
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-1-energy-mode-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-1-energy-mode-1.png",
+      "source_sha256": "2eaae48a275c19089a53b69fb0ac515659e1ed46b09caafeaf55e1e949ee0f7c",
+      "method": "image_gen_background_extraction",
+      "width": 1312,
+      "height": 1199,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.480418,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "e6c837ccf728a0aa45c52b2f5c78f6bf4e1742fba737e7b5f5a9f01c597a51eb",
+      "bytes": 1659010
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-1-energy-mode-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-1-energy-mode-2.png",
+      "source_sha256": "ad159396bb3625746940b9eaba2bb82db3a18c9390512a2279e6053a2cbc6906",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.550692,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "58ac2cfb40d19ba19fe7b383531bf0c7202d90623f6ba78e5edb82fb9633b3be",
+      "bytes": 2288759
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-1-energy-mode-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-1-energy-mode-3.png",
+      "source_sha256": "2110d25ae27778d1669ef5bf39baff379cb210844a3122de186cea5bbdfac65e",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.43536,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f3fc67d501680355f960d196b5bbc961399957ff091dafb5f86742123792a4dd",
+      "bytes": 1958185
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-plus-team-mode-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-plus-team-mode-1.png",
+      "source_sha256": "b2e580f41b3076e9e0fcdda7555abf4bef6fd6c65c8f3cfbd0ed5fb593216c45",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.471422,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1bc3c809986262b174ad3545adc028b8ca1e82e52338d26b48212fc7903c5d2b",
+      "bytes": 1828033
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-plus-team-mode-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-plus-team-mode-2.png",
+      "source_sha256": "0726514d171233bfed633867d530802e00553d60f0f7799340659a90787f5d43",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.508648,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "054ce1f890b4ebe3f8bcb2044e728e80aee5a3d47cea336c18176c5677be6f68",
+      "bytes": 2306857
+    },
+    {
+      "source": "store/products/adidas-nemeziz-18-plus-team-mode-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-18-plus-team-mode-3.png",
+      "source_sha256": "28265b3c501ed0473a442dda07059d7552c33dbe772ea10ff0d23091cfc80c9a",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.399296,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "366b6d4975c4141dae00efca492d198af1a49f541cce582e0bd9f5b84fa51058",
+      "bytes": 2159673
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-hard-wired-1.png",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-hard-wired-1.png",
+      "source_sha256": "5cc2a85de4f4ac5b87336e34859b0b00fc452b36207943aec3533f796b88043d",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.266251,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "876dac788d21ec59a8518e12531a8806cf318485a6a01653afa61a5b8793111f",
+      "bytes": 3187395,
+      "iterations": 2,
+      "refinement_prompt": "Remove the entire magenta/gray glow and every background pixel. Keep only the two boots, including the inverted sole, with their fine textures, lettering, laces, studs, colors and silhouettes unchanged. No ambient glow, smoke, gradients, floor shadow or backdrop. Outside the boots must be completely empty with alpha zero."
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-hard-wired-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-hard-wired-2.png",
+      "source_sha256": "26df28ee8d8def1040209966160a5396f2940339640ba35a1b8423f8966e539d",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.423206,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "dcd3714bc070c73058677df73abfdad7c0e8ec4b9b712a78f7aad8619e4fa641",
+      "bytes": 2416940
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-hard-wired-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-hard-wired-3.png",
+      "source_sha256": "f1e4818da6a1ff8bd72fc8d16032cfd0c646417bf065bca28af0a09113b1fb28",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.511337,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "975145e62b83504875c5fe690ed30a9b601b05bb9caa080fd7f07c3fbda69325",
+      "bytes": 2176230
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-plus-mutator-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-plus-mutator-1.png",
+      "source_sha256": "51f3ddd1df80c2f94c41082edb310b9f473313876b2ba75abc1019edc3ae2a00",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.512594,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "ea928f4418a711ac1bb37c5ab5a024251d31b63fc1e3f239de3ce0621f127d93",
+      "bytes": 1851896
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-plus-mutator-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-plus-mutator-2.png",
+      "source_sha256": "f5bcead9310361dc6b030684980f295491373f33ced47ddf524e29ab92bf5105",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.544291,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "4114c08025fc84773f156d800654e6d8d28f5efbaedc05369c4ad1a36f997487",
+      "bytes": 2364264
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-plus-mutator-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-plus-mutator-3.png",
+      "source_sha256": "dbf081adc88894a090df699066eb3ca79f52d51b5492837cb74dc8f1bc5e484c",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.425903,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "5ce4cdb3107b0fe106fdeb65d61ddda203eea8dd84561686f8f3cd33bc71bb50",
+      "bytes": 2357238
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-mutator-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-mutator-1.png",
+      "source_sha256": "6062d339c770bf094d3a43749c7115f30098ef46131553e21fd13cc2f88c608f",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.308351,
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "cutout_sha256": "169f23d11133ca53cbd3c805a6c47c072ba46af399a89d97427105f0c001fe79",
+      "bytes": 3026401
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-mutator-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-mutator-2.png",
+      "source_sha256": "b5c54028cce41fc7f5436c6db300a3be4e31a5388844503432e3161bf92ddaeb",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.427019,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "2bc527ffcbec2ed22bfc6e66fa94e946af4039af059de5c0921d6593e6736e66",
+      "bytes": 2394651
+    },
+    {
+      "source": "store/products/adidas-nemeziz-19-1-mutator-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-19-1-mutator-3.png",
+      "source_sha256": "a833771ee0840bdea8724efcbc24321a61778a9fd7a006d08b12966576bc7504",
+      "method": "image_gen_background_extraction",
+      "width": 1752,
+      "height": 897,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.482242,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "3b29d45fb3d6f4745b83a8f28de4b1403456a70826913f81c49611379fa937af",
+      "bytes": 2169820
+    },
+    {
+      "source": "store/products/adidas-nemeziz-plus-precision-to-blur-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-plus-precision-to-blur-1.png",
+      "source_sha256": "a4bf889d67739fd3c1dda55c1913b927415181d309cf3f653775e606bea05f9c",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.509432,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c8219bad3d69e5f113b84caab9f856b8d3a9c404619e35701d45898d9ad8f5a5",
+      "bytes": 2133389
+    },
+    {
+      "source": "store/products/adidas-nemeziz-plus-precision-to-blur-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-plus-precision-to-blur-2.png",
+      "source_sha256": "dbaec7f1d0937d8ef37b6563089e28504756b1947a1b85f20782a387661d4b78",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.417211,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "71495ffcd054ef08ab193a847664394da1914f51b3e2bdc25304f0f824f988e7",
+      "bytes": 2596952
+    },
+    {
+      "source": "store/products/adidas-nemeziz-plus-precision-to-blur-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-plus-precision-to-blur-3.png",
+      "source_sha256": "7d0faa977e6787eca8664466faaa0ff6c197f8ecd576032d53700d83a7ea4072",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.422914,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "5adc76c4dd271bfffe8bf7e8acb0492649517b2c165122f8433db7ebd8acaa90",
+      "bytes": 2488714
+    },
+    {
+      "source": "store/products/adidas-nemeziz-1-superlative-1.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-1-superlative-1.png",
+      "source_sha256": "30a4c7a6ba6d0b0f25db1c08833b81e29c8f6d0a46337a0eada96e14491418c9",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.283508,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "cc4d388b4c81a1e91e3c50a6ea8d5f4428d60b57296141fe9112ed207dd25baf",
+      "bytes": 3083263
+    },
+    {
+      "source": "store/products/adidas-nemeziz-1-superlative-2.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-1-superlative-2.png",
+      "source_sha256": "d0511a8d3525e2609b024aa194b09277c0c757a651b47f0c5d29e0d4497b39d0",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.425099,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "6dbaf0635052d1b1624be4ab577753e97b20ffecad079872cf28f5f772de8b54",
+      "bytes": 2442000
+    },
+    {
+      "source": "store/products/adidas-nemeziz-1-superlative-3.jpg",
+      "cutout": "store/cutouts/adidas-nemeziz-1-superlative-3.png",
+      "source_sha256": "fbe48bbbb89ad9fdce23495d135dffbccd4645c25f822b191ee296888ccaa7b5",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.497216,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "8ba9d1e6b3c32f29164903122eef6ba58d62dc37b011163e4cb5d8c934d60d93",
+      "bytes": 2140333
+    },
+    {
+      "source": "store/products/puma-ultra-1-2-spectra-1.jpg",
+      "cutout": "store/cutouts/puma-ultra-1-2-spectra-1.png",
+      "source_sha256": "ee261660a74456564dcebf21123ca70d0de098d4d0964960e18810901d9317b3",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.486653,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1fceffd00e7d21b1ec122caf5b4f711b749b2cec259fcb9524828616c48107e9",
+      "bytes": 2022408
+    },
+    {
+      "source": "store/products/puma-ultra-1-2-spectra-2.jpg",
+      "cutout": "store/cutouts/puma-ultra-1-2-spectra-2.png",
+      "source_sha256": "528ac233f9c2d56b0a5eb1d8de17a97bb805ef372d21ab36eb625827ba897c1e",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.392119,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f4b7646cc361f0c0b45206882e3b0d3b304b52f8fc13e82694b265e65aa90786",
+      "bytes": 2697515
+    },
+    {
+      "source": "store/products/puma-ultra-1-2-spectra-3.jpg",
+      "cutout": "store/cutouts/puma-ultra-1-2-spectra-3.png",
+      "source_sha256": "fb86be3be83495b2bde338f41912e97c892344659a51d771ee3dddc54a3fc309",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.432562,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "f6fe38c53262db2ec7f19d41019947a7e0cb2cd3fed1a17023bffe6c4d3a90ec",
+      "bytes": 2355915
+    },
+    {
+      "source": "store/products/puma-ultra-ultimate-energy-1.jpg",
+      "cutout": "store/cutouts/puma-ultra-ultimate-energy-1.png",
+      "source_sha256": "da49b8c79b87852369b0e673702cbdeaa135c06da714839bc052e315c181b32e",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.506288,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "18a22ed6bc4cd508ce587391b3a89d452ff8c01c9a8c5c5d09c88fd0acc115f3",
+      "bytes": 1652898
+    },
+    {
+      "source": "store/products/puma-ultra-ultimate-energy-2.jpg",
+      "cutout": "store/cutouts/puma-ultra-ultimate-energy-2.png",
+      "source_sha256": "2dbd29c8b383f0b0a84fda06670d0e6f12d85608b6009ec6290de05cb31dac57",
+      "method": "image_gen_background_extraction",
+      "width": 1781,
+      "height": 883,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.428717,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "2e548232dc92353542755984daa2356063f91d29f01326cd6f059d1119358eb6",
+      "bytes": 1924765
+    },
+    {
+      "source": "store/products/puma-ultra-ultimate-energy-3.jpg",
+      "cutout": "store/cutouts/puma-ultra-ultimate-energy-3.png",
+      "source_sha256": "1f006475d70a7f49d2fdaabb24592048ceae598b0c83f7c2ede3e1c4d30b46d4",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.501054,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "859976f0df035cee49c9acd924b0b57b36ecb92f009dd88e0636d99e8b7abac4",
+      "bytes": 1649466
+    },
+    {
+      "source": "store/products/puma-ultra-6-ultimate-untamed-1.jpg",
+      "cutout": "store/cutouts/puma-ultra-6-ultimate-untamed-1.png",
+      "source_sha256": "33c1badeb36f58a37e97654fae115b99d585153aa878e242c31739d664431d65",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.309214,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "fed19d5597dfbdf0ddd9b8bb0d3528f92f97e48aba463bbcedb803175f1e6772",
+      "bytes": 2598038
+    },
+    {
+      "source": "store/products/puma-ultra-6-ultimate-untamed-2.jpg",
+      "cutout": "store/cutouts/puma-ultra-6-ultimate-untamed-2.png",
+      "source_sha256": "0f25677f7216d3874dcdc45a21969d06f3a74c170b66ec1293b36ef94df5673a",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.416899,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "3c49a54efcef182cb9df5b69aa0c619823c5eced55c82cd657cbcc90d7d5f3ea",
+      "bytes": 2112787
+    },
+    {
+      "source": "store/products/puma-ultra-6-ultimate-untamed-3.jpg",
+      "cutout": "store/cutouts/puma-ultra-6-ultimate-untamed-3.png",
+      "source_sha256": "0e106e2792ac523cb413125a0180fb7342ab0cb0cc7ed63cd945f07ef3a6f9fd",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.430498,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "76f669af7aa498c505b02789cb0194ed1f1dafa60cd9b58693ac5c22cacbe2a4",
+      "bytes": 2051798
+    },
+    {
+      "source": "store/products/puma-future-z-2-3-instinct-1.jpg",
+      "cutout": "store/cutouts/puma-future-z-2-3-instinct-1.png",
+      "source_sha256": "c318c7993087f758a0ed4e3eb288d0d2514f4f0c7f292e443a7c70dd7f35fef2",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.343371,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "8bed3da5bed7ecfed85963bc44a84091d193ceb33b22b64270187c9a46f01b56",
+      "bytes": 2777542
+    },
+    {
+      "source": "store/products/puma-future-z-2-3-instinct-2.jpg",
+      "cutout": "store/cutouts/puma-future-z-2-3-instinct-2.png",
+      "source_sha256": "ba137f513ff197f573ade9952ff25f86a5fcd90bf265ca4b22b1dc3b809f84bb",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.399722,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "b728d0cd63eaca7abbc5ac5b9099add07ecd033d257b1f8a190717e987feffc2",
+      "bytes": 2087893
+    },
+    {
+      "source": "store/products/puma-future-z-2-3-instinct-3.jpg",
+      "cutout": "store/cutouts/puma-future-z-2-3-instinct-3.png",
+      "source_sha256": "4af97008d247a672f91f7e111e228215f05af47275adc44c281ca2a6560030f3",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.425528,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1d7fc36a98e00c6f8d72571d5d868a5560219271ae1ef9db48fc1110bba07e3c",
+      "bytes": 2109147
+    },
+    {
+      "source": "store/products/puma-future-z-1-4-fastest-1.jpg",
+      "cutout": "store/cutouts/puma-future-z-1-4-fastest-1.png",
+      "source_sha256": "0dea53ef0a88c0dca2d1d2d581093f1bfc17d404ac38bfe2ef90c94f24a5f625",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.486505,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "986b4c4f468ecaffabd5ad36dd5e29623a0cf018d07732b955eff3565c39582d",
+      "bytes": 2000229
+    },
+    {
+      "source": "store/products/puma-future-z-1-4-fastest-2.jpg",
+      "cutout": "store/cutouts/puma-future-z-1-4-fastest-2.png",
+      "source_sha256": "a62e5fb12ff5bfaa119f2ec29402f17c00656c1016d0d71481b22064c52d4543",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.388605,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c77ebfc8f936227019e46feef06e47a030becddc7aa57502b2690f0369ea76d9",
+      "bytes": 2364033
+    },
+    {
+      "source": "store/products/puma-future-z-1-4-fastest-3.jpg",
+      "cutout": "store/cutouts/puma-future-z-1-4-fastest-3.png",
+      "source_sha256": "06a5c785aae31290f9b8591fa8b8587c1b00e7d295141067bb10f0fa4188cb72",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.424151,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "6fc76e80705248acf476b8bd2cf7c644b6aed3efcaf2713d68bcbedbf85dc4f1",
+      "bytes": 2308322
+    },
+    {
+      "source": "store/products/puma-future-ultimate-pursuit-1.jpg",
+      "cutout": "store/cutouts/puma-future-ultimate-pursuit-1.png",
+      "source_sha256": "9d55ebd6e548b90cc92d90a5650efaaa6a16cfcd11d0d6f45e36415afdec8d41",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.466008,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "2d4efbf4bf9bd54f5eec403f22da94ee1fdadb3a0c07b6289482a2c20c199ab0",
+      "bytes": 1873393
+    },
+    {
+      "source": "store/products/puma-future-ultimate-pursuit-2.jpg",
+      "cutout": "store/cutouts/puma-future-ultimate-pursuit-2.png",
+      "source_sha256": "9e702d29e4152606cf1e9c4bb8773de0c39a1893cd02fe99398ea2766279ce11",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.503173,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "61cac51e198b34c75d1696d02bdda2a139f38779303521be553a0621c8eb0258",
+      "bytes": 2407099
+    },
+    {
+      "source": "store/products/puma-future-ultimate-pursuit-3.jpg",
+      "cutout": "store/cutouts/puma-future-ultimate-pursuit-3.png",
+      "source_sha256": "ddb84fc465423ef26ea037ade2392f634e672441aaf43b21153863705389ccca",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.575566,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "1923b9561f5c9d94b8000b046d7d2311d8bf946a1bb0586b3c428a9ce87e84dd",
+      "bytes": 2116055
+    },
+    {
+      "source": "store/products/puma-future-8-ultimate-hot-pursuit-1.jpg",
+      "cutout": "store/cutouts/puma-future-8-ultimate-hot-pursuit-1.png",
+      "source_sha256": "a6812f8caf5c38cc653d97bb53826b1d9969bf1d38e093dfab7a84d6d3dfd9e1",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.48338,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "eab26b5ae1a9af71c5c9601904644f56b254498dc335508ccbd72f7ab567e738",
+      "bytes": 1722928
+    },
+    {
+      "source": "store/products/puma-future-8-ultimate-hot-pursuit-2.jpg",
+      "cutout": "store/cutouts/puma-future-8-ultimate-hot-pursuit-2.png",
+      "source_sha256": "8afd7dc83a46253d674b2270d0cbe4b6cc3e01c8bb9288965d61f1a5bb55bb18",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.409014,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c52e9f9e4476129fe83fb2723f5450434763132d2fb03dfc6d6488b979f4612e",
+      "bytes": 2071616
+    },
+    {
+      "source": "store/products/puma-future-8-ultimate-hot-pursuit-3.jpg",
+      "cutout": "store/cutouts/puma-future-8-ultimate-hot-pursuit-3.png",
+      "source_sha256": "961eae576528fd42e3f362869ddd4334dd3fa4e48ec404d3d195852f2e6795ba",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.403022,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "73fd12d384b1263ff8938259b2ff720b7a5940cb75bd3d124a7e7ee674109515",
+      "bytes": 2214102
+    },
+    {
+      "source": "store/products/puma-king-ultimate-forever-faster-1.jpg",
+      "cutout": "store/cutouts/puma-king-ultimate-forever-faster-1.png",
+      "source_sha256": "1e6bbb9be18a34d214a15a8e9fe8ff7a62b431b6a3ec9816a5e9880f465d0f32",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.336013,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c127c399000d20fe7464ecaf33ef576fa0a561e7cda8c512fb525b310509d5c1",
+      "bytes": 2292346
+    },
+    {
+      "source": "store/products/puma-king-ultimate-forever-faster-2.jpg",
+      "cutout": "store/cutouts/puma-king-ultimate-forever-faster-2.png",
+      "source_sha256": "fc24f4a66aac7f77fcabe8c95e04d602408b1829fd7cc49a0b6d60af66a4bad0",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.578215,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "a6a303e5a4c12f7ccb034e25ff1361e6f35053740c8d3860e8d6c3d282750bd5",
+      "bytes": 1988168
+    },
+    {
+      "source": "store/products/puma-king-ultimate-forever-faster-3.jpg",
+      "cutout": "store/cutouts/puma-king-ultimate-forever-faster-3.png",
+      "source_sha256": "87d2cdbf0a5a89877c714c30ad9139e129af3d5961db64722d78362733932036",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.600504,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "5527e803f42f7066376b791f139044efa7facc9b9edd31414bcdbd46e0fb094a",
+      "bytes": 1792704
+    },
+    {
+      "source": "store/products/puma-one-1-illuminate-1.jpg",
+      "cutout": "store/cutouts/puma-one-1-illuminate-1.png",
+      "source_sha256": "9a7277939c6f7c354b5d916e11134cd7624632a4bc29a8db1fb41a4b7313eda4",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.47838,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "7c232b13a854ed2dd6955317fb9c1f2089fcb55817b22a4eb308749360b4c57f",
+      "bytes": 2046002
+    },
+    {
+      "source": "store/products/puma-one-1-illuminate-2.jpg",
+      "cutout": "store/cutouts/puma-one-1-illuminate-2.png",
+      "source_sha256": "e8f8d5a126b6d9138726e4093a6f0a0a7385a146b02e747c8b412f6292894513",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.526368,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "598f07125bbee1430df97e5ca732f5ee07386bc6fccb6b2e6118f3d27b32f71e",
+      "bytes": 2489186
+    },
+    {
+      "source": "store/products/puma-one-1-illuminate-3.jpg",
+      "cutout": "store/cutouts/puma-one-1-illuminate-3.png",
+      "source_sha256": "a0e3672a4aa922e78966e623ba26326e0ba6a9ae20efc93db81284d0c4d94e9b",
+      "method": "image_gen_background_extraction",
+      "width": 1536,
+      "height": 1024,
+      "alpha_min": 0,
+      "alpha_max": 254,
+      "fully_transparent_fraction": 0.552422,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "93623ccba25c3d49c04d81b79a8bd3783c68f6cdccb48c8e5ab5bb94db4d666e",
+      "bytes": 2422061
+    },
+    {
+      "source": "store/products/puma-evospeed-1-4-electric-blue-1.jpg",
+      "cutout": "store/cutouts/puma-evospeed-1-4-electric-blue-1.png",
+      "source_sha256": "dbf39762436746cefb9fc4573329c7ad04135524da6feec8209943b24edd2637",
+      "method": "image_gen_background_extraction",
+      "width": 1254,
+      "height": 1254,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.553294,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "533755f8366e021149a8a85a329059c2f9959ec7d0bb9a4a1971c9fa3613665d",
+      "bytes": 1277299
+    },
+    {
+      "source": "store/products/puma-evospeed-1-4-electric-blue-2.jpg",
+      "cutout": "store/cutouts/puma-evospeed-1-4-electric-blue-2.png",
+      "source_sha256": "d89f4606c38f2d5eeaad5b8682c269dfb192c00bfbf6ce3ae72b5efaa4b4420f",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.490161,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "416ebd447eb0698c22cda5cf6682d484cccc8c1e3237bf26e2bb0cda696e7242",
+      "bytes": 1747176
+    },
+    {
+      "source": "store/products/puma-evospeed-1-4-electric-blue-3.jpg",
+      "cutout": "store/cutouts/puma-evospeed-1-4-electric-blue-3.png",
+      "source_sha256": "23cc440a93c0037accafae81f822f9e4b1b786425f4761aba493a1b918676679",
+      "method": "image_gen_background_extraction",
+      "width": 1774,
+      "height": 887,
+      "alpha_min": 0,
+      "alpha_max": 255,
+      "fully_transparent_fraction": 0.575984,
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cutout_sha256": "c61e42c88824b542a7b498719976f1b38e5359296d0d73ce7732d49aad370103",
+      "bytes": 1366002
+    }
+  ],
+  "alpha_verified_on": "2026-12-11",
+  "originals_hash_verified": true,
+  "total_cutout_bytes": 194155935
+}
