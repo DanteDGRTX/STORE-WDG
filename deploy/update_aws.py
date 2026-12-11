@@ -58,5 +58,5 @@ def main():
         run(['systemctl','daemon-reload']);run(['systemctl','restart','willyam-store']);run(['systemctl','reload','nginx']);raise
     report=json.loads((CFG/'deployment.json').read_text());report.update(release=str(release),archive_sha256=sha,deployed_utc=dt.datetime.now(dt.timezone.utc).isoformat())
     (CFG/'deployment.json').write_text(json.dumps(report,indent=2)+'\n')
-    print(json.dumps({'url':report['url'],'release':str(release),'tests':'37passed','sha256':sha}))
+    print(json.dumps({'url':report['url'],'release':str(release),'tests':'passed','sha256':sha}))
 if __name__=='__main__':main()

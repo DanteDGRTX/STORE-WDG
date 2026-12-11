@@ -70,7 +70,13 @@ def catalog(request):
 def product(request,slug):
     p=get_object_or_404(Product.objects.prefetch_related('photos','variants'),slug=slug,active=True)
     reviews=p.reviews.filter(approved=True).select_related('user')
-    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':p.gallery,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':Product.objects.filter(active=True,brand=p.brand).exclude(pk=p.pk).prefetch_related('photos')[:4],'review_form':ReviewForm()})
+    related_brand=request.GET.get('marca',p.brand)
+    if related_brand not in {'todas',*(code for code,label in Product.BRANDS)}:
+        related_brand=p.brand
+    related=Product.objects.filter(active=True).exclude(pk=p.pk).prefetch_related('photos').order_by('-featured','name')
+    if related_brand!='todas':
+        related=related.filter(brand=related_brand)
+    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':p.gallery,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':related,'related_brand':related_brand,'related_brands':[('todas','Todas'),*Product.BRANDS],'review_form':ReviewForm()})
 @require_POST
 def cart_add(request):
     try:
