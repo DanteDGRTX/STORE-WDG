@@ -16,7 +16,7 @@
 
 ## La experiencia
 
-Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. El catálogo, la ficha del producto y el proceso de compra se adaptan a computadoras y teléfonos.
+Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de Nike, Adidas, Puma y todas las marcas. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
 
 ![Ficha real de Adidas Nemeziz 17.1 en la tienda](docs/assets/product-desktop.png)
 
@@ -169,7 +169,7 @@ La recuperación administrativa si se pierde el segundo factor requiere acceso d
 .\.venv\Scripts\python.exe manage.py test shop --noinput
 ```
 
-**Resultado verificado: 37 pruebas aprobadas con PostgreSQL.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación y las 30 fichas del catálogo. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
+**La suite incluye 38 pruebas.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación, filtros de la lista lateral y las 30 fichas del catálogo. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
 
 La validación de navegador recorrió registro, favoritos, carrito, compra, rechazo y aprobación simulados, gestión del proveedor, seguimiento, saldo, entrega, incidencias, opiniones, recuperación y eliminación de la cuenta de prueba. También se verificó el acceso público HTTPS y la visualización en computadora y móvil.
 

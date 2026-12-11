@@ -22,6 +22,21 @@ class StoreTests(TestCase):
         cls.alice=User.objects.create_user('alice@example.invalid','Contrasena-Segura-2026!',first_name='Alice')
         cls.bob=User.objects.create_user('bob@example.invalid','Contrasena-Segura-2026!',first_name='Bob')
         cls.staff=User.objects.create_superuser('admin@example.invalid','Contrasena-Segura-2026!',first_name='Admin')
+    def test_related_models_are_filtered_without_changing_selection(self):
+        others={}
+        for brand in ('adidas','nike','puma'):
+            others[brand]=Product.objects.create(name=f'Otro modelo {brand}',slug=f'otro-{brand}',brand=brand,description='Referencia de prueba',full_price=250,cost_price=200,supplier=self.supplier,images=[])
+        Product.objects.create(name='No publicado',slug='no-publicado',brand='nike',description='Borrador',full_price=250,cost_price=200,supplier=self.supplier,images=[],active=False)
+        url=reverse('product',args=[self.product.slug])
+        for query,expected in [({},[others['adidas']]),({'marca':'nike'},[others['nike']]),({'marca':'puma'},[others['puma']]),({'marca':'todas'},list(others.values())),({'marca':'invalida'},[others['adidas']])]:
+            with self.subTest(query=query):
+                response=self.client.get(url,query)
+                self.assertEqual(response.status_code,200)
+                self.assertEqual(response.context['product'],self.product)
+                self.assertCountEqual(list(response.context['related']),expected)
+                self.assertContains(response,'Filtrar otros modelos por marca')
+                self.assertContains(response,'id="selected-product-name"')
+                self.assertNotContains(response,'No publicado')
     def req(self,user=None): return SimpleNamespace(user=user or self.alice,session={})
     def make_order(self,plan='flexible',quantity=1,user=None,nonce=None):
         user=user or self.alice
