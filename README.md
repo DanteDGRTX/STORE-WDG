@@ -16,7 +16,7 @@
 
 ## La experiencia
 
-Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de Nike, Adidas, Puma y todas las marcas. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
+Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de marca y tipo de suela. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
 
 ![Ficha de Nike Mercurial CR7 Born Leader con fotografías transparentes](docs/assets/product-desktop.png)
 
@@ -46,7 +46,9 @@ Las capturas corresponden a la aplicación implementada, con una sesión públic
 | Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 30 |
 | **Total** | **Tres marcas de fútbol** | **30** | **90** |
 
-Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda, también en miniaturas, carrito y resumen de compra. El catálogo inicial crea 210 variantes. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda, también en miniaturas, carrito y resumen de compra. El catálogo inicial crea 210 variantes. Las suelas FG, AG, TF, IN y FG/AG tienen descripciones y conteos en los filtros; la tienda muestra únicamente los tipos configurados para cada modelo. Al elegir otra suela en la ficha, cambia la galería y se filtran las tallas para esa variante. La suela elegida también se conserva en el carrito y en el resumen del pedido. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+
+La guía de superficies distingue FG para césped natural firme, AG para césped artificial, TF para turf de césped corto e IN para superficies interiores lisas. FG/AG se muestra solo cuando el modelo está identificado para ambas superficies. Consulta las guías de [adidas Soccer](https://www.adidas.com/us/soccer), [Turf Cleats](https://www.adidas.com/us/cleats-turf) y [Indoor Soccer Shoes](https://www.adidas.com/us/soccer-shoes-indoor). La compatibilidad de cada variante se registra en su modelo y no se infiere a partir de la marca.
 
 ## Funcionalidades
 

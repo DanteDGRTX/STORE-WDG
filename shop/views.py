@@ -23,6 +23,7 @@ from .models import *
 from .forms import *
 from .services import cart_rows,plans,checkout_plans,add_cart,merge_cart,create_order,simulate_payment,change_status,TRANSITIONS
 from .security import client_ip
+from .surfaces import SURFACE_CHOICES,surface_details
 
 def safe_next(request,default='home'):
     url=request.POST.get('next') or request.GET.get('next','')
@@ -47,15 +48,19 @@ def home(request):
     hero=products.filter(slug='adidas-nemeziz-17-1-dust-storm').first() or products.first()
     return render(request,'shop/home.html',{'hero':hero,'hero_cutout':(settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'products':products.filter(featured=True)[:8],'brand_counts':products.values('brand').annotate(total=Count('pk'))})
 def catalog(request):
-    products=Product.objects.filter(active=True).prefetch_related('photos')
+    products=Product.objects.filter(active=True).prefetch_related('photos','surface_variants')
     query=request.GET.get('q','').strip()[:120]
     if query: products=products.filter(Q(name__icontains=query)|Q(series__icontains=query)|Q(edition__icontains=query))
     brands=request.GET.getlist('marca')
     if brands: products=products.filter(brand__in=brands)
-    surfaces=request.GET.getlist('suela')
-    if surfaces: products=products.filter(surface__in=surfaces)
+    allowed_surfaces={code for code,_ in SURFACE_CHOICES}
+    surfaces=[code for code in request.GET.getlist('suela') if code in allowed_surfaces]
+    if surfaces: products=products.filter(surface_variants__code__in=surfaces).distinct()
     size=request.GET.get('talla','')
-    if size.isdigit(): products=products.filter(variants__size=int(size),variants__available=True,variants__quantity__gt=0).distinct()
+    if size.isdigit():
+        size_filter=Q(variants__size=int(size),variants__available=True,variants__quantity__gt=0)
+        if surfaces: size_filter&=Q(variants__surface__in=surfaces)
+        products=products.filter(size_filter).distinct()
     for field,lookup in [('min','full_price__gte'),('max','full_price__lte')]:
         try:
             if request.GET.get(field):
@@ -66,9 +71,22 @@ def catalog(request):
     products=products.order_by({'precio':'full_price','precio-desc':'-full_price','nombre':'name','novedades':'-year'}.get(order,'-featured'),'name')
     page=Paginator(products,12).get_page(request.GET.get('pagina'))
     querydict=request.GET.copy(); querydict.pop('pagina',None)
-    return render(request,'shop/catalog.html',{'page':page,'q':query,'brands':brands,'surfaces':surfaces,'size':size,'sort':order,'querystring':querydict.urlencode(),'all_brands':Product.BRANDS,'size_options':range(39,46),'surface_options':['FG','AG','TF','IN','FG/AG']})
+    surface_counts={row['code']:row['total'] for row in ProductSurface.objects.filter(product__active=True).values('code').annotate(total=Count('product_id',distinct=True))}
+    surface_options=[{'code':code,'label':label,'description':surface_details(code),'count':surface_counts.get(code,0)} for code,label in SURFACE_CHOICES]
+    return render(request,'shop/catalog.html',{'page':page,'q':query,'brands':brands,'surfaces':surfaces,'size':size,'sort':order,'querystring':querydict.urlencode(),'all_brands':Product.BRANDS,'size_options':range(39,46),'surface_options':surface_options})
 def product(request,slug):
-    p=get_object_or_404(Product.objects.prefetch_related('photos','variants'),slug=slug,active=True)
+    p=get_object_or_404(Product.objects.prefetch_related('photos','variants','surface_variants'),slug=slug,active=True)
+    surface_options=list(p.surface_variants.all())
+    selected_code=request.GET.get('suela',p.surface)
+    selected_surface=next((option for option in surface_options if option.code==selected_code),None)
+    if selected_surface is None:
+        selected_surface=next((option for option in surface_options if option.code==p.surface),None)
+    if selected_surface is None and surface_options:
+        selected_surface=surface_options[0]
+    selected_surface_code=selected_surface.code if selected_surface else p.surface
+    gallery=selected_surface.gallery if selected_surface else p.gallery
+    if not gallery: gallery=p.gallery
+    size_variants=p.variants.filter(surface=selected_surface_code).order_by('size')
     reviews=p.reviews.filter(approved=True).select_related('user')
     related_brand=request.GET.get('marca',p.brand)
     if related_brand not in {'todas',*(code for code,label in Product.BRANDS)}:
@@ -76,7 +94,7 @@ def product(request,slug):
     related=Product.objects.filter(active=True).exclude(pk=p.pk).prefetch_related('photos').order_by('-featured','name')
     if related_brand!='todas':
         related=related.filter(brand=related_brand)
-    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':p.gallery,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':related,'related_brand':related_brand,'related_brands':[('todas','Todas'),*Product.BRANDS],'review_form':ReviewForm()})
+    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and selected_surface_code==p.surface and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':gallery,'surface_options':surface_options,'selected_surface':selected_surface,'surface_details':surface_details(selected_surface_code),'size_variants':size_variants,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':related,'related_brand':related_brand,'related_brands':[('todas','Todas'),*Product.BRANDS],'review_form':ReviewForm()})
 @require_POST
 def cart_add(request):
     try:
@@ -186,7 +204,7 @@ def checkout(request):
 def orders(request): return render(request,'shop/orders.html',{'orders':request.user.orders.all()})
 @login_required
 def order(request,pk):
-    o=get_object_or_404(Order.objects.prefetch_related('items__variant__product__photos','payments','events','incidents'),pk=pk,user=request.user)
+    o=get_object_or_404(Order.objects.prefetch_related('items__variant__product__photos','items__variant__product__surface_variants','payments','events','incidents'),pk=pk,user=request.user)
     nonce=str(uuid.uuid4()); request.session.setdefault('payment_nonces',{})[str(o.pk)]=nonce; request.session.modified=True
     return render(request,'shop/order.html',{'order':o,'payment_nonce':nonce,'incident_form':IncidentForm()})
 @login_required

@@ -19,7 +19,17 @@
       </div>
       <p class="product-description">{{ product.description|truncatewords:36 }}</p>
       <div class="feature-pills">{% for feature in product.features %}<span>{{ feature }}</span>{% endfor %}</div>
-      <p class="product-meta">Suela {{ product.surface }} · {{ product.color }}</p>
+      <p class="product-meta">Suela {{ selected_surface.code }} · {{ surface_details }} · {{ product.color }}</p>
+      <fieldset class="surface-picker" aria-label="Elige el tipo de suela">
+        <legend>Elige tu suela</legend>
+        <div class="surface-picker-options">
+          {% for option in surface_options %}
+          <a class="surface-choice {% if option.code == selected_surface.code %}selected{% endif %}" href="{% url 'product' product.slug %}?suela={{ option.code|urlencode }}#elegir-talla" {% if option.code == selected_surface.code %}aria-current="true"{% endif %}>
+            <strong>{{ option.code }}</strong><small>{{ option.label }}</small>
+          </a>
+          {% endfor %}
+        </div>
+      </fieldset>
       <div class="detail-price">{{ product.full_price|pen }}<small>Precio de demostración con pago completo</small></div>
     </div>
     <div class="product-gallery {% if hero_cutout %}has-cutout{% endif %}">
@@ -33,7 +43,7 @@
         </button>
         {% endfor %}
       </div>
-      <p class="gallery-caption">Fotografías de referencia. Compra y envío simulados.</p>
+      <p class="gallery-caption">{% if selected_surface.generated %}Representación generada de la variante {{ selected_surface.code }}.{% else %}Fotografías de referencia de la variante {{ selected_surface.code }}.{% endif %} Compra y envío simulados.</p>
     </div>
     <div class="purchase-panel" id="elegir-talla">
       <form action="{% url 'cart_add' %}" method="post">
@@ -41,7 +51,7 @@
         <h2>Elige tu talla <small>EU</small></h2>
         <fieldset class="size-picker">
           <legend class="sr-only">Selecciona la talla</legend>
-          {% for variant in product.variants.all %}
+          {% for variant in size_variants %}
           <label class="size-option {% if not variant.available or not variant.quantity %}unavailable{% endif %}">
             <input type="radio" name="variant" value="{{ variant.pk }}" required {% if not variant.available or not variant.quantity or product.needs_review %}disabled{% endif %}>
             <span>{{ variant.size }}</span>
@@ -100,7 +110,7 @@
 <details class="model-details">
   <summary>Detalles del modelo</summary>
   <p>{{ product.description }}</p>
-  <p class="muted">{{ product.color }} · Suela {{ product.surface }}</p>
+  <p class="muted">{{ product.color }} · Suela {{ selected_surface.label }}</p>
   <a class="source-link" href="{{ product.source_url }}" target="_blank" rel="noopener noreferrer">Consultar referencia del modelo</a>
 </details>
 <section class="product-plans">

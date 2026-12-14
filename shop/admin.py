@@ -12,11 +12,12 @@ class StoreUserAdmin(UserAdmin):
     add_fieldsets=[(None,{'classes':['wide'],'fields':['email','first_name','password1','password2']})]
 class VariantInline(admin.TabularInline): model=Variant; extra=1
 class PhotoInline(admin.TabularInline): model=ProductPhoto; extra=1
+class ProductSurfaceInline(admin.TabularInline): model=ProductSurface; extra=0
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
     list_display=['name','brand','full_price','cost_price','active','needs_review','last_checked']
     list_filter=['brand','active','needs_review','surface']; search_fields=['name','edition','slug']
-    prepopulated_fields={'slug':['name']}; inlines=[VariantInline,PhotoInline]
+    prepopulated_fields={'slug':['name']}; inlines=[ProductSurfaceInline,VariantInline,PhotoInline]
     readonly_fields=['updated_at','landed_cost','estimated_net_margin']; actions=['mark_verified','pause_products']
     def save_model(self,request,obj,form,change):
         if change and any(x in form.changed_data for x in ('cost_price','full_price','logistics_cost','tax_reserve','payment_fee','operating_cost','source_url')):

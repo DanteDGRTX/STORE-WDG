@@ -26,10 +26,10 @@ def checkout_plans(rows,config=None):
 def cart_rows(request):
     rows=[]
     if request.user.is_authenticated:
-        items=[(x.variant,x.quantity) for x in CartItem.objects.filter(user=request.user).select_related('variant__product').prefetch_related('variant__product__photos')]
+        items=[(x.variant,x.quantity) for x in CartItem.objects.filter(user=request.user).select_related('variant__product').prefetch_related('variant__product__photos','variant__product__surface_variants')]
     else:
         raw=request.session.get('cart',{})
-        variants=Variant.objects.filter(pk__in=[int(k) for k in raw if str(k).isdigit()]).select_related('product').prefetch_related('product__photos')
+        variants=Variant.objects.filter(pk__in=[int(k) for k in raw if str(k).isdigit()]).select_related('product').prefetch_related('product__photos','product__surface_variants')
         items=[(v,int(raw.get(str(v.pk),0))) for v in variants]
     for variant,quantity in items:
         if quantity>0: rows.append({'variant':variant,'product':variant.product,'quantity':quantity,'total':money(variant.product.full_price*quantity)})

@@ -7,6 +7,7 @@ from django.db import models
 from django.db.models.functions import Lower
 from django.utils import timezone
 from .catalog_media import catalog_image_url
+from .surfaces import SURFACE_CHOICES
 
 def money(value): return Decimal(value).quantize(Decimal('.01'),rounding=ROUND_HALF_UP)
 class UserManager(BaseUserManager):
@@ -61,7 +62,7 @@ class Product(models.Model):
     edition=models.CharField(max_length=100,blank=True)
     year=models.PositiveSmallIntegerField(null=True,blank=True)
     color=models.CharField(max_length=150,blank=True)
-    surface=models.CharField(max_length=30,default='FG')
+    surface=models.CharField(max_length=5,choices=SURFACE_CHOICES,default='FG')
     description=models.TextField()
     features=models.JSONField(default=list)
     images=models.JSONField(default=list)
@@ -117,15 +118,57 @@ class ProductPhoto(models.Model):
                 if f.format not in ('JPEG','PNG','WEBP') or f.width*f.height>20_000_000: raise ValueError()
                 f.verify(); self.image.seek(0)
             except Exception: raise ValidationError('Usa una imagen PNG,JPEG o WebP valida.')
+
+class ProductSurface(models.Model):
+    product=models.ForeignKey(Product,related_name='surface_variants',on_delete=models.CASCADE)
+    code=models.CharField(max_length=5,choices=SURFACE_CHOICES)
+    images=models.JSONField(default=list)
+    source_url=models.URLField(blank=True,max_length=1500)
+    generated=models.BooleanField(default=False)
+    class Meta:
+        ordering=['code']
+        constraints=[models.UniqueConstraint(fields=['product','code'],name='unique_product_surface')]
+    def clean(self):
+        if not isinstance(self.images,list) or len(self.images)>12:
+            raise ValidationError('Las imágenes de suela deben ser una lista de hasta 12 rutas.')
+        for path in self.images:
+            if not isinstance(path,str) or not path.startswith(('store/products/','store/cutouts/','store/surface-variants/')) or '..' in path or '\\' in path:
+                raise ValidationError('Ruta de imagen de suela no permitida.')
+    @property
+    def gallery(self):
+        if self.code==self.product.surface:
+            product_gallery=self.product.gallery
+            if product_gallery:
+                return product_gallery
+        if self.images:
+            return [catalog_image_url(path) for path in self.images]
+        return []
+    @property
+    def label(self):
+        return dict(SURFACE_CHOICES).get(self.code,self.code)
+    def __str__(self): return f'{self.product.name} · {self.code}'
+
 class Variant(models.Model):
     product=models.ForeignKey(Product,related_name='variants',on_delete=models.CASCADE)
     size=models.PositiveSmallIntegerField(validators=[MinValueValidator(30),MaxValueValidator(50)])
     color=models.CharField(max_length=150,blank=True)
+    surface=models.CharField(max_length=5,choices=SURFACE_CHOICES,default='FG')
     available=models.BooleanField(default=True)
     quantity=models.PositiveIntegerField(default=5)
     class Meta:
         ordering=['size']
-        constraints=[models.UniqueConstraint(fields=['product','size','color'],name='unique_variant')]
+        constraints=[models.UniqueConstraint(fields=['product','size','color','surface'],name='unique_variant_surface')]
+    @property
+    def surface_option(self):
+        cached=getattr(self.product,'_prefetched_objects_cache',{}).get('surface_variants')
+        if cached is not None:
+            return next((option for option in cached if option.code==self.surface),None)
+        return self.product.surface_variants.filter(code=self.surface).first()
+    @property
+    def photo(self):
+        option=self.surface_option
+        gallery=option.gallery if option else []
+        return gallery[0] if gallery else self.product.photo
     def __str__(self): return f'{self.product.name} / EU{self.size}'
 class Favorite(models.Model):
     user=models.ForeignKey(User,on_delete=models.CASCADE)

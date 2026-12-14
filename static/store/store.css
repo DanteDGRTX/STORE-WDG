@@ -12,3 +12,8 @@
 .filter-panel legend{float:none;display:block;width:auto;padding:0 0 10px}.filter-panel fieldset{clear:both}.price-range input{width:0!important;flex:1;min-width:0}
 @media(max-width:900px){.hero-visual>a{width:90%;margin:0 0 45px}.hero-visual{margin-top:25px}}
 @media(max-width:600px){.filter-panel fieldset{display:block;width:100%;margin:20px 0}.filter-panel legend{font-size:14px}.filter-panel .check{font-size:13px}.hero-visual>a{width:106%;margin:0 -3% 38px}.hero-visual{min-height:310px}.card-body .button{font-size:13px}.card-note{font-size:10px}.brand-tile small{font-size:11px}}
+.surface-filter-option{align-items:flex-start;gap:10px}
+.surface-filter-option>span:first-of-type{display:grid;gap:2px;flex:1;line-height:1.35}
+.surface-filter-option strong{font-size:13px;color:#e2e8f0}
+.surface-filter-option small{font-size:10px;line-height:1.4;color:#93a2b4}
+.surface-count{margin-left:auto;min-width:24px;padding:1px 6px;border:1px solid #465365;border-radius:99px;text-align:center;font-size:10px;color:#aab5c3}
