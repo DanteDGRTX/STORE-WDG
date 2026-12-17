@@ -36,6 +36,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-savage-beauty-FG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+        "generated": true
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/products/nike-mercurial-cr7-savage-beauty-1.jpg",
+          "store/products/nike-mercurial-cr7-savage-beauty-2.jpg",
+          "store/products/nike-mercurial-cr7-savage-beauty-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+        "generated": false
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-savage-beauty-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-savage-beauty-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-savage-beauty-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-elite-cr7-savage-beauty",
+        "generated": true
+      }
     ]
   },
   {
@@ -75,6 +119,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-natural-diamond-FG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+        "generated": true
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/products/nike-mercurial-cr7-natural-diamond-1.jpg",
+          "store/products/nike-mercurial-cr7-natural-diamond-2.jpg",
+          "store/products/nike-mercurial-cr7-natural-diamond-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+        "generated": false
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-natural-diamond-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-natural-diamond-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-natural-diamond-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-iv-ag-cr7",
+        "generated": true
+      }
     ]
   },
   {
@@ -114,6 +202,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-cr7-discovery-1.jpg",
+          "store/products/nike-mercurial-cr7-discovery-2.jpg",
+          "store/products/nike-mercurial-cr7-discovery-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-discovery-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-discovery-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-discovery-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-discovery-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7-seaweed-volt",
+        "generated": true
+      }
     ]
   },
   {
@@ -153,6 +285,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-cr7-forged-for-greatness-1.jpg",
+          "store/products/nike-mercurial-cr7-forged-for-greatness-2.jpg",
+          "store/products/nike-mercurial-cr7-forged-for-greatness-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-forged-for-greatness-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-forged-for-greatness-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-forged-for-greatness-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-forged-for-greatness-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-cr7",
+        "generated": true
+      }
     ]
   },
   {
@@ -192,6 +368,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-cr7-born-leader-1.jpg",
+          "store/products/nike-mercurial-cr7-born-leader-2.jpg",
+          "store/products/nike-mercurial-cr7-born-leader-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-born-leader-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-born-leader-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-born-leader-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-cr7-born-leader-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-vi-fg-elite-cr7-chapter-6-born-leader-clear-jade-vivid-gold-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -231,6 +451,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-neymar-written-in-the-stars-1.jpg",
+          "store/products/nike-mercurial-neymar-written-in-the-stars-2.jpg",
+          "store/products/nike-mercurial-neymar-written-in-the-stars-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-written-in-the-stars-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-written-in-the-stars-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-written-in-the-stars-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-written-in-the-stars-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-superfly-v-fg-elite-njr-written-in-the-stars-blue-orbit-white-armory-navy",
+        "generated": true
+      }
     ]
   },
   {
@@ -270,6 +534,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-neymar-puro-fenomeno-1.jpg",
+          "store/products/nike-mercurial-neymar-puro-fenomeno-2.jpg",
+          "store/products/nike-mercurial-neymar-puro-fenomeno-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-puro-fenomeno-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-puro-fenomeno-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-puro-fenomeno-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-puro-fenomeno-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-xi-fg-njr-puro-fenomeno-racer-blue-black-chrome",
+        "generated": true
+      }
     ]
   },
   {
@@ -309,6 +617,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-neymar-meu-jogo-1.jpg",
+          "store/products/nike-mercurial-neymar-meu-jogo-2.jpg",
+          "store/products/nike-mercurial-neymar-meu-jogo-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-meu-jogo-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-meu-jogo-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-meu-jogo-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-meu-jogo-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg",
+        "generated": true
+      }
     ]
   },
   {
@@ -348,6 +700,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-neymar-silencio-1.jpg",
+          "store/products/nike-mercurial-neymar-silencio-2.jpg",
+          "store/products/nike-mercurial-neymar-silencio-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-silencio-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-silencio-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-silencio-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-silencio-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-12-fg-njr-silencio-white-challenge-red-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -387,6 +783,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/nike-mercurial-neymar-jogo-prismatico-1.jpg",
+          "store/products/nike-mercurial-neymar-jogo-prismatico-2.jpg",
+          "store/products/nike-mercurial-neymar-jogo-prismatico-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-jogo-prismatico-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-jogo-prismatico-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-jogo-prismatico-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/nike-mercurial-neymar-jogo-prismatico-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/nike-mercurial-vapor-13-fg-njr-njr-jogo-prismatico-white-black-racer-blue-volt",
+        "generated": true
+      }
     ]
   },
   {
@@ -426,6 +866,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-17-1-dust-storm-1.jpg",
+          "store/products/adidas-nemeziz-17-1-dust-storm-2.jpg",
+          "store/products/adidas-nemeziz-17-1-dust-storm-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-1-dust-storm-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-1-dust-storm-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-1-dust-storm-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-1-dust-storm-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -465,6 +949,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-17-plus-dust-storm-1.jpg",
+          "store/products/adidas-nemeziz-17-plus-dust-storm-2.jpg",
+          "store/products/adidas-nemeziz-17-plus-dust-storm-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-plus-dust-storm-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-plus-dust-storm-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-plus-dust-storm-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-17-plus-dust-storm-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-fg-elite-dust-storm-footwear-white-solar-yellow-core-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -503,6 +1031,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-messi-17-1-cold-blooded-1.jpg",
+          "store/products/adidas-nemeziz-messi-17-1-cold-blooded-2.jpg",
+          "store/products/adidas-nemeziz-messi-17-1-cold-blooded-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-messi-17-1-cold-blooded-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-messi-17-1-cold-blooded-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-messi-17-1-cold-blooded-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-messi-17-1-cold-blooded-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-17-1-fg",
+        "generated": true
+      }
     ]
   },
   {
@@ -541,6 +1113,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-18-1-energy-mode-1.jpg",
+          "store/products/adidas-nemeziz-18-1-energy-mode-2.jpg",
+          "store/products/adidas-nemeziz-18-1-energy-mode-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-1-energy-mode-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-1-energy-mode-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-1-energy-mode-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-1-energy-mode-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-1-sg-1",
+        "generated": true
+      }
     ]
   },
   {
@@ -580,6 +1196,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-18-plus-team-mode-1.jpg",
+          "store/products/adidas-nemeziz-18-plus-team-mode-2.jpg",
+          "store/products/adidas-nemeziz-18-plus-team-mode-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-plus-team-mode-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-plus-team-mode-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-plus-team-mode-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-18-plus-team-mode-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-18-fg-team-mode-blue-footwear-white",
+        "generated": true
+      }
     ]
   },
   {
@@ -618,6 +1278,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-19-1-hard-wired-1.png",
+          "store/products/adidas-nemeziz-19-1-hard-wired-2.jpg",
+          "store/products/adidas-nemeziz-19-1-hard-wired-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-hard-wired-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-hard-wired-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-hard-wired-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-hard-wired-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-hard-wired-shock-pink-core-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -657,6 +1361,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-19-plus-mutator-1.jpg",
+          "store/products/adidas-nemeziz-19-plus-mutator-2.jpg",
+          "store/products/adidas-nemeziz-19-plus-mutator-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-plus-mutator-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-plus-mutator-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-plus-mutator-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-plus-mutator-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      }
     ]
   },
   {
@@ -695,6 +1443,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-19-1-mutator-1.jpg",
+          "store/products/adidas-nemeziz-19-1-mutator-2.jpg",
+          "store/products/adidas-nemeziz-19-1-mutator-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-mutator-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-mutator-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-mutator-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-19-1-mutator-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-19-1-fg-mutator-footwear-white-royal-blue",
+        "generated": true
+      }
     ]
   },
   {
@@ -734,6 +1526,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-plus-precision-to-blur-1.jpg",
+          "store/products/adidas-nemeziz-plus-precision-to-blur-2.jpg",
+          "store/products/adidas-nemeziz-plus-precision-to-blur-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-plus-precision-to-blur-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-plus-precision-to-blur-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-plus-precision-to-blur-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-plus-precision-to-blur-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-fg-precision-to-blur-energy-ink-signal-pink-signal-green",
+        "generated": true
+      }
     ]
   },
   {
@@ -772,6 +1608,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/adidas-nemeziz-1-superlative-1.jpg",
+          "store/products/adidas-nemeziz-1-superlative-2.jpg",
+          "store/products/adidas-nemeziz-1-superlative-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-1-superlative-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-1-superlative-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-1-superlative-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/adidas-nemeziz-1-superlative-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/adidas-nemeziz-1-fg-superlative-royal-blue-footwear-white-solar-yellow",
+        "generated": true
+      }
     ]
   },
   {
@@ -810,6 +1690,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-ultra-1-2-spectra-1.jpg",
+          "store/products/puma-ultra-1-2-spectra-2.jpg",
+          "store/products/puma-ultra-1-2-spectra-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-ultra-1-2-spectra-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-ultra-1-2-spectra-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-ultra-1-2-spectra-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-ultra-1-2-spectra-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-1-2-fg-elite-spectra-puma-white-red-blast-puma-silver",
+        "generated": true
+      }
     ]
   },
   {
@@ -848,6 +1772,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-ultra-ultimate-energy-1.jpg",
+          "store/products/puma-ultra-ultimate-energy-2.jpg",
+          "store/products/puma-ultra-ultimate-energy-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-ultra-ultimate-energy-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-ultra-ultimate-energy-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-ultra-ultimate-energy-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-ultra-ultimate-energy-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-energy-luminous-pink-ultra-blue-yellow-alert",
+        "generated": true
+      }
     ]
   },
   {
@@ -886,6 +1854,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-ultra-6-ultimate-untamed-1.jpg",
+          "store/products/puma-ultra-6-ultimate-untamed-2.jpg",
+          "store/products/puma-ultra-6-ultimate-untamed-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-ultra-6-ultimate-untamed-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-ultra-6-ultimate-untamed-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-ultra-6-ultimate-untamed-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-ultra-6-ultimate-untamed-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-ultra-ultimate-fg-elite-untamed-ultra-blue-puma-white-glowing-red",
+        "generated": true
+      }
     ]
   },
   {
@@ -924,6 +1936,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-future-z-2-3-instinct-1.jpg",
+          "store/products/puma-future-z-2-3-instinct-2.jpg",
+          "store/products/puma-future-z-2-3-instinct-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-future-z-2-3-instinct-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-future-z-2-3-instinct-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-future-z-2-3-instinct-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-future-z-2-3-instinct-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-2-3-fg-orange-black",
+        "generated": true
+      }
     ]
   },
   {
@@ -962,6 +2018,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-future-z-1-4-fastest-1.jpg",
+          "store/products/puma-future-z-1-4-fastest-2.jpg",
+          "store/products/puma-future-z-1-4-fastest-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-future-z-1-4-fastest-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-future-z-1-4-fastest-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-future-z-1-4-fastest-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-future-z-1-4-fastest-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-z-1-4-fg",
+        "generated": true
+      }
     ]
   },
   {
@@ -1000,6 +2100,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-future-ultimate-pursuit-1.jpg",
+          "store/products/puma-future-ultimate-pursuit-2.jpg",
+          "store/products/puma-future-ultimate-pursuit-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-future-ultimate-pursuit-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-future-ultimate-pursuit-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-future-ultimate-pursuit-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-future-ultimate-pursuit-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-ultimate-fg",
+        "generated": true
+      }
     ]
   },
   {
@@ -1038,6 +2182,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-future-8-ultimate-hot-pursuit-1.jpg",
+          "store/products/puma-future-8-ultimate-hot-pursuit-2.jpg",
+          "store/products/puma-future-8-ultimate-hot-pursuit-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-future-8-ultimate-hot-pursuit-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-future-8-ultimate-hot-pursuit-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-future-8-ultimate-hot-pursuit-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-future-8-ultimate-hot-pursuit-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-future-8-ultimate-fg",
+        "generated": true
+      }
     ]
   },
   {
@@ -1076,6 +2264,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-king-ultimate-forever-faster-1.jpg",
+          "store/products/puma-king-ultimate-forever-faster-2.jpg",
+          "store/products/puma-king-ultimate-forever-faster-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-king-ultimate-forever-faster-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-king-ultimate-forever-faster-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-king-ultimate-forever-faster-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-king-ultimate-forever-faster-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-king-ultimate-fg-elite-forever-faster-sun-stream-puma-black-sunset-glow",
+        "generated": true
+      }
     ]
   },
   {
@@ -1114,6 +2346,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/surface-variants/puma-one-1-illuminate-FG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+        "generated": true
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/products/puma-one-1-illuminate-1.jpg",
+          "store/products/puma-one-1-illuminate-2.jpg",
+          "store/products/puma-one-1-illuminate-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+        "generated": false
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-one-1-illuminate-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-one-1-illuminate-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-one-1-illuminate-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-one-1-il-ag-illuminate-pack-color-shift-biscay-green",
+        "generated": true
+      }
     ]
   },
   {
@@ -1152,6 +2428,50 @@
       43,
       44,
       45
+    ],
+    "surface_variants": [
+      {
+        "code": "FG",
+        "images": [
+          "store/products/puma-evospeed-1-4-electric-blue-1.jpg",
+          "store/products/puma-evospeed-1-4-electric-blue-2.jpg",
+          "store/products/puma-evospeed-1-4-electric-blue-3.jpg"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+        "generated": false
+      },
+      {
+        "code": "AG",
+        "images": [
+          "store/surface-variants/puma-evospeed-1-4-electric-blue-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "TF",
+        "images": [
+          "store/surface-variants/puma-evospeed-1-4-electric-blue-TF.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "IN",
+        "images": [
+          "store/surface-variants/puma-evospeed-1-4-electric-blue-IN.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+        "generated": true
+      },
+      {
+        "code": "FG/AG",
+        "images": [
+          "store/surface-variants/puma-evospeed-1-4-electric-blue-FG-AG.png"
+        ],
+        "source_url": "https://www.bootsplug.com/products/puma-evospeed-1-4-fg",
+        "generated": true
+      }
     ]
   }
 ]

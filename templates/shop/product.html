@@ -18,7 +18,7 @@
         {% else %}<span class="muted">Sin opiniones todavía.</span>{% endif %}
       </div>
       <p class="product-description">{{ product.description|truncatewords:36 }}</p>
-      <div class="feature-pills">{% for feature in product.features %}<span>{{ feature }}</span>{% endfor %}</div>
+      <div class="feature-pills">{% for feature in product.features %}{% if feature|lower|slice:":5" != 'tacos' %}<span>{{ feature }}</span>{% endif %}{% endfor %}<span>Suela {{ selected_surface.code }}</span></div>
       <p class="product-meta">Suela {{ selected_surface.code }} · {{ surface_details }} · {{ product.color }}</p>
       <fieldset class="surface-picker" aria-label="Elige el tipo de suela">
         <legend>Elige tu suela</legend>
@@ -43,7 +43,7 @@
         </button>
         {% endfor %}
       </div>
-      <p class="gallery-caption">{% if selected_surface.generated %}Representación generada de la variante {{ selected_surface.code }}.{% else %}Fotografías de referencia de la variante {{ selected_surface.code }}.{% endif %} Compra y envío simulados.</p>
+      <p class="gallery-caption">Imagen referencial de la variante {{ selected_surface.code }}. Disponibilidad y compra simuladas.</p>
     </div>
     <div class="purchase-panel" id="elegir-talla">
       <form action="{% url 'cart_add' %}" method="post">

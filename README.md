@@ -12,7 +12,7 @@
 
 </div>
 
-> **Pagos 100 % simulados.** Esta tienda permite probar compras, adelantos, saldos y devoluciones. No está conectada a una pasarela de pagos y no solicita datos de tarjetas reales. Los precios, el stock, las compras al proveedor y los envíos son demostrativos.
+> **Proyecto académico sin fines de lucro.** Esta página web es un trabajo académico sin fines de lucro. No existe afiliación ni autorización comercial implícita de Nike, Adidas, Puma ni de proveedores. Las marcas, fotografías y demás contenidos pertenecen a sus titulares; las imágenes de variantes se muestran con fines ilustrativos. El catálogo, disponibilidad, stock, precios, compras al proveedor, pagos y envíos son simulados. El sitio no realiza ventas ni despachos reales. Este aviso informa el propósito del proyecto y no sustituye permisos/licencias de uso.
 
 ## La experiencia
 
@@ -46,7 +46,7 @@ Las capturas corresponden a la aplicación implementada, con una sesión públic
 | Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 30 |
 | **Total** | **Tres marcas de fútbol** | **30** | **90** |
 
-Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda, también en miniaturas, carrito y resumen de compra. El catálogo inicial crea 210 variantes. Las suelas FG, AG, TF, IN y FG/AG tienen descripciones y conteos en los filtros; la tienda muestra únicamente los tipos configurados para cada modelo. Al elegir otra suela en la ficha, cambia la galería y se filtran las tallas para esa variante. La suela elegida también se conserva en el carrito y en el resumen del pedido. Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías de referencia tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda. Además, cada modelo tiene cuatro imágenes ilustrativas de las suelas alternativas: en total, 120 imágenes PNG separadas. Los cinco tipos FG, AG, TF, IN y FG/AG están disponibles como opciones de demostración en cada ficha y en los filtros. Al elegir otra suela cambia la galería y se filtran las tallas para esa variante. La suela elegida también se conserva en el carrito y en el resumen del pedido. El seed crea 1,050 combinaciones simuladas de modelo, suela y talla (30 × 5 × 7). Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
 
 La guía de superficies distingue FG para césped natural firme, AG para césped artificial, TF para turf de césped corto e IN para superficies interiores lisas. FG/AG se muestra solo cuando el modelo está identificado para ambas superficies. Consulta las guías de [adidas Soccer](https://www.adidas.com/us/soccer), [Turf Cleats](https://www.adidas.com/us/cleats-turf) y [Indoor Soccer Shoes](https://www.adidas.com/us/soccer-shoes-indoor). La compatibilidad de cada variante se registra en su modelo y no se infiere a partir de la marca.
 

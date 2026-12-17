@@ -1,6 +1,6 @@
 # Guía Gemini para imágenes de variantes de suela
 
-Este catálogo tiene **30 modelos**: 27 con variante base FG y 3 con variante base AG. Para mostrar todos los tipos del filtro en cada ficha, faltan **120 imágenes conceptuales**: cuatro por modelo, excluyendo su variante base existente. La lista de abajo indica qué generar y cómo nombrarlo.
+Este catálogo tiene **30 modelos**, y ahora incluye los cinco tipos de suela (FG, AG, TF, IN y FG/AG) en cada ficha. Se integraron **120 PNG ilustrativos**, cuatro por modelo, conservando la opción base existente. Los archivos están en `static/store/surface-variants/`; `catalog/products.json` relaciona cada ruta con su modelo y código de suela.
 
 ## Flujo de trabajo en Gemini
 
@@ -29,13 +29,13 @@ Esto es un mockup visual conceptual, no una fotografía oficial ni confirmación
 - **IN:** suela plana de goma para cancha lisa/futsal, con dibujo de agarre y sin tacos que sobresalgan.
 - **FG/AG:** placa híbrida de uso mixto, patrón de tacos moderado y distribuido; no la presentes como universal ni añadas especificaciones de seguridad. El diseño real depende del fabricante.
 
-**Control de calidad:** si Gemini cambia el upper/color, muestra una suela incorrecta o no entrega alfa transparente, no uses ese archivo como foto de producto. Reintenta con “corrige solo la suela; congela todo lo demás” o usa una referencia adicional. Las combinaciones generadas se marcan en el sitio como representación generada; verifica con proveedor cada variante real antes de venderla como disponible.
+**Control de calidad:** si Gemini cambia el upper/color, muestra una suela incorrecta o no entrega alfa transparente, no uses ese archivo como foto de producto. Reintenta con “corrige solo la suela; congela todo lo demás” o usa una referencia adicional. En la página, todas las variantes usan el mismo texto de imagen referencial; el pie de página aclara que imágenes, disponibilidad y stock son demostrativos. Verifica con el proveedor la compatibilidad física antes de presentarla como especificación de producto real.
 
 ## Lista de variantes y nombres de archivo
 
 Ruta de salida para todas: `static/store/surface-variants/`. Usa exactamente el código en mayúsculas. La imagen de referencia está en `static/` y aparece en la tercera columna. La variante base indicada ya existe y no se vuelve a generar.
 
-| Modelo del catálogo | Base existente | Foto de referencia | Generar y guardar como |
+| Modelo del catálogo | Base existente | Foto de referencia | Archivo de variante integrado |
 |---|---:|---|---|
 | Nike Mercurial Superfly IV CR7 Savage Beauty (`nike-mercurial-cr7-savage-beauty`) | AG | `store/products/nike-mercurial-cr7-savage-beauty-1.jpg` | `nike-mercurial-cr7-savage-beauty-FG.png` (FG)<br>`nike-mercurial-cr7-savage-beauty-TF.png` (TF)<br>`nike-mercurial-cr7-savage-beauty-IN.png` (IN)<br>`nike-mercurial-cr7-savage-beauty-FG-AG.png` (FG/AG) |
 | Nike Mercurial Superfly IV CR7 Natural Diamond (`nike-mercurial-cr7-natural-diamond`) | AG | `store/products/nike-mercurial-cr7-natural-diamond-1.jpg` | `nike-mercurial-cr7-natural-diamond-FG.png` (FG)<br>`nike-mercurial-cr7-natural-diamond-TF.png` (TF)<br>`nike-mercurial-cr7-natural-diamond-IN.png` (IN)<br>`nike-mercurial-cr7-natural-diamond-FG-AG.png` (FG/AG) |
@@ -68,9 +68,9 @@ Ruta de salida para todas: `static/store/surface-variants/`. Usa exactamente el 
 | Puma One 1 Illuminate (`puma-one-1-illuminate`) | AG | `store/products/puma-one-1-illuminate-1.jpg` | `puma-one-1-illuminate-FG.png` (FG)<br>`puma-one-1-illuminate-TF.png` (TF)<br>`puma-one-1-illuminate-IN.png` (IN)<br>`puma-one-1-illuminate-FG-AG.png` (FG/AG) |
 | Puma evoSPEED 1.4 Electric Blue (`puma-evospeed-1-4-electric-blue`) | FG | `store/products/puma-evospeed-1-4-electric-blue-1.jpg` | `puma-evospeed-1-4-electric-blue-AG.png` (AG)<br>`puma-evospeed-1-4-electric-blue-TF.png` (TF)<br>`puma-evospeed-1-4-electric-blue-IN.png` (IN)<br>`puma-evospeed-1-4-electric-blue-FG-AG.png` (FG/AG) |
 
-## Integración posterior
+## Integración actual
 
-Al recibir los 120 archivos en la ruta convenida, asociar cada PNG al modelo/código en `catalog/products.json` como `surface_variants` con `generated: true`, respetando la variante real base existente. Después ejecutar `python manage.py seed_catalog` para crear las opciones e inventario demo. El selector y los filtros de suela ya están implementados en el proyecto.
+Las cuatro variantes alternativas de cada modelo ya están recortadas a PNG individuales y asociadas en `catalog/products.json`; el registro interno conserva la procedencia ilustrativa. Ejecuta `python manage.py seed_catalog` para actualizar la base de datos local y crear las tallas de demostración. La interfaz muestra las cinco opciones y cambia galería y tallas al seleccionarlas. El stock sigue siendo simulado y el sitio declara que no realiza ventas ni despachos reales.
 
 ### Referencias oficiales
 
