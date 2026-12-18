@@ -1,0 +1,31 @@
+.container.catalog-page {
+  width: calc(100% - clamp(24px, 3vw, 72px));
+  max-width: none;
+}
+
+.catalog-page .catalog-layout {
+  align-items: start;
+}
+
+.catalog-page .catalog-results {
+  min-width: 0;
+}
+
+.catalog-page .catalog-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: clamp(14px, 1.4vw, 26px);
+}
+
+.catalog-page .catalog-grid .card-photo {
+  height: clamp(170px, 15vw, 260px);
+}
+
+@media (max-width: 600px) {
+  .catalog-page .catalog-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  }
+
+  .catalog-page .catalog-grid .card-photo {
+    height: 155px;
+  }
+}

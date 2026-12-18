@@ -1,5 +1,8 @@
 {% extends 'shop/base.html' %}
+{% load static %}
 {% block title %}Catálogo · Willyam Store{% endblock %}
+{% block main_class %}catalog-page{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/catalog-layout.css' %}">{% endblock %}
 {% block content %}
 <div class="page-heading">
   <span class="eyebrow">NIKE · ADIDAS · PUMA</span>
