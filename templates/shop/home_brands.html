@@ -1,0 +1,13 @@
+<section class="brand-collection brand-home" aria-labelledby="home-brands-title">
+  <div class="section-heading">
+    <div><span class="eyebrow">ELIGE TU MARCA</span><h2 id="home-brands-title">Explora las marcas</h2></div>
+    <a class="text-link" href="{% url 'brands' %}" data-open-brands>Ver todas las marcas</a>
+  </div>
+  <div class="brand-showcase">
+    {% for group in brand_groups %}
+    <a class="brand-spotlight brand-{{ group.code }}" href="{% url 'brands' %}?marca={{ group.code }}" data-open-brands="{{ group.code }}" aria-label="Explorar modelos {{ group.name }}">
+      {% include 'shop/brand_spotlight.html' %}
+    </a>
+    {% endfor %}
+  </div>
+</section>

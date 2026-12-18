@@ -1,6 +1,8 @@
 from django.urls import path
 from . import views as v
+from .brand_explorer import brands
 urlpatterns=[path('',v.home,name='home'),path('productos/',v.catalog,name='catalog'),path('productos/<slug:slug>/',v.product,name='product'),
+path('marcas/',brands,name='brands'),
 path('carrito/',v.cart,name='cart'),path('carrito/agregar/',v.cart_add,name='cart_add'),path('carrito/actualizar/',v.cart_update,name='cart_update'),
 path('favoritos/',v.favorites,name='favorites'),path('favoritos/<int:pk>/',v.favorite,name='favorite'),
 path('cuenta/',v.account,name='account'),path('cuenta/crear/',v.register,name='register'),path('cuenta/ingresar/',v.sign_in,name='login'),path('cuenta/salir/',v.sign_out,name='logout'),path('cuenta/recuperar/',v.recover,name='recover'),path('cuenta/codigo/',v.recovery_code,name='recovery_code'),path('cuenta/exportar/',v.export_account,name='export_account'),path('cuenta/eliminar/',v.delete_account,name='delete_account'),

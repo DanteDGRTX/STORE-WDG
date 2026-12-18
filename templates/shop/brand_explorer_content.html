@@ -1,0 +1,41 @@
+<section class="brand-explorer" data-brand-explorer data-in-dialog="{% if in_dialog %}true{% else %}false{% endif %}" aria-labelledby="brand-explorer-title">
+  <header class="brand-explorer-heading">
+    <span class="eyebrow">COLECCIÓN WILLYAM STORE</span>
+    {% if in_dialog %}<h2 id="brand-explorer-title">Explora las marcas</h2>
+    {% else %}<h1 id="brand-explorer-title">Explora las marcas</h1>{% endif %}
+    <p>Selecciona una marca para descubrir sus modelos.</p>
+  </header>
+  <div class="brand-showcase" role="tablist" aria-label="Marcas">
+    {% for group in brand_groups %}
+    <a class="brand-spotlight brand-{{ group.code }}" id="brand-tab-{{ group.code }}"
+       href="{% url 'brands' %}?marca={{ group.code }}" data-brand-tab="{{ group.code }}"
+       role="tab" aria-controls="brand-panel-{{ group.code }}"
+       aria-selected="{% if group.code == active_brand %}true{% else %}false{% endif %}"
+       tabindex="{% if group.code == active_brand %}0{% else %}-1{% endif %}">
+      {% include 'shop/brand_spotlight.html' %}
+    </a>
+    {% endfor %}
+  </div>
+  {% for group in brand_groups %}
+  <section class="brand-model-panel" id="brand-panel-{{ group.code }}" role="tabpanel"
+           aria-labelledby="brand-tab-{{ group.code }}" data-brand-panel="{{ group.code }}"
+           {% if group.code != active_brand %}hidden{% endif %}>
+    <div class="brand-panel-heading">
+      <div><span class="eyebrow">MODELOS</span><h3>{{ group.name }} <small>{{ group.count }} modelo{{ group.count|pluralize }}</small></h3></div>
+      <a class="text-link" href="{% url 'catalog' %}?marca={{ group.code }}">Ver catálogo {{ group.name }}</a>
+    </div>
+    <div class="brand-model-grid">
+      {% for item in group.models %}
+      <a class="brand-model-card" href="{% url 'product' item.slug %}">
+        <span class="brand-model-image">
+          {% if item.brand_preview %}<img src="{{ item.brand_preview }}" alt="" loading="lazy" decoding="async" width="320" height="220">{% endif %}
+        </span>
+        <span class="brand-model-copy"><small>{{ item.series }}</small><strong>{{ item.name }}</strong><span>Ver modelo <span aria-hidden="true">→</span></span></span>
+      </a>
+      {% empty %}
+      <p class="muted">No hay modelos disponibles de esta marca por ahora.</p>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</section>

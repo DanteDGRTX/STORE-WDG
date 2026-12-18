@@ -1,0 +1,12 @@
+{% load static %}
+<span class="brand-identity">
+  <img src="{% static group.logo %}" alt="" width="42" height="42">
+  <strong>{{ group.name }}</strong>
+</span>
+<span class="brand-visual">
+  {% if group.spotlight_image %}<img src="{{ group.spotlight_image }}" alt="" width="640" height="440">{% endif %}
+</span>
+<span class="brand-reference">
+  <span>{{ group.description }}</span>
+  {% if group.spotlight %}<strong>{{ group.spotlight.name }}</strong>{% endif %}
+</span>
