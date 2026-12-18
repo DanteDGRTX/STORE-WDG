@@ -25,6 +25,7 @@ TECHNOLOGIES = {
     'torsionsystem': ('Torsion System', 'Sistema de placa dividido que acompaña los movimientos de torsión del pie.'),
     'matryx': ('MATRYXEVO', 'Material textil ligero diseñado para combinar soporte y resistencia.'),
     'speedunit': ('SpeedUnit', 'Placa ligera de PEBAX orientada a la tracción durante la aceleración.'),
+    'speedtrack': ('SpeedTrack', 'Zona central reforzada de la placa, con un antepié más flexible.'),
     'ultraweave': ('ULTRAWEAVE', 'Tejido ligero de elasticidad multidireccional en la parte superior.'),
     'speedplate': ('SPEEDPLATE', 'Placa de doble densidad diseñada para tracción e impulso.'),
     'speedsystem': ('SPEEDSYSTEM', 'Sistema de placa, refuerzo del talón y tacos diseñado para la aceleración.'),
@@ -39,6 +40,12 @@ TECHNOLOGIES = {
     'kleather': ('K-Leather', 'Cuero suave aplicado en zonas de contacto con el balón.'),
     'rapidsprint': ('RAPIDSPRINT', 'Placa ligera con talón externo y disposición de tacos para apoyar los giros.'),
     'synthetic': ('Cubierta sintética', 'Material ligero y flexible con una superficie texturada para el contacto con el balón.'),
+    'heelpad': ('Acolchado del talón', 'El acolchado interior aporta comodidad en la zona del talón.'),
+}
+
+PLATE_TECHNOLOGIES = {
+    'chevron', 'anatomic', 'split', 'aerowtrac', 'torsionframe', 'torsionsystem',
+    'speedunit', 'speedtrack', 'speedplate', 'speedsystem', 'dynamicmotion', 'rapidsprint',
 }
 
 
@@ -172,8 +179,8 @@ MODEL_DETAILS = {
         'https://www.soccerbible.com/performance/football-boots/2018/05/puma-launch-the-one-191-illuminate-pack/amp/'),
     'puma-evospeed-1-4-electric-blue': entry(
         'evoSPEED 1.4 Electric Blue pertenece a la línea ligera de velocidad de PUMA.',
-        'synthetic',
-        'https://www.soccerbible.com/performance/football-boots/2015/07/puma-evospeed-14-total-eclipse/',
+        'heelpad speedtrack',
+        'https://soccercleats101.com/2016/01/04/what-is-new-with-the-puma-evospeed-1-4/',
         'La familia 1.4 tuvo versiones sintéticas y de cuero. Confirma el material de esta edición.'),
 }
 
@@ -185,4 +192,6 @@ def model_details(slug):
     return {
         **detail,
         'technologies': [TECHNOLOGIES[key] for key in detail['technologies']],
+        'upper_technologies': [TECHNOLOGIES[key] for key in detail['technologies'] if key not in PLATE_TECHNOLOGIES],
+        'plate_technologies': [TECHNOLOGIES[key] for key in detail['technologies'] if key in PLATE_TECHNOLOGIES],
     }

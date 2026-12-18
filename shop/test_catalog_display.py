@@ -25,7 +25,7 @@ class CatalogDisplayTests(TestCase):
                     Variant.objects.create(product=product, surface=surface, size=size)
             return product
 
-        cls.nike = make_product('nike-mixto', 'nike', {'FG': [39, 40], 'IN': [40], 'TF': [39]})
+        cls.nike = make_product('nike-mixto', 'nike', {'FG': [39, 40], 'IN': [40], 'TF': [39], 'FG/AG': [40]})
         cls.other_nike = make_product('nike-natural', 'nike', {'FG': [40]})
         cls.puma = make_product('puma-interior', 'puma', {'FG': [39], 'IN': [39]})
 
@@ -64,3 +64,11 @@ class CatalogDisplayTests(TestCase):
         self.assertEqual(response.context['selected_surface_code'], 'IN')
         self.assertIn('nike-mixto-IN.png', response.context['gallery'][0])
         self.assertContains(response, 'Campos recomendados')
+
+    def test_combined_surface_is_encoded_in_the_product_link(self):
+        response = self.client.get(reverse('catalog'), {'suela': 'FG/AG'})
+        card = response.context['page'].object_list[0]
+        self.assertEqual(card.card_surface, 'FG/AG')
+        self.assertTrue(card.card_url.endswith('?suela=FG%2FAG'))
+        detail = self.client.get(card.card_url)
+        self.assertEqual(detail.context['selected_surface_code'], 'FG/AG')
