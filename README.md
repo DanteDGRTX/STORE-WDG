@@ -123,10 +123,12 @@ python -m venv .venv
 .\.venv\Scripts\python.exe manage.py migrate
 .\.venv\Scripts\python.exe manage.py seed_catalog
 .\.venv\Scripts\python.exe manage.py bootstrap_admin --email TU_CORREO --output data/admin-private.json
-.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8010
+.\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8011
 ```
 
-Abrir [localhost:8010](http://127.0.0.1:8010). Reemplazar `TU_CORREO` por el correo del propietario. El comando de administración genera una contraseña aleatoria y la guarda en un archivo privado dentro de `data/`, excluido de Git. Al ingresar a administración por primera vez, se configura una aplicación autenticadora.
+En Windows, después de completar la instalación, puedes abrir `iniciar-local.cmd` con doble clic. Mantén su ventana abierta mientras usas la página y abre [localhost:8011](http://127.0.0.1:8011/). También puedes iniciar el servidor con el último comando del bloque anterior.
+
+Reemplaza `TU_CORREO` por el correo del propietario. El comando de administración genera una contraseña aleatoria y la guarda en un archivo privado dentro de `data/`, excluido de Git. Al ingresar a administración por primera vez, se configura una aplicación autenticadora.
 
 <details>
 <summary><strong>Comandos equivalentes para Linux y macOS</strong></summary>
@@ -139,7 +141,7 @@ python3 -m venv .venv
 .venv/bin/python manage.py migrate
 .venv/bin/python manage.py seed_catalog
 .venv/bin/python manage.py bootstrap_admin --email TU_CORREO --output data/admin-private.json
-.venv/bin/python manage.py runserver 127.0.0.1:8010
+.venv/bin/python manage.py runserver 127.0.0.1:8011
 ```
 
 </details>
