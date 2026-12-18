@@ -10,6 +10,7 @@ def plans(base,config=None):
     config=config or StoreConfig.current()
     out=[]
     for code,label,percent,markup in [('flexible','Pago flexible',20,config.flexible_markup),('preferred','Pago preferente',50,config.preferred_markup),('full','Pago completo',100,Decimal(0))]:
+        markup=Decimal(markup)
         price=money(base*(1+markup/100)+config.shipping_cost)
         advance=money(price*Decimal(percent)/100)
         out.append({'code':code,'label':label,'percent':percent,'total':price,'advance':advance,'balance':money(price-advance),'markup':markup})
