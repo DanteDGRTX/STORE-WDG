@@ -23,7 +23,8 @@ from .models import *
 from .forms import *
 from .services import cart_rows,plans,checkout_plans,add_cart,merge_cart,create_order,simulate_payment,change_status,TRANSITIONS
 from .security import client_ip
-from .surfaces import SURFACE_CHOICES,surface_details
+from .surfaces import SURFACE_CHOICES,SURFACE_SOURCES,surface_details,surface_guide
+from .model_details import model_details
 
 def safe_next(request,default='home'):
     url=request.POST.get('next') or request.GET.get('next','')
@@ -94,7 +95,7 @@ def product(request,slug):
     related=Product.objects.filter(active=True).exclude(pk=p.pk).prefetch_related('photos').order_by('-featured','name')
     if related_brand!='todas':
         related=related.filter(brand=related_brand)
-    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and selected_surface_code==p.surface and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':gallery,'surface_options':surface_options,'selected_surface':selected_surface,'surface_details':surface_details(selected_surface_code),'size_variants':size_variants,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':related,'related_brand':related_brand,'related_brands':[('todas','Todas'),*Product.BRANDS],'review_form':ReviewForm()})
+    return render(request,'shop/product.html',{'product':p,'hero_cutout':p.slug=='adidas-nemeziz-17-1-dust-storm' and selected_surface_code==p.surface and (settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'gallery':gallery,'surface_options':surface_options,'selected_surface':selected_surface,'selected_surface_code':selected_surface_code,'surface_details':surface_details(selected_surface_code),'surface_guide':surface_guide(selected_surface_code),'surface_sources':SURFACE_SOURCES,'model_details':model_details(p.slug),'size_variants':size_variants,'plans':plans(p.full_price),'reviews':reviews,'rating':reviews.aggregate(v=Avg('rating'))['v'],'related':related,'related_brand':related_brand,'related_brands':[('todas','Todas'),*Product.BRANDS],'review_form':ReviewForm()})
 @require_POST
 def cart_add(request):
     try:

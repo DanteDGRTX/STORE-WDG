@@ -1,7 +1,7 @@
 {% extends 'shop/base.html' %}
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}">{% endblock %}
 {% block content %}
 <nav class="breadcrumb" aria-label="Ruta">
   <a href="{% url 'catalog' %}">Calzado</a><span>/</span>
@@ -17,9 +17,13 @@
         {% if rating %}<span class="stars">★ {{ rating|floatformat:1 }}/5</span><span>{{ reviews.count }} opiniones</span>
         {% else %}<span class="muted">Sin opiniones todavía.</span>{% endif %}
       </div>
-      <p class="product-description">{{ product.description|truncatewords:36 }}</p>
-      <div class="feature-pills">{% for feature in product.features %}{% if feature|lower|slice:":5" != 'tacos' %}<span>{{ feature }}</span>{% endif %}{% endfor %}<span>Suela {{ selected_surface.code }}</span></div>
-      <p class="product-meta">Suela {{ selected_surface.code }} · {{ surface_details }} · {{ product.color }}</p>
+      <p class="product-description">{% if model_details %}{{ model_details.summary }}{% else %}{{ product.description|truncatewords:36 }}{% endif %}</p>
+      <div class="feature-pills">
+        {% if model_details %}{% for name,detail in model_details.technologies %}<span>{{ name }}</span>{% endfor %}
+        {% else %}{% for feature in product.features %}{% if feature|lower|slice:":5" != 'tacos' %}<span>{{ feature }}</span>{% endif %}{% endfor %}{% endif %}
+        <span>Suela {{ selected_surface_code }}</span>
+      </div>
+      <p class="product-meta">Suela {{ selected_surface_code }} · {{ surface_details }} · {{ product.color }}</p>
       <fieldset class="surface-picker" aria-label="Elige el tipo de suela">
         <legend>Elige tu suela</legend>
         <div class="surface-picker-options">
@@ -43,7 +47,7 @@
         </button>
         {% endfor %}
       </div>
-      <p class="gallery-caption">Imagen referencial de la variante {{ selected_surface.code }}. Disponibilidad y compra simuladas.</p>
+      <p class="gallery-caption">Imagen referencial de la variante {{ selected_surface_code }}. Disponibilidad y compra simuladas.</p>
     </div>
     <div class="purchase-panel" id="elegir-talla">
       <form action="{% url 'cart_add' %}" method="post">
@@ -107,12 +111,42 @@
     <a class="related-catalog" href="{% url 'catalog' %}{% if related_brand != 'todas' %}?marca={{ related_brand }}{% endif %}">Ver catálogo completo</a>
   </aside>
 </div>
-<details class="model-details">
-  <summary>Detalles del modelo</summary>
-  <p>{{ product.description }}</p>
-  <p class="muted">{{ product.color }} · Suela {{ selected_surface.label }}</p>
-  <a class="source-link" href="{{ product.source_url }}" target="_blank" rel="noopener noreferrer">Consultar referencia del modelo</a>
-</details>
+<section class="model-details" aria-labelledby="model-details-title">
+  <h2 id="model-details-title">Detalles del modelo</h2>
+  <p>{{ product.color }}</p>
+  <div class="model-detail-grid">
+    <div>
+      <h3>Tecnologías de la zapatilla</h3>
+      {% if model_details %}
+      <p>{{ model_details.summary }}</p>
+      <dl class="technology-list">
+        {% for name,detail in model_details.technologies %}
+        <div><dt>{{ name }}</dt><dd>{{ detail }}</dd></div>
+        {% endfor %}
+      </dl>
+      {% if model_details.note %}<p class="muted">{{ model_details.note }}</p>{% endif %}
+      <a class="source-link" href="{{ model_details.source }}" target="_blank" rel="noopener noreferrer">Referencia del modelo</a>
+      {% else %}
+      <p>{{ product.description }}</p>
+      {% if product.source_url %}<a class="source-link" href="{{ product.source_url }}" target="_blank" rel="noopener noreferrer">Referencia del modelo</a>{% endif %}
+      {% endif %}
+    </div>
+    {% if surface_guide %}
+    <div>
+      <h3>Suela {{ selected_surface_code }}</h3>
+      <dl class="technology-list">
+        <div><dt>Para qué sirve</dt><dd>{{ surface_guide.use }}</dd></div>
+        <div><dt>Construcción y tracción</dt><dd>{{ surface_guide.construction }}</dd></div>
+        <div><dt>Campos recomendados</dt><dd>{{ surface_guide.fields }}</dd></div>
+      </dl>
+      <p class="muted">Las configuraciones son ilustrativas. Confirma la compatibilidad de cada versión con la marca y el recinto.</p>
+      <div class="detail-sources">
+        {% for label,url in surface_sources %}<a class="source-link" href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>{% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
 <section class="product-plans">
   <div class="section-heading"><div><span class="eyebrow">ELIGE TU MODALIDAD</span><h2>El precio total, siempre claro</h2></div></div>
   <div class="plans-grid">

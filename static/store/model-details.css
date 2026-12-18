@@ -1,0 +1,61 @@
+.model-details {
+  margin: 0 0 44px;
+  padding: clamp(22px, 2.5vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #ffffff03;
+}
+
+.model-details h2 {
+  margin: 0 0 8px;
+}
+
+.model-details h3 {
+  margin: 0 0 16px;
+  font-size: 19px;
+}
+
+.model-details p,
+.technology-list dd {
+  line-height: 1.65;
+}
+
+.model-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 72px);
+  margin-top: 26px;
+}
+
+.technology-list {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 20px;
+}
+
+.technology-list dt {
+  font-weight: 700;
+}
+
+.technology-list dd {
+  margin: 3px 0 0;
+  color: var(--muted);
+}
+
+.detail-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.model-details .source-link {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .model-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
