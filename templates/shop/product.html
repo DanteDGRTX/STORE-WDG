@@ -1,6 +1,7 @@
 {% extends 'shop/base.html' %}
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
+{% block main_class %}product-page{% endblock %}
 {% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}">{% endblock %}
 {% block content %}
 <nav class="breadcrumb" aria-label="Ruta">
@@ -8,18 +9,21 @@
   <a href="{% url 'catalog' %}?marca={{ product.brand }}">{{ product.get_brand_display }}</a><span>/</span>
   <span>{{ product.series }}</span>
 </nav>
-<div class="product-stage">
+<div class="product-stage" id="product-stage">
   <section class="product-detail product-spotlight" aria-labelledby="selected-product-name">
-    <div class="product-intro">
+    <div class="product-intro product-intro-split">
+      <div class="product-heading">
       <span class="eyebrow">{{ product.get_brand_display }} · {{ product.year|default:'Fútbol' }}</span>
       <h1 id="selected-product-name">{{ product.name }}</h1>
       <div class="rating">
         {% if rating %}<span class="stars">★ {{ rating|floatformat:1 }}/5</span><span>{{ reviews.count }} opiniones</span>
         {% else %}<span class="muted">Sin opiniones todavía.</span>{% endif %}
       </div>
+      </div>
+      <div class="product-info">
       <p class="product-description">{% if model_details %}{{ model_details.summary }}{% else %}{{ product.description|truncatewords:36 }}{% endif %}</p>
       <div class="feature-pills">
-        {% if model_details %}{% for name,detail in model_details.technologies %}<span>{{ name }}</span>{% endfor %}
+        {% if model_details %}{% for name,detail in model_details.upper_technologies %}<span>{{ name }}</span>{% endfor %}
         {% else %}{% for feature in product.features %}{% if feature|lower|slice:":5" != 'tacos' %}<span>{{ feature }}</span>{% endif %}{% endfor %}{% endif %}
         <span>Suela {{ selected_surface_code }}</span>
       </div>
@@ -28,13 +32,14 @@
         <legend>Elige tu suela</legend>
         <div class="surface-picker-options">
           {% for option in surface_options %}
-          <a class="surface-choice {% if option.code == selected_surface.code %}selected{% endif %}" href="{% url 'product' product.slug %}?suela={{ option.code|urlencode }}#elegir-talla" {% if option.code == selected_surface.code %}aria-current="true"{% endif %}>
+          <a class="surface-choice {% if option.code == selected_surface.code %}selected{% endif %}" href="{% url 'product' product.slug %}?suela={{ option.code|urlencode }}&amp;marca={{ related_brand }}#product-stage" {% if option.code == selected_surface.code %}aria-current="true"{% endif %}>
             <strong>{{ option.code }}</strong><small>{{ option.label }}</small>
           </a>
           {% endfor %}
         </div>
       </fieldset>
       <div class="detail-price">{{ product.full_price|pen }}<small>Precio de demostración con pago completo</small></div>
+      </div>
     </div>
     <div class="product-gallery {% if hero_cutout %}has-cutout{% endif %}">
       <div class="main-photo">
@@ -86,7 +91,7 @@
     </div>
     <nav class="related-brands" aria-label="Filtrar otros modelos por marca">
       {% for code,label in related_brands %}
-      <a href="{% url 'product' product.slug %}?marca={{ code }}" {% if code == related_brand %}aria-current="true"{% endif %}>{{ label }}</a>
+      <a href="{% url 'product' product.slug %}?marca={{ code }}&amp;suela={{ selected_surface_code|urlencode }}" {% if code == related_brand %}aria-current="true"{% endif %}>{{ label }}</a>
       {% endfor %}
     </nav>
     <p class="related-count">{{ related|length }} modelo{{ related|length|pluralize:"s" }}{% if related_brand != 'todas' %} de {% for code,label in related_brands %}{% if code == related_brand %}{{ label }}{% endif %}{% endfor %}{% endif %} · Bajo pedido</p>
@@ -120,10 +125,19 @@
       {% if model_details %}
       <p>{{ model_details.summary }}</p>
       <dl class="technology-list">
-        {% for name,detail in model_details.technologies %}
+        {% for name,detail in model_details.upper_technologies %}
         <div><dt>{{ name }}</dt><dd>{{ detail }}</dd></div>
         {% endfor %}
       </dl>
+      {% if model_details.plate_technologies %}
+      <h3>Placa de la versión de referencia</h3>
+      <p class="muted">Estas tecnologías corresponden a la familia de referencia. La construcción cambia según la suela elegida.</p>
+      <dl class="technology-list">
+        {% for name,detail in model_details.plate_technologies %}
+        <div><dt>{{ name }}</dt><dd>{{ detail }}</dd></div>
+        {% endfor %}
+      </dl>
+      {% endif %}
       {% if model_details.note %}<p class="muted">{{ model_details.note }}</p>{% endif %}
       <a class="source-link" href="{{ model_details.source }}" target="_blank" rel="noopener noreferrer">Referencia del modelo</a>
       {% else %}
