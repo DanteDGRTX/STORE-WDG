@@ -39,7 +39,11 @@
       const html = await response.text();
       if (!dialog.open || currentRequest !== requestNumber) return;
       content.innerHTML = html;
-      content.querySelector('[aria-selected="true"]')?.focus({preventScroll: true});
+      const selected = content.querySelector('[aria-selected="true"]');
+      if (selected) {
+        selectBrand(selected);
+        selected.focus({preventScroll: true});
+      }
     } catch {
       if (!dialog.open || currentRequest !== requestNumber) return;
       const message = document.createElement('p');
@@ -82,6 +86,10 @@
   });
 
   closeButton?.addEventListener('click', () => dialog.close());
+  document.querySelectorAll('[data-brand-explorer]').forEach(explorer => {
+    const selected = explorer.querySelector('[aria-selected="true"]');
+    if (selected) selectBrand(selected);
+  });
   dialog?.addEventListener('close', () => {
     requestNumber++;
     document.documentElement.classList.remove('brand-dialog-open');

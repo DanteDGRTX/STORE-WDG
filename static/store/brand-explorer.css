@@ -111,8 +111,8 @@
 }
 
 .brand-visual img {
-  width: 88%;
-  height: clamp(105px, 10vw, 180px);
+  width: 100%;
+  height: clamp(110px, 12vw, 220px);
   object-fit: contain;
   filter: drop-shadow(0 14px 12px #0007);
 }

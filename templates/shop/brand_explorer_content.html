@@ -10,8 +10,7 @@
     <a class="brand-spotlight brand-{{ group.code }}" id="brand-tab-{{ group.code }}"
        href="{% url 'brands' %}?marca={{ group.code }}" data-brand-tab="{{ group.code }}"
        role="tab" aria-controls="brand-panel-{{ group.code }}"
-       aria-selected="{% if group.code == active_brand %}true{% else %}false{% endif %}"
-       tabindex="{% if group.code == active_brand %}0{% else %}-1{% endif %}">
+       aria-selected="{% if group.code == active_brand %}true{% else %}false{% endif %}">
       {% include 'shop/brand_spotlight.html' %}
     </a>
     {% endfor %}

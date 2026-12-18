@@ -51,6 +51,8 @@ def brand_collections():
         config = BRAND_SPOTLIGHTS[code]
         spotlight = next((item for item in models if item.slug == config['slug']), None)
         spotlight = spotlight or (models[0] if models else None)
+        if spotlight:
+            models = [spotlight, *(item for item in models if item.pk != spotlight.pk)]
         image_path = f'store/brands/{code}-spotlight.webp'
         use_spotlight = spotlight and spotlight.slug == config['slug']
         if use_spotlight and (settings.BASE_DIR / 'static' / image_path).is_file():
