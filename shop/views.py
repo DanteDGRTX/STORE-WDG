@@ -11,7 +11,7 @@ from django.contrib.auth.hashers import make_password,check_password
 from django.core.exceptions import ValidationError
 from django.core.paginator import Paginator
 from django.db import transaction
-from django.db.models import Q,Sum,Avg,Count
+from django.db.models import Q,Sum,Avg,Count,Prefetch
 from django.http import HttpResponse,JsonResponse,Http404
 from django.shortcuts import render,redirect,get_object_or_404
 from django.urls import reverse
@@ -25,6 +25,7 @@ from .services import cart_rows,plans,checkout_plans,add_cart,merge_cart,create_
 from .security import client_ip
 from .surfaces import SURFACE_CHOICES,SURFACE_SOURCES,surface_details,surface_guide
 from .model_details import model_details
+from .catalog_display import available_variants,prepare_cards
 
 def safe_next(request,default='home'):
     url=request.POST.get('next') or request.GET.get('next','')
@@ -49,30 +50,38 @@ def home(request):
     hero=products.filter(slug='adidas-nemeziz-17-1-dust-storm').first() or products.first()
     return render(request,'shop/home.html',{'hero':hero,'hero_cutout':(settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'products':products.filter(featured=True)[:8],'brand_counts':products.values('brand').annotate(total=Count('pk'))})
 def catalog(request):
-    products=Product.objects.filter(active=True).prefetch_related('photos','surface_variants')
+    products=Product.objects.filter(active=True)
     query=request.GET.get('q','').strip()[:120]
-    if query: products=products.filter(Q(name__icontains=query)|Q(series__icontains=query)|Q(edition__icontains=query))
-    brands=request.GET.getlist('marca')
+    if query: products=products.filter(Q(name__icontains=query)|Q(series__icontains=query)|Q(edition__icontains=query)|Q(brand__icontains=query))
+    brands=list(dict.fromkeys(code for code in request.GET.getlist('marca') if code in dict(Product.BRANDS)))
     if brands: products=products.filter(brand__in=brands)
     allowed_surfaces={code for code,_ in SURFACE_CHOICES}
-    surfaces=[code for code in request.GET.getlist('suela') if code in allowed_surfaces]
-    if surfaces: products=products.filter(surface_variants__code__in=surfaces).distinct()
+    surfaces=list(dict.fromkeys(code for code in request.GET.getlist('suela') if code in allowed_surfaces))
     size=request.GET.get('talla','')
-    if size.isdigit():
-        size_filter=Q(variants__size=int(size),variants__available=True,variants__quantity__gt=0)
-        if surfaces: size_filter&=Q(variants__surface__in=surfaces)
-        products=products.filter(size_filter).distinct()
+    size_number=int(size) if size in {str(n) for n in range(39,46)} else None
+    if size_number is None: size=''
     for field,lookup in [('min','full_price__gte'),('max','full_price__lte')]:
         try:
             if request.GET.get(field):
                 value=Decimal(request.GET[field])
                 if value.is_finite() and 0<=value<=1_000_000: products=products.filter(**{lookup:value})
         except (ValueError,ArithmeticError,ValidationError): pass
+    # Facet counts reflect the search, brand, price and size selections.
+    facet_variants=available_variants(size_number).filter(product_id__in=products.values('pk'))
+    surface_counts={row['surface']:row['total'] for row in facet_variants.values('surface').annotate(total=Count('product_id',distinct=True))}
+    matching_variants=available_variants(size_number)
+    if surfaces: matching_variants=matching_variants.filter(surface__in=surfaces)
+    match_variants=bool(surfaces or size_number is not None)
+    if match_variants:
+        products=products.filter(pk__in=matching_variants.values('product_id'))
+    products=products.prefetch_related('photos','surface_variants')
+    if match_variants:
+        products=products.prefetch_related(Prefetch('variants',queryset=matching_variants,to_attr='matching_variants'))
     order=request.GET.get('orden','relevancia')
-    products=products.order_by({'precio':'full_price','precio-desc':'-full_price','nombre':'name','novedades':'-year'}.get(order,'-featured'),'name')
+    products=products.order_by({'precio':'full_price','precio-desc':'-full_price','nombre':'name','novedades':'-year'}.get(order,'-featured'),'name','pk')
     page=Paginator(products,12).get_page(request.GET.get('pagina'))
+    prepare_cards(page.object_list,surfaces,match_variants)
     querydict=request.GET.copy(); querydict.pop('pagina',None)
-    surface_counts={row['code']:row['total'] for row in ProductSurface.objects.filter(product__active=True).values('code').annotate(total=Count('product_id',distinct=True))}
     surface_options=[{'code':code,'label':label,'description':surface_details(code),'count':surface_counts.get(code,0)} for code,label in SURFACE_CHOICES]
     return render(request,'shop/catalog.html',{'page':page,'q':query,'brands':brands,'surfaces':surfaces,'size':size,'sort':order,'querystring':querydict.urlencode(),'all_brands':Product.BRANDS,'size_options':range(39,46),'surface_options':surface_options})
 def product(request,slug):
