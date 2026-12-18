@@ -116,51 +116,7 @@
     <a class="related-catalog" href="{% url 'catalog' %}{% if related_brand != 'todas' %}?marca={{ related_brand }}{% endif %}">Ver catálogo completo</a>
   </aside>
 </div>
-<section class="model-details" aria-labelledby="model-details-title">
-  <h2 id="model-details-title">Detalles del modelo</h2>
-  <p>{{ product.color }}</p>
-  <div class="model-detail-grid">
-    <div>
-      <h3>Tecnologías de la zapatilla</h3>
-      {% if model_details %}
-      <p>{{ model_details.summary }}</p>
-      <dl class="technology-list">
-        {% for name,detail in model_details.upper_technologies %}
-        <div><dt>{{ name }}</dt><dd>{{ detail }}</dd></div>
-        {% endfor %}
-      </dl>
-      {% if model_details.plate_technologies %}
-      <h3>Placa de la versión de referencia</h3>
-      <p class="muted">Estas tecnologías corresponden a la familia de referencia. La construcción cambia según la suela elegida.</p>
-      <dl class="technology-list">
-        {% for name,detail in model_details.plate_technologies %}
-        <div><dt>{{ name }}</dt><dd>{{ detail }}</dd></div>
-        {% endfor %}
-      </dl>
-      {% endif %}
-      {% if model_details.note %}<p class="muted">{{ model_details.note }}</p>{% endif %}
-      <a class="source-link" href="{{ model_details.source }}" target="_blank" rel="noopener noreferrer">Referencia del modelo</a>
-      {% else %}
-      <p>{{ product.description }}</p>
-      {% if product.source_url %}<a class="source-link" href="{{ product.source_url }}" target="_blank" rel="noopener noreferrer">Referencia del modelo</a>{% endif %}
-      {% endif %}
-    </div>
-    {% if surface_guide %}
-    <div>
-      <h3>Suela {{ selected_surface_code }}</h3>
-      <dl class="technology-list">
-        <div><dt>Para qué sirve</dt><dd>{{ surface_guide.use }}</dd></div>
-        <div><dt>Construcción y tracción</dt><dd>{{ surface_guide.construction }}</dd></div>
-        <div><dt>Campos recomendados</dt><dd>{{ surface_guide.fields }}</dd></div>
-      </dl>
-      <p class="muted">Las configuraciones son ilustrativas. Confirma la compatibilidad de cada versión con la marca y el recinto.</p>
-      <div class="detail-sources">
-        {% for label,url in surface_sources %}<a class="source-link" href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>{% endfor %}
-      </div>
-    </div>
-    {% endif %}
-  </div>
-</section>
+{% include 'shop/model_details.html' %}
 <section class="product-plans">
   <div class="section-heading"><div><span class="eyebrow">ELIGE TU MODALIDAD</span><h2>El precio total, siempre claro</h2></div></div>
   <div class="plans-grid">
