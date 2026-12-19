@@ -27,6 +27,7 @@ from .surfaces import SURFACE_CHOICES,SURFACE_SOURCES,surface_details,surface_gu
 from .model_details import model_details
 from .catalog_display import available_variants,prepare_cards
 from .brand_explorer import brand_collections
+from .home_campaigns import home_campaigns
 
 def safe_next(request,default='home'):
     url=request.POST.get('next') or request.GET.get('next','')
@@ -48,8 +49,7 @@ def staff_required(view):
     return wrapper
 def home(request):
     products=Product.objects.filter(active=True).prefetch_related('photos')
-    hero=products.filter(slug='adidas-nemeziz-17-1-dust-storm').first() or products.first()
-    return render(request,'shop/home.html',{'hero':hero,'hero_cutout':(settings.BASE_DIR/'static/store/hero-nemeziz.png').exists(),'products':products.filter(featured=True)[:8],'brand_groups':brand_collections()})
+    return render(request,'shop/home.html',{'campaigns':home_campaigns(products),'products':products.filter(featured=True)[:8],'brand_groups':brand_collections()})
 def catalog(request):
     products=Product.objects.filter(active=True)
     query=request.GET.get('q','').strip()[:120]
