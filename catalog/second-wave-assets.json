@@ -1,0 +1,844 @@
+{
+  "images": [
+    {
+      "model": "adidas-f50-adizero-messi-2015-teal-orange",
+      "surface": "FG/AG",
+      "source_file": "adidas-f50-adizero-messi-2015-teal-orange-FG-AG.png",
+      "static_path": "store/products/adidas-f50-adizero-messi-2015-teal-orange-1.png",
+      "sha256": "c0538e8fa857ad209ca1d47a8a5c89966789855ea6ee878bb662ff068fe9b491"
+    },
+    {
+      "model": "adidas-f50-adizero-messi-2015-teal-orange",
+      "surface": "AG",
+      "source_file": "adidas-f50-adizero-messi-2015-teal-orange-AG.png",
+      "static_path": "store/surface-variants/adidas-f50-adizero-messi-2015-teal-orange-AG.png",
+      "sha256": "d61c819903365807a509d5e0d74b7adb8d2a3d304c03ac8630a2264701be3bbd"
+    },
+    {
+      "model": "adidas-f50-adizero-messi-2015-teal-orange",
+      "surface": "TF",
+      "source_file": "adidas-f50-adizero-messi-2015-teal-orange-TF.png",
+      "static_path": "store/surface-variants/adidas-f50-adizero-messi-2015-teal-orange-TF.png",
+      "sha256": "8bdbc251ef7ccd4a5ada270d1583941f1760888b07e4023b8128a952828d0a58"
+    },
+    {
+      "model": "adidas-f50-adizero-messi-2015-teal-orange",
+      "surface": "IN",
+      "source_file": "adidas-f50-adizero-messi-2015-teal-orange-IN.png",
+      "static_path": "store/surface-variants/adidas-f50-adizero-messi-2015-teal-orange-IN.png",
+      "sha256": "d37ddabcb94765af62871dfaea544b8e1b8d3110928b27647200294f2e6c8f1c"
+    },
+    {
+      "model": "adidas-f50-messi-2024-black-red-silver",
+      "surface": "FG/AG",
+      "source_file": "adidas-f50-messi-2024-black-red-silver-FG-AG.png",
+      "static_path": "store/products/adidas-f50-messi-2024-black-red-silver-1.png",
+      "sha256": "a4ecbc8a8633851847c253f4f31c91e7af00d207b45128c66dfbf1b91bb18d7f"
+    },
+    {
+      "model": "adidas-f50-messi-2024-black-red-silver",
+      "surface": "AG",
+      "source_file": "adidas-f50-messi-2024-black-red-silver-AG.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-black-red-silver-AG.png",
+      "sha256": "34fd46184d238e8e8ca9cdbebeac239088ae20286803729f5c82ad0c68f91111"
+    },
+    {
+      "model": "adidas-f50-messi-2024-black-red-silver",
+      "surface": "TF",
+      "source_file": "adidas-f50-messi-2024-black-red-silver-TF.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-black-red-silver-TF.png",
+      "sha256": "06c8734d28106ba87881c3788daf1eb03c41dc56665a90a9bf00fd272e15c2b0"
+    },
+    {
+      "model": "adidas-f50-messi-2024-black-red-silver",
+      "surface": "IN",
+      "source_file": "adidas-f50-messi-2024-black-red-silver-IN.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-black-red-silver-IN.png",
+      "sha256": "f5262f4ad298cd534206a4e99dbcb1453681fabe5831a5a5679d1c4e60c3ecef"
+    },
+    {
+      "model": "adidas-f50-messi-2024-purple-volt",
+      "surface": "FG/AG",
+      "source_file": "adidas-f50-messi-2024-purple-volt-FG-AG.png",
+      "static_path": "store/products/adidas-f50-messi-2024-purple-volt-1.png",
+      "sha256": "316ed30c58f79a7788ccb64daedcaf941f03d2ab9341bf966c8d43245e09eb4d"
+    },
+    {
+      "model": "adidas-f50-messi-2024-purple-volt",
+      "surface": "AG",
+      "source_file": "adidas-f50-messi-2024-purple-volt-AG.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-purple-volt-AG.png",
+      "sha256": "31810e8e11b9d9faf27d7ae07daf5ab40adc576df2c5139e527f49a28b1f6e94"
+    },
+    {
+      "model": "adidas-f50-messi-2024-purple-volt",
+      "surface": "TF",
+      "source_file": "adidas-f50-messi-2024-purple-volt-TF.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-purple-volt-TF.png",
+      "sha256": "dc0bdd44384f01ebd10e6f46cc6bc627466f5f7d12d3937b1d06facc785b64c0"
+    },
+    {
+      "model": "adidas-f50-messi-2024-purple-volt",
+      "surface": "IN",
+      "source_file": "adidas-f50-messi-2024-purple-volt-IN.png",
+      "static_path": "store/surface-variants/adidas-f50-messi-2024-purple-volt-IN.png",
+      "sha256": "9d997e724f8ec1da7a2a8861292fe7ea6e8fb6ec4f00335d1059f6446e94d56b"
+    },
+    {
+      "model": "adidas-f50-triunfo-dorado-2024-gold-black",
+      "surface": "FG/AG",
+      "source_file": "adidas-f50-triunfo-dorado-2024-gold-black-FG-AG.png",
+      "static_path": "store/products/adidas-f50-triunfo-dorado-2024-gold-black-1.png",
+      "sha256": "9eb416cedf828b857abf3d756de50ba984f1068dbf03775896332b20e5bad9a1"
+    },
+    {
+      "model": "adidas-f50-triunfo-dorado-2024-gold-black",
+      "surface": "AG",
+      "source_file": "adidas-f50-triunfo-dorado-2024-gold-black-AG.png",
+      "static_path": "store/surface-variants/adidas-f50-triunfo-dorado-2024-gold-black-AG.png",
+      "sha256": "3f4d52ce09a0f6ae400bd2540547e439be4451d99fb2f1c62c818294345dea38"
+    },
+    {
+      "model": "adidas-f50-triunfo-dorado-2024-gold-black",
+      "surface": "TF",
+      "source_file": "adidas-f50-triunfo-dorado-2024-gold-black-TF.png",
+      "static_path": "store/surface-variants/adidas-f50-triunfo-dorado-2024-gold-black-TF.png",
+      "sha256": "542ca06b3e7fcf47c0fed385ec8332170567523d0d3eeb6077e3b2237c021bad"
+    },
+    {
+      "model": "adidas-f50-triunfo-dorado-2024-gold-black",
+      "surface": "IN",
+      "source_file": "adidas-f50-triunfo-dorado-2024-gold-black-IN.png",
+      "static_path": "store/surface-variants/adidas-f50-triunfo-dorado-2024-gold-black-IN.png",
+      "sha256": "9c3324ebbc6a28dd6e2c0265c32d6133bb59b31ce55bec0a979941a8f4ec6f20"
+    },
+    {
+      "model": "adidas-messi-15-1-2015-black-red-lime",
+      "surface": "FG/AG",
+      "source_file": "adidas-messi-15-1-2015-black-red-lime-FG-AG.png",
+      "static_path": "store/products/adidas-messi-15-1-2015-black-red-lime-1.png",
+      "sha256": "0a058c25b85312cbf92f13abc059b8b038718d176a4c95bdcbbd87de334f5348"
+    },
+    {
+      "model": "adidas-messi-15-1-2015-black-red-lime",
+      "surface": "AG",
+      "source_file": "adidas-messi-15-1-2015-black-red-lime-AG.png",
+      "static_path": "store/surface-variants/adidas-messi-15-1-2015-black-red-lime-AG.png",
+      "sha256": "a4c87b27fc54021c83c34e5fd9d495d34e1acb62724496d3ddfb2f358e0647f8"
+    },
+    {
+      "model": "adidas-messi-15-1-2015-black-red-lime",
+      "surface": "TF",
+      "source_file": "adidas-messi-15-1-2015-black-red-lime-TF.png",
+      "static_path": "store/surface-variants/adidas-messi-15-1-2015-black-red-lime-TF.png",
+      "sha256": "2c9e46360f9ea1fe5174ec6e8693498556f4fa34f25015b6419ea28011e3defa"
+    },
+    {
+      "model": "adidas-messi-15-1-2015-black-red-lime",
+      "surface": "IN",
+      "source_file": "adidas-messi-15-1-2015-black-red-lime-IN.png",
+      "static_path": "store/surface-variants/adidas-messi-15-1-2015-black-red-lime-IN.png",
+      "sha256": "41860a76b50e6cf088c54445a9e31bd989cbd8d88837eebf403163ed8c9fa50b"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-black-gold-red",
+      "surface": "FG/AG",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-black-gold-red-FG-AG.png",
+      "static_path": "store/products/adidas-nemeziz-17-1-messi-2017-black-gold-red-1.png",
+      "sha256": "18d54ba19deb5ba4432aa3e4785796456d8f165068945ae73a41820831e583ad"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-black-gold-red",
+      "surface": "AG",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-black-gold-red-AG.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-black-gold-red-AG.png",
+      "sha256": "6ecbe55d5339584c856751c5375512bc2956fb98e615917c81655722ebf0a89a"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-black-gold-red",
+      "surface": "TF",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-black-gold-red-TF.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-black-gold-red-TF.png",
+      "sha256": "063e468910cd4fe05e42f4f19ce1f355280f4e09865eb317d3fa99fdb5c20388"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-black-gold-red",
+      "surface": "IN",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-black-gold-red-IN.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-black-gold-red-IN.png",
+      "sha256": "c99736d1680db39ee9f50dfe3561996159347d6f9829b5d746ba88f8719bca3c"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt",
+      "surface": "FG/AG",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt-FG-AG.png",
+      "static_path": "store/products/adidas-nemeziz-17-1-messi-2017-navy-teal-volt-1.png",
+      "sha256": "10b63743af467229865db845176fd037a08be39b05844d5128af2484d261e359"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt",
+      "surface": "AG",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt-AG.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-navy-teal-volt-AG.png",
+      "sha256": "cc46e3432829c5d8d1e9c602fe50d349f4d5a591e683fde0b5edd2b7a89e9d55"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt",
+      "surface": "TF",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt-TF.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-navy-teal-volt-TF.png",
+      "sha256": "b6e9fae7c8e0ae75e4b026f3f687070e8db391682645190ae6dade7a0e218f07"
+    },
+    {
+      "model": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt",
+      "surface": "IN",
+      "source_file": "adidas-nemeziz-17-1-messi-2017-navy-teal-volt-IN.png",
+      "static_path": "store/surface-variants/adidas-nemeziz-17-1-messi-2017-navy-teal-volt-IN.png",
+      "sha256": "8745e762f37ee4bd2ea17e14bef094586b9f12061fcc8926084196a3742a9ef6"
+    },
+    {
+      "model": "adidas-x-crazyfast-1-2023-white-lime-black",
+      "surface": "FG/AG",
+      "source_file": "adidas-x-crazyfast-1-2023-white-lime-black-FG-AG.png",
+      "static_path": "store/products/adidas-x-crazyfast-1-2023-white-lime-black-1.png",
+      "sha256": "c621c530b9a5ddac5cb6507b7cafccabfc8e40d884ff0cf40bca2b66f3869cf0"
+    },
+    {
+      "model": "adidas-x-crazyfast-1-2023-white-lime-black",
+      "surface": "AG",
+      "source_file": "adidas-x-crazyfast-1-2023-white-lime-black-AG.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-1-2023-white-lime-black-AG.png",
+      "sha256": "acb685623987232a99e8b00d4b73b5af91e8d662fadeaab32e5107f241950e1b"
+    },
+    {
+      "model": "adidas-x-crazyfast-1-2023-white-lime-black",
+      "surface": "TF",
+      "source_file": "adidas-x-crazyfast-1-2023-white-lime-black-TF.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-1-2023-white-lime-black-TF.png",
+      "sha256": "f3b2e46fd63d11accc016541eea0e41e7a73903c94a56f3e5acf28e081a4a947"
+    },
+    {
+      "model": "adidas-x-crazyfast-1-2023-white-lime-black",
+      "surface": "IN",
+      "source_file": "adidas-x-crazyfast-1-2023-white-lime-black-IN.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-1-2023-white-lime-black-IN.png",
+      "sha256": "95af7512007810f7b82a716f3ff70be56d4b281fe53ad691b94294606cd86f68"
+    },
+    {
+      "model": "adidas-x-crazyfast-messi-1-2023-white-gold-blue",
+      "surface": "FG/AG",
+      "source_file": "adidas-x-crazyfast-messi-1-2023-white-gold-blue-FG-AG.png",
+      "static_path": "store/products/adidas-x-crazyfast-messi-1-2023-white-gold-blue-1.png",
+      "sha256": "c309be9970079fe69764705cdc4cb440ddf3f6a55590e6f4359097b6e350f857"
+    },
+    {
+      "model": "adidas-x-crazyfast-messi-1-2023-white-gold-blue",
+      "surface": "AG",
+      "source_file": "adidas-x-crazyfast-messi-1-2023-white-gold-blue-AG.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-messi-1-2023-white-gold-blue-AG.png",
+      "sha256": "b73ee66e05583cc224a83ff587ddc072cc8d82c2d1ecb92c900aa2b33f635958"
+    },
+    {
+      "model": "adidas-x-crazyfast-messi-1-2023-white-gold-blue",
+      "surface": "TF",
+      "source_file": "adidas-x-crazyfast-messi-1-2023-white-gold-blue-TF.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-messi-1-2023-white-gold-blue-TF.png",
+      "sha256": "e2b1c38a86aa7d8e991a955a877f0cc42e0eed4f3ca98544d9ae958d53588710"
+    },
+    {
+      "model": "adidas-x-crazyfast-messi-1-2023-white-gold-blue",
+      "surface": "IN",
+      "source_file": "adidas-x-crazyfast-messi-1-2023-white-gold-blue-IN.png",
+      "static_path": "store/surface-variants/adidas-x-crazyfast-messi-1-2023-white-gold-blue-IN.png",
+      "sha256": "cecb6e55495dd324fafd3d342262bf82a68088fb6b57dd3ba9dfecd1c6a9c176"
+    },
+    {
+      "model": "adidas-x-speedportal-1-messi-2022-gold-white",
+      "surface": "FG/AG",
+      "source_file": "adidas-x-speedportal-1-messi-2022-gold-white-FG-AG.png",
+      "static_path": "store/products/adidas-x-speedportal-1-messi-2022-gold-white-1.png",
+      "sha256": "6a4bfd41b5c040ca58ef3992cab548322c01aaac7450f4da9b58873e4ca09cd7"
+    },
+    {
+      "model": "adidas-x-speedportal-1-messi-2022-gold-white",
+      "surface": "AG",
+      "source_file": "adidas-x-speedportal-1-messi-2022-gold-white-AG.png",
+      "static_path": "store/surface-variants/adidas-x-speedportal-1-messi-2022-gold-white-AG.png",
+      "sha256": "96a82fe741483ace0e9db800de152ff0153824e925756f4450980811f12a3fbb"
+    },
+    {
+      "model": "adidas-x-speedportal-1-messi-2022-gold-white",
+      "surface": "TF",
+      "source_file": "adidas-x-speedportal-1-messi-2022-gold-white-TF.png",
+      "static_path": "store/surface-variants/adidas-x-speedportal-1-messi-2022-gold-white-TF.png",
+      "sha256": "6aee2a19f88d8ef58df5e37200eb445174328a2927219b207d342acdc6ea0b52"
+    },
+    {
+      "model": "adidas-x-speedportal-1-messi-2022-gold-white",
+      "surface": "IN",
+      "source_file": "adidas-x-speedportal-1-messi-2022-gold-white-IN.png",
+      "static_path": "store/surface-variants/adidas-x-speedportal-1-messi-2022-gold-white-IN.png",
+      "sha256": "5e4fcad9e927d671861191ef2eb14e60f706004bb8fcedb62ed276a4c7820ab0"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2015-grey-orange",
+      "surface": "FG/AG",
+      "source_file": "nike-hypervenom-2-neymar-2015-grey-orange-FG-AG.png",
+      "static_path": "store/products/nike-hypervenom-2-neymar-2015-grey-orange-1.png",
+      "sha256": "4b899e3de07c5536c7121b7cf11d6fa7cc93f5431bacf5d865d5580c253bc36b"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2015-grey-orange",
+      "surface": "AG",
+      "source_file": "nike-hypervenom-2-neymar-2015-grey-orange-AG.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2015-grey-orange-AG.png",
+      "sha256": "baf8539a86b89fba6f13db564e5e73f7b47fd35da8a7b05e9e6eb00bf64ee9a2"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2015-grey-orange",
+      "surface": "TF",
+      "source_file": "nike-hypervenom-2-neymar-2015-grey-orange-TF.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2015-grey-orange-TF.png",
+      "sha256": "07c79312253690b831b5a49d12b0c005cf9a7ef3b56501cd23b3f5a67e71ad04"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2015-grey-orange",
+      "surface": "IN",
+      "source_file": "nike-hypervenom-2-neymar-2015-grey-orange-IN.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2015-grey-orange-IN.png",
+      "sha256": "7ab493d6911f4365ed3d953096442c1ea4a753e1a785a70e2447fe7533c2f70c"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2016-white-black-red",
+      "surface": "FG/AG",
+      "source_file": "nike-hypervenom-2-neymar-2016-white-black-red-FG-AG.png",
+      "static_path": "store/products/nike-hypervenom-2-neymar-2016-white-black-red-1.png",
+      "sha256": "9554bf38573853bb161a7af2b8aeb464d4a7b8f693f8f9265a7ac15eab662bfc"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2016-white-black-red",
+      "surface": "AG",
+      "source_file": "nike-hypervenom-2-neymar-2016-white-black-red-AG.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2016-white-black-red-AG.png",
+      "sha256": "8c3e3ab6e7ce996dd8a2d9310e71f5c16bac110074a4222a3e66023863e3b038"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2016-white-black-red",
+      "surface": "TF",
+      "source_file": "nike-hypervenom-2-neymar-2016-white-black-red-TF.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2016-white-black-red-TF.png",
+      "sha256": "bb6b8a2b9976d813374536d16ecab9ee54794a7c2679ff57122cb0434e8f234b"
+    },
+    {
+      "model": "nike-hypervenom-2-neymar-2016-white-black-red",
+      "surface": "IN",
+      "source_file": "nike-hypervenom-2-neymar-2016-white-black-red-IN.png",
+      "static_path": "store/surface-variants/nike-hypervenom-2-neymar-2016-white-black-red-IN.png",
+      "sha256": "faa00e364e51084e748bdffbf1386705726d3e80625f0ae891392ecbea932a4f"
+    },
+    {
+      "model": "nike-hypervenom-neymar-2013-purple-volt",
+      "surface": "FG/AG",
+      "source_file": "nike-hypervenom-neymar-2013-purple-volt-FG-AG.png",
+      "static_path": "store/products/nike-hypervenom-neymar-2013-purple-volt-1.png",
+      "sha256": "d998fb98d98d73db60d974efb8900e68930da380484f8920e11ae6d30b997609"
+    },
+    {
+      "model": "nike-hypervenom-neymar-2013-purple-volt",
+      "surface": "AG",
+      "source_file": "nike-hypervenom-neymar-2013-purple-volt-AG.png",
+      "static_path": "store/surface-variants/nike-hypervenom-neymar-2013-purple-volt-AG.png",
+      "sha256": "0b8d6c3bff3e8818d8bafc843d27cc1f4dcc920cd2026171b8563476683a7370"
+    },
+    {
+      "model": "nike-hypervenom-neymar-2013-purple-volt",
+      "surface": "TF",
+      "source_file": "nike-hypervenom-neymar-2013-purple-volt-TF.png",
+      "static_path": "store/surface-variants/nike-hypervenom-neymar-2013-purple-volt-TF.png",
+      "sha256": "998991a14fa023991317d17303426561e189864a9d545a15451d7bdf9db80303"
+    },
+    {
+      "model": "nike-hypervenom-neymar-2013-purple-volt",
+      "surface": "IN",
+      "source_file": "nike-hypervenom-neymar-2013-purple-volt-IN.png",
+      "static_path": "store/surface-variants/nike-hypervenom-neymar-2013-purple-volt-IN.png",
+      "sha256": "c8d0d4cf01e8e79af9219b01add0663a8aeb72bf8c6061c0b151b9efff70f037"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-black-white",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-black-white-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-4-cr7-2014-black-white-1.png",
+      "sha256": "054bc25d36459aaa37128be990ffbbc16b5200dccade7d5396c7e7a5d21364b2"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-black-white",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-black-white-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-black-white-AG.png",
+      "sha256": "70a3ae72510185ae190ee714b7e8e7de1e35b7967bac47299d29279ec3549d16"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-black-white",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-black-white-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-black-white-TF.png",
+      "sha256": "151910925d6cbdd4c7e06080d2fe131db4b125cac2a4456c542d5f86050806b8"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-black-white",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-black-white-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-black-white-IN.png",
+      "sha256": "fbfcaaab2b299ee5953eabccfb73a95d8e518b316bd2eca99551f769bece9d3b"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-red-volt",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-red-volt-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-4-cr7-2014-red-volt-1.png",
+      "sha256": "dd24b2647999b45e925377d4a23dfa4e52557cb8db7448f54919cd696f95438a"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-red-volt",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-red-volt-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-red-volt-AG.png",
+      "sha256": "8de90fb9fc24ea6c1d3b304d8f5cf693195992ecde0c5aaa7ab3a91f44145fd1"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-red-volt",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-red-volt-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-red-volt-TF.png",
+      "sha256": "757917e12d95af2d5cd4b7604f72516cd2bccaa61b9c289cd0dd93c5b92ca280"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2014-red-volt",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-4-cr7-2014-red-volt-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2014-red-volt-IN.png",
+      "sha256": "2c89abcbde5e7fece3c715d886e4021d569a020fb2343658b813749e8815c3b0"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2015-pink-black",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2015-pink-black-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-4-cr7-2015-pink-black-1.png",
+      "sha256": "0788cf5f3aafd36a48bf2108cda882fa8522ec98ae18bddd1ffc89de9f3cdd3d"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2015-pink-black",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-4-cr7-2015-pink-black-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2015-pink-black-AG.png",
+      "sha256": "04679338260b32c6fc857872e804600007488b5043a07edab432b599413ae9da"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2015-pink-black",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-4-cr7-2015-pink-black-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2015-pink-black-TF.png",
+      "sha256": "9c44ea1daf687aa80d86aa919e34ef2f3721cc25b6239f275f22cdcf4eaa187f"
+    },
+    {
+      "model": "nike-mercurial-superfly-4-cr7-2015-pink-black",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-4-cr7-2015-pink-black-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-4-cr7-2015-pink-black-IN.png",
+      "sha256": "ba77e482dfdc8749a61ca6b0dd47d617e47e40c1f675ad2747c065a2543a958d"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2016-red-black-volt",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2016-red-black-volt-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-5-cr7-2016-red-black-volt-1.png",
+      "sha256": "8ee7ee5c7f00d7f2477ac94454581370d17ff41c4eac0d792d874e296d570c38"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2016-red-black-volt",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2016-red-black-volt-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2016-red-black-volt-AG.png",
+      "sha256": "1b94447bc7a639a312e414873526ac010d866b11e6fe311ec41c10a16e9fa6d7"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2016-red-black-volt",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-5-cr7-2016-red-black-volt-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2016-red-black-volt-TF.png",
+      "sha256": "858982f6c0e69c661a1fd83a295fc2b1ee0d0389c98b73e7398392e69cdbeb7b"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2016-red-black-volt",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-5-cr7-2016-red-black-volt-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2016-red-black-volt-IN.png",
+      "sha256": "a30ddae7be2533fc2aa1e47206353e53ff4a3b12a3689d613e9f9c56feb6d97d"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-gold",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-gold-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-5-cr7-2017-silver-gold-1.png",
+      "sha256": "886d3cac15ab347504c6d7af87947b92b472b65f5fed3df1af91dca037f79d82"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-gold",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-gold-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-gold-AG.png",
+      "sha256": "ca46c1eb31c16a62d0169348e15155f3e5d693f44676f96f8ec75b32bb77215a"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-gold",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-gold-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-gold-TF.png",
+      "sha256": "42004a5d0adaea2a91fdd9921fe07b73d5dd421aae24324744c90cb0eece567c"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-gold",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-gold-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-gold-IN.png",
+      "sha256": "c6bce9ca08a2862f5b544e1b7580aeeaf3682a2cb079ec13768eb1d345ac06e1"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-orange",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-orange-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-5-cr7-2017-silver-orange-1.png",
+      "sha256": "76bdaa25821667730c871eb158a658ef8b0fac02d5ee9c8ece3176896c701443"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-orange",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-orange-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-orange-AG.png",
+      "sha256": "d0c5e1b2621bf5ac2027593c2cf62623e6a5c73ef2c9cc2861ce5bc4e7b249f8"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-orange",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-orange-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-orange-TF.png",
+      "sha256": "db52309c1e9926b077a0e8ae98d113895461fc7b1e09f9a1d21b020a31096f54"
+    },
+    {
+      "model": "nike-mercurial-superfly-5-cr7-2017-silver-orange",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-5-cr7-2017-silver-orange-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-5-cr7-2017-silver-orange-IN.png",
+      "sha256": "56407858ce81d14ebc2d9f8c42f652c44a06d640fc68913a0e1557743cbfc5ab"
+    },
+    {
+      "model": "nike-mercurial-superfly-9-cr7-2023-silver-pink",
+      "surface": "FG/AG",
+      "source_file": "nike-mercurial-superfly-9-cr7-2023-silver-pink-FG-AG.png",
+      "static_path": "store/products/nike-mercurial-superfly-9-cr7-2023-silver-pink-1.png",
+      "sha256": "9e3ba07a94cb1e7453e58921cb52b8a40429610f5736133f2f7ccaf1ae624187"
+    },
+    {
+      "model": "nike-mercurial-superfly-9-cr7-2023-silver-pink",
+      "surface": "AG",
+      "source_file": "nike-mercurial-superfly-9-cr7-2023-silver-pink-AG.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-9-cr7-2023-silver-pink-AG.png",
+      "sha256": "d6a354b345d64a145a2876b5b43f7c140df323009b2baee43196f0cb6a5e0a95"
+    },
+    {
+      "model": "nike-mercurial-superfly-9-cr7-2023-silver-pink",
+      "surface": "TF",
+      "source_file": "nike-mercurial-superfly-9-cr7-2023-silver-pink-TF.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-9-cr7-2023-silver-pink-TF.png",
+      "sha256": "a736df1041ca4f10882379bcdaff14ede53d3f44896c71d90d9104de935edbf5"
+    },
+    {
+      "model": "nike-mercurial-superfly-9-cr7-2023-silver-pink",
+      "surface": "IN",
+      "source_file": "nike-mercurial-superfly-9-cr7-2023-silver-pink-IN.png",
+      "static_path": "store/surface-variants/nike-mercurial-superfly-9-cr7-2023-silver-pink-IN.png",
+      "sha256": "93b1eac75a560a5931a58a6efa72b43499703bcf94e2460f443725ee2337c9a8"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-camo-orange",
+      "surface": "FG/AG",
+      "source_file": "puma-future-1-3-neymar-2022-camo-orange-FG-AG.png",
+      "static_path": "store/products/puma-future-1-3-neymar-2022-camo-orange-1.png",
+      "sha256": "c06c1156039c16fa4d9ea2a1828e399be70ea5bb3f77207ad8fd81004cbf4743"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-camo-orange",
+      "surface": "AG",
+      "source_file": "puma-future-1-3-neymar-2022-camo-orange-AG.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-camo-orange-AG.png",
+      "sha256": "d1057d7bddc140be081b3b2be3728341bacdc83c8d82f15956227cacb5a77c3b"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-camo-orange",
+      "surface": "TF",
+      "source_file": "puma-future-1-3-neymar-2022-camo-orange-TF.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-camo-orange-TF.png",
+      "sha256": "bbb94be5fa86ac7b4c98676fd4b011a19b3ba73713148b7faa3c5783c42e7f1e"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-camo-orange",
+      "surface": "IN",
+      "source_file": "puma-future-1-3-neymar-2022-camo-orange-IN.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-camo-orange-IN.png",
+      "sha256": "024c2abef622d77429bcbe3402bcb22a6861a4dc6f4ca515159344690294399e"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-orange-black",
+      "surface": "FG/AG",
+      "source_file": "puma-future-1-3-neymar-2022-orange-black-FG-AG.png",
+      "static_path": "store/products/puma-future-1-3-neymar-2022-orange-black-1.png",
+      "sha256": "8ffb87a7b1bf1a3605138faf3bda6bfa72b96e1f2770cd1354b805962c3e00df"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-orange-black",
+      "surface": "AG",
+      "source_file": "puma-future-1-3-neymar-2022-orange-black-AG.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-orange-black-AG.png",
+      "sha256": "540a22ae8fd50b477bc0132a61081e1934e7b7e748d02a37e89d9fb0471f6b61"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-orange-black",
+      "surface": "TF",
+      "source_file": "puma-future-1-3-neymar-2022-orange-black-TF.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-orange-black-TF.png",
+      "sha256": "7ea7e0422c3b6392b73d1f408da5fbf03d7301e7e6fa6903c86b534c4c7ed10f"
+    },
+    {
+      "model": "puma-future-1-3-neymar-2022-orange-black",
+      "surface": "IN",
+      "source_file": "puma-future-1-3-neymar-2022-orange-black-IN.png",
+      "static_path": "store/surface-variants/puma-future-1-3-neymar-2022-orange-black-IN.png",
+      "sha256": "ccfe70b8c4abea2ebecaeea1db82bc520f49bd15be273febad5870787fc309d1"
+    },
+    {
+      "model": "puma-future-7-neymar-2024-blue-gold",
+      "surface": "FG/AG",
+      "source_file": "puma-future-7-neymar-2024-blue-gold-FG-AG.png",
+      "static_path": "store/products/puma-future-7-neymar-2024-blue-gold-1.png",
+      "sha256": "6dda0ebe03f4b7f43e9bae05bf0234337cf70d1f4a9c74df1dc9fad62e2afd69"
+    },
+    {
+      "model": "puma-future-7-neymar-2024-blue-gold",
+      "surface": "AG",
+      "source_file": "puma-future-7-neymar-2024-blue-gold-AG.png",
+      "static_path": "store/surface-variants/puma-future-7-neymar-2024-blue-gold-AG.png",
+      "sha256": "92e5e33e5710eae90715ca882527ba44a61b27b0254b94651c1c8f9d089b405d"
+    },
+    {
+      "model": "puma-future-7-neymar-2024-blue-gold",
+      "surface": "TF",
+      "source_file": "puma-future-7-neymar-2024-blue-gold-TF.png",
+      "static_path": "store/surface-variants/puma-future-7-neymar-2024-blue-gold-TF.png",
+      "sha256": "668fc2062475d830aa4de5b3754b1be42c665ee416f6545ed5757309210bdab9"
+    },
+    {
+      "model": "puma-future-7-neymar-2024-blue-gold",
+      "surface": "IN",
+      "source_file": "puma-future-7-neymar-2024-blue-gold-IN.png",
+      "static_path": "store/surface-variants/puma-future-7-neymar-2024-blue-gold-IN.png",
+      "sha256": "6aaebe0c3fdc506055138d7d71fee54eedac652a902c280a2d2fb62f70a27cd6"
+    },
+    {
+      "model": "puma-future-njr78-2023-white-gold",
+      "surface": "FG/AG",
+      "source_file": "puma-future-njr78-2023-white-gold-FG-AG.png",
+      "static_path": "store/products/puma-future-njr78-2023-white-gold-1.png",
+      "sha256": "c1d1ab6ff64b1e6847ed919a79e64bef68c48ef7d50f69981ab675078d2bfc73"
+    },
+    {
+      "model": "puma-future-njr78-2023-white-gold",
+      "surface": "AG",
+      "source_file": "puma-future-njr78-2023-white-gold-AG.png",
+      "static_path": "store/surface-variants/puma-future-njr78-2023-white-gold-AG.png",
+      "sha256": "b2e1e07d9496cb7c9c697e414b45a5f2d766249529fba29eccac89d4cb525e46"
+    },
+    {
+      "model": "puma-future-njr78-2023-white-gold",
+      "surface": "TF",
+      "source_file": "puma-future-njr78-2023-white-gold-TF.png",
+      "static_path": "store/surface-variants/puma-future-njr78-2023-white-gold-TF.png",
+      "sha256": "874597eab48c74bba1bf8750476c553ec0db1b801052fadedfc41e1b37cbf101"
+    },
+    {
+      "model": "puma-future-njr78-2023-white-gold",
+      "surface": "IN",
+      "source_file": "puma-future-njr78-2023-white-gold-IN.png",
+      "static_path": "store/surface-variants/puma-future-njr78-2023-white-gold-IN.png",
+      "sha256": "a8f4b2c41ef809f151abf6419c4cf5ed88080aec9d4020abb7d26147aa883b7f"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-black-grey",
+      "surface": "FG/AG",
+      "source_file": "puma-future-ultimate-neymar-2023-black-grey-FG-AG.png",
+      "static_path": "store/products/puma-future-ultimate-neymar-2023-black-grey-1.png",
+      "sha256": "146686995d0e1d33941bd19d69eecf7f7116a16d7c0c744cc9b40f767e4bd0af"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-black-grey",
+      "surface": "AG",
+      "source_file": "puma-future-ultimate-neymar-2023-black-grey-AG.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-black-grey-AG.png",
+      "sha256": "165914308fda506648a7a020901c4da27281e20958cb522ab56c29bba496ae9b"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-black-grey",
+      "surface": "TF",
+      "source_file": "puma-future-ultimate-neymar-2023-black-grey-TF.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-black-grey-TF.png",
+      "sha256": "abc3a2759593785884240292da6ad57904b9347c84a367ae8712fe6f6cd76ac7"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-black-grey",
+      "surface": "IN",
+      "source_file": "puma-future-ultimate-neymar-2023-black-grey-IN.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-black-grey-IN.png",
+      "sha256": "814da36e2c03655cb181786daa0a3c4e995cd3580242fa9eec563d640d825ba3"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-white-red",
+      "surface": "FG/AG",
+      "source_file": "puma-future-ultimate-neymar-2023-white-red-FG-AG.png",
+      "static_path": "store/products/puma-future-ultimate-neymar-2023-white-red-1.png",
+      "sha256": "821a1a18d17be8dcdffa52ea48e4f07107fe4b7184c703b62f7bf2281177275b"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-white-red",
+      "surface": "AG",
+      "source_file": "puma-future-ultimate-neymar-2023-white-red-AG.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-white-red-AG.png",
+      "sha256": "574f8e8da4efa93c5867ef946ba9fba28e5fe1464d74480dc14d57fed4cc6836"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-white-red",
+      "surface": "TF",
+      "source_file": "puma-future-ultimate-neymar-2023-white-red-TF.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-white-red-TF.png",
+      "sha256": "21955d05edac2d12a77f847dcea5e70d86dabb603803c5f641240dd1c86cba94"
+    },
+    {
+      "model": "puma-future-ultimate-neymar-2023-white-red",
+      "surface": "IN",
+      "source_file": "puma-future-ultimate-neymar-2023-white-red-IN.png",
+      "static_path": "store/surface-variants/puma-future-ultimate-neymar-2023-white-red-IN.png",
+      "sha256": "ff6e16b3cb89bc8b40f1dca3c98230e6fe9dcb8edc0fbe8d9496f69beefb4a2a"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-black-white",
+      "surface": "FG/AG",
+      "source_file": "puma-future-z-1-1-neymar-2020-black-white-FG-AG.png",
+      "static_path": "store/products/puma-future-z-1-1-neymar-2020-black-white-1.png",
+      "sha256": "02a6dd43c83d2ae9cc69c5671700e47bf48ab60e172f53f006554fc8eaaa8b18"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-black-white",
+      "surface": "AG",
+      "source_file": "puma-future-z-1-1-neymar-2020-black-white-AG.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-black-white-AG.png",
+      "sha256": "851de0feaf2342e3919efa820b5e91b50ebf91f305d97dd2f05923c17c080bd4"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-black-white",
+      "surface": "TF",
+      "source_file": "puma-future-z-1-1-neymar-2020-black-white-TF.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-black-white-TF.png",
+      "sha256": "893c670c1f4cde573e229fe8a9f85ed1689a8a5c5c870dabdc1a39172a37f902"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-black-white",
+      "surface": "IN",
+      "source_file": "puma-future-z-1-1-neymar-2020-black-white-IN.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-black-white-IN.png",
+      "sha256": "64fd26847ed74aa5a3f9786edd01041bf578b865e4325bc2845ff4adea00d480"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-white-volt",
+      "surface": "FG/AG",
+      "source_file": "puma-future-z-1-1-neymar-2020-white-volt-FG-AG.png",
+      "static_path": "store/products/puma-future-z-1-1-neymar-2020-white-volt-1.png",
+      "sha256": "06c735ca306d294ff08ff1e9f5885faf93a29b37cde5df8305d12600a3ad0d28"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-white-volt",
+      "surface": "AG",
+      "source_file": "puma-future-z-1-1-neymar-2020-white-volt-AG.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-white-volt-AG.png",
+      "sha256": "58219883775648bec148853372f232c84168494afe5f7c93359279fb719460f5"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-white-volt",
+      "surface": "TF",
+      "source_file": "puma-future-z-1-1-neymar-2020-white-volt-TF.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-white-volt-TF.png",
+      "sha256": "d7cdef649287066032174eb9e35e296f52fffd63e441dacba09f9a05cd831237"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2020-white-volt",
+      "surface": "IN",
+      "source_file": "puma-future-z-1-1-neymar-2020-white-volt-IN.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2020-white-volt-IN.png",
+      "sha256": "16e23ee29e51c6a51291ba3855a0554bd8ec7532e192166b198aecf76a895d2f"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2021-white-multicolor",
+      "surface": "FG/AG",
+      "source_file": "puma-future-z-1-1-neymar-2021-white-multicolor-FG-AG.png",
+      "static_path": "store/products/puma-future-z-1-1-neymar-2021-white-multicolor-1.png",
+      "sha256": "067943baa469a2c38ccd69c0c5546eb154ce7462256451ff549bd12a577c1bec"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2021-white-multicolor",
+      "surface": "AG",
+      "source_file": "puma-future-z-1-1-neymar-2021-white-multicolor-AG.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2021-white-multicolor-AG.png",
+      "sha256": "677c04612585999fd24b8447181314bef535b325540c9039f3f95504d673c708"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2021-white-multicolor",
+      "surface": "TF",
+      "source_file": "puma-future-z-1-1-neymar-2021-white-multicolor-TF.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2021-white-multicolor-TF.png",
+      "sha256": "0837526a60905ed8d35bec38a71f723c288fd5d3f16e518d705f16510f8bae85"
+    },
+    {
+      "model": "puma-future-z-1-1-neymar-2021-white-multicolor",
+      "surface": "IN",
+      "source_file": "puma-future-z-1-1-neymar-2021-white-multicolor-IN.png",
+      "static_path": "store/surface-variants/puma-future-z-1-1-neymar-2021-white-multicolor-IN.png",
+      "sha256": "e36a8b040ae663d5f82d38eea6554fddf192b7ce11af6ad070d1d8e0dcad22c7"
+    },
+    {
+      "model": "puma-future-z-1-3-neymar-2022-black-red",
+      "surface": "FG/AG",
+      "source_file": "puma-future-z-1-3-neymar-2022-black-red-FG-AG.png",
+      "static_path": "store/products/puma-future-z-1-3-neymar-2022-black-red-1.png",
+      "sha256": "344568b09d5ef97a7bf5d8e98f27b886d27fde62815ec3837bb14f41a58715c9"
+    },
+    {
+      "model": "puma-future-z-1-3-neymar-2022-black-red",
+      "surface": "AG",
+      "source_file": "puma-future-z-1-3-neymar-2022-black-red-AG.png",
+      "static_path": "store/surface-variants/puma-future-z-1-3-neymar-2022-black-red-AG.png",
+      "sha256": "c26437236286c90cf953c5494e60658d9b79f198cac14b3db13b436ff4acc3c6"
+    },
+    {
+      "model": "puma-future-z-1-3-neymar-2022-black-red",
+      "surface": "TF",
+      "source_file": "puma-future-z-1-3-neymar-2022-black-red-TF.png",
+      "static_path": "store/surface-variants/puma-future-z-1-3-neymar-2022-black-red-TF.png",
+      "sha256": "b34495b54af6de8183ff8b489f4a6367ca2a6ba165f52d2999e204dd3bdabd83"
+    },
+    {
+      "model": "puma-future-z-1-3-neymar-2022-black-red",
+      "surface": "IN",
+      "source_file": "puma-future-z-1-3-neymar-2022-black-red-IN.png",
+      "static_path": "store/surface-variants/puma-future-z-1-3-neymar-2022-black-red-IN.png",
+      "sha256": "7e0e75ab85acf52d236a9b5868942acd185376970e8f33969e28bd947528c57f"
+    }
+  ]
+}
