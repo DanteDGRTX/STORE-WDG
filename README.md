@@ -16,7 +16,7 @@
 
 ## La experiencia
 
-Zapatillas Willyam Store reúne 30 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de marca y tipo de suela. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
+Zapatillas Willyam Store reúne 60 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de marca y tipo de suela. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
 
 ![Ficha de Nike Mercurial CR7 Born Leader con fotografías transparentes](docs/assets/product-desktop.png)
 
@@ -39,14 +39,16 @@ Las capturas corresponden a la aplicación implementada, con una sesión públic
 
 ## Catálogo
 
-| Marca | Selección inicial | Modelos | Fotografías |
-| --- | --- | ---: | ---: |
-| Nike | Mercurial de Cristiano Ronaldo y Neymar | 10 | 30 |
-| Adidas | Serie Nemeziz, incluida la 17.1 Dust Storm | 10 | 30 |
-| Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 30 |
-| **Total** | **Tres marcas de fútbol** | **30** | **90** |
+| Marca | Selección | Anteriores | Segunda oleada | Total |
+| --- | --- | ---: | ---: | ---: |
+| Nike | Mercurial e Hypervenom | 10 | 10 | 20 |
+| Adidas | Nemeziz, F50, Messi y X | 10 | 10 | 20 |
+| Puma | Future, Ultra, King, ONE y evoSPEED | 10 | 10 | 20 |
+| **Total** | **Tres marcas de fútbol** | **30** | **30** | **60** |
 
-Cada ficha incluye galería, descripción, referencia de procedencia, precio en soles peruanos y variantes de talla. Las 90 fotografías de referencia tienen versiones PNG con transparencia real para mostrar solo el calzado sobre el diseño de la tienda. Además, cada modelo tiene cuatro imágenes ilustrativas de las suelas alternativas: en total, 120 imágenes PNG separadas. Los cinco tipos FG, AG, TF, IN y FG/AG están disponibles como opciones de demostración en cada ficha y en los filtros. Al elegir otra suela cambia la galería y se filtran las tallas para esa variante. La suela elegida también se conserva en el carrito y en el resumen del pedido. El seed crea 1,050 combinaciones simuladas de modelo, suela y talla (30 × 5 × 7). Los precios y cantidades se pueden modificar desde Administración; las referencias externas no representan una integración con el inventario del proveedor.
+Cada ficha incluye galería, descripción, tecnologías, referencia del modelo, precio en soles y tallas. Los 30 modelos iniciales ofrecen cinco suelas de demostración, FG, AG, TF, IN y FG/AG. La segunda oleada incorpora 120 PNG transparentes aportados, con cuatro suelas por modelo, FG/AG, AG, TF e IN. No se añadió FG independiente porque no se proporcionó una imagen para esa opción. La galería y las tallas cambian al elegir suela, que se conserva en el carrito y el pedido. La carga inicial crea 1,890 combinaciones simuladas de modelo, suela y talla. Los precios y cantidades se pueden modificar desde Administración. Las referencias externas describen los modelos o sus familias y no acreditan inventario ni disponibilidad comercial de cada combinación.
+
+La segunda oleada se define en [second_wave.py](shop/second_wave.py). El [registro de imágenes](catalog/second-wave-assets.json) conserva el nombre de origen y la huella de cada archivo. Para repetir la importación de los PNG desde su carpeta original, ejecuta `python -m scripts.import_second_wave "ruta/a/SEGUNDA OLEADA"` desde la raíz del proyecto. Después ejecuta `python manage.py seed_catalog` para cargar los modelos sin sobrescribir precios existentes.
 
 La guía de superficies distingue FG para césped natural firme, AG para césped artificial, TF para turf de césped corto e IN para superficies interiores lisas. FG/AG se muestra solo cuando el modelo está identificado para ambas superficies. Consulta las guías de [adidas Soccer](https://www.adidas.com/us/soccer), [Turf Cleats](https://www.adidas.com/us/cleats-turf) y [Indoor Soccer Shoes](https://www.adidas.com/us/soccer-shoes-indoor). La compatibilidad de cada variante se registra en su modelo y no se infiere a partir de la marca.
 
@@ -176,7 +178,7 @@ La recuperación administrativa si se pierde el segundo factor requiere acceso d
 .\.venv\Scripts\python.exe manage.py test shop --noinput
 ```
 
-**La suite incluye 39 pruebas.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación, filtros de la lista lateral, las 30 fichas del catálogo y el canal alfa de las 90 imágenes. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
+**La suite incluye pruebas automatizadas.** La suite cubre precios y redondeos, pagos rechazados, idempotencia, stock, límites, cancelaciones, permisos, CSRF, MFA, recuperación, filtros, las 60 fichas del catálogo y la transparencia de las imágenes. Dos pruebas de concurrencia requieren PostgreSQL y se omiten al usar SQLite.
 
 La validación de navegador recorrió registro, favoritos, carrito, compra, rechazo y aprobación simulados, gestión del proveedor, seguimiento, saldo, entrega, incidencias, opiniones, recuperación y eliminación de la cuenta de prueba. También se verificó el acceso público HTTPS y la visualización en computadora y móvil.
 
@@ -188,7 +190,7 @@ La [guía de despliegue](docs/DEPLOYMENT.md) documenta instalación, variables, 
 
 ## Fotografías e identidad
 
-El logo fue proporcionado por el propietario. Las 90 fotografías del catálogo conservan sus fuentes en [ATTRIBUTION.json](catalog/ATTRIBUTION.json); el archivo [products.json](catalog/products.json) contiene las fichas iniciales. Las versiones sin fondo se documentan en [cutouts.json](catalog/cutouts.json), con su procedencia, método, instrucciones de edición y comprobaciones de transparencia. Las fotos originales permanecen sin modificaciones; el catálogo resuelve sus referencias a los recortes sin cambiar los registros de productos. La edición de los fondos se realizó con image_gen integrado y conserva las 90 vistas del catálogo.
+El logo fue proporcionado por el propietario. Las 90 fotografías iniciales conservan sus fuentes en [ATTRIBUTION.json](catalog/ATTRIBUTION.json); [products.json](catalog/products.json) contiene las fichas iniciales. Las versiones sin fondo se documentan en [cutouts.json](catalog/cutouts.json). Los 120 PNG de la segunda oleada proceden de los archivos aportados por el propietario y se registran en [second-wave-assets.json](catalog/second-wave-assets.json). Sus referencias de investigación describen los modelos o las familias. La procedencia del archivo no acredita derechos de uso comercial.
 
 Nike, Adidas, Puma y los modelos se identifican para describir el catálogo de demostración. La atribución de una imagen no equivale a conceder derechos de uso comercial y este repositorio no declara afiliación con las marcas. No se ha añadido una licencia general que otorgue derechos sobre los recursos de terceros.
 

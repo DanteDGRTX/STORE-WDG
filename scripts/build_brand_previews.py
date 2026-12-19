@@ -43,6 +43,13 @@ def main():
             OUTPUT / 'models' / f"{product['slug']}.webp",
             (640, 440),
         )
+    second_wave = ROOT / 'catalog/second-wave-assets.json'
+    if second_wave.is_file():
+        assets = json.loads(second_wave.read_text(encoding='utf-8'))['images']
+        for asset in assets:
+            if asset['surface'] == 'FG/AG':
+                build_preview(STATIC / asset['static_path'],
+                              OUTPUT / 'models' / f"{asset['model']}.webp", (640, 440))
     for brand, source in SPOTLIGHTS.items():
         build_preview(STATIC / source, OUTPUT / f'{brand}-spotlight.webp', (960, 620))
 

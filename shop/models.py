@@ -83,7 +83,7 @@ class Product(models.Model):
         ordering=['brand','name']
         constraints=[models.CheckConstraint(condition=models.Q(brand__in=['nike','adidas','puma']),name='three_brands_only'),models.CheckConstraint(condition=models.Q(full_price__gt=0,cost_price__gte=0),name='positive_prices')]
     def clean(self):
-        if self.active and Product.objects.filter(active=True).exclude(pk=self.pk).count()>=30: raise ValidationError('Maximo30productos activos.')
+        if self.active and Product.objects.filter(active=True).exclude(pk=self.pk).count()>=60: raise ValidationError('Máximo 60 productos activos.')
         if self.active and self.full_price is not None and self.landed_cost>self.full_price: raise ValidationError('El precio completo no cubre todos los costos.')
         if not isinstance(self.images,list) or len(self.images)>12: raise ValidationError('Las imagenes deben ser una lista de hasta12rutas.')
         if not isinstance(self.features,list) or len(self.features)>12 or any(not isinstance(v,str) or not 1<=len(v)<=150 for v in self.features): raise ValidationError('Las caracteristicas deben ser una lista de textos breves.')

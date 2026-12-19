@@ -1,15 +1,13 @@
-import json
-
-from django.conf import settings
 from django.test import SimpleTestCase
 
+from .catalog_data import load_catalog
 from .model_details import MODEL_DETAILS, model_details
 from .surfaces import SURFACE_CHOICES, surface_guide
 
 
 class ModelDetailsTests(SimpleTestCase):
     def test_every_catalog_model_has_technologies_and_a_reference(self):
-        catalog = json.loads((settings.BASE_DIR / 'catalog/products.json').read_text(encoding='utf-8'))
+        catalog = load_catalog()
         self.assertEqual({item['slug'] for item in catalog}, set(MODEL_DETAILS))
         for item in catalog:
             with self.subTest(slug=item['slug']):

@@ -33,6 +33,7 @@ def main():
     if p.returncode: raise RuntimeError('No se obtuvo el respaldo previo')
     manage=[str(BASE/'venv/bin/python'),str(release/'manage.py')]
     run([*manage,'migrate','--noinput'],env=env)
+    run([*manage,'seed_catalog'],env=env)
     run([*manage,'collectstatic','--noinput'],env=env)
     run([*manage,'check','--deploy','--fail-level','WARNING'],env=env)
     run(['docker','exec','willyam-store-db','psql','-U','postgres','-v','ON_ERROR_STOP=1','-c','ALTER ROLE willyam_app CREATEDB;'])

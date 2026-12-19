@@ -5,6 +5,29 @@ Alternative outsole configurations in the store are illustrative.
 """
 
 TECHNOLOGIES = {
+    'hybridtouch': ('HybridTouch', 'Cubierta sintética flexible diseñada para un contacto suave con el balón.'),
+    'dribbletex': ('Dribbletex', 'Textura de relieve en el empeine para el contacto durante la conducción.'),
+    'speedtraxion': ('Speedtraxion', 'Distribución de tacos orientada a la aceleración en césped firme.'),
+    'sprintframe': ('Sprintframe', 'Estructura de la placa y el talón diseñada para aportar estabilidad al impulso.'),
+    'sprintframe360': ('Sprintframe 360', 'Placa con tacos de distintas formas para apoyar aceleraciones y cambios de dirección.'),
+    'fibertouch': ('Fibertouch', 'Material sintético ligero moldeado para sujetar el pie.'),
+    'sprintweb': ('Sprintweb', 'Relieve tridimensional en las zonas de contacto con el balón.'),
+    'burrito': ('Lengüeta Burrito', 'Lengüeta envolvente que facilita el ajuste alrededor del pie.'),
+    'messitouch': ('MessiTOUCH', 'Cubierta sintética texturizada de la línea Messi 15.1.'),
+    'messiframe': ('messiFRAME', 'Jaula exterior de soporte diseñada para sujetar el pie durante movimientos rápidos.'),
+    'aeropacity': ('Aeropacity Speedskin', 'Cubierta ligera de una sola capa diseñada para combinar tacto y transpirabilidad.'),
+    'aerocage': ('Aerocage', 'Estructura de apoyo alrededor del mediopié en la familia X Crazyfast.'),
+    'aeroplate': ('Aeroplate', 'Inserto de la placa Speedframe de X Crazyfast diseñado para el impulso.'),
+    'primeknit': ('Primeknit', 'Tejido adaptable de punto utilizado en el ajuste de la cubierta o el cuello.'),
+    'speedframe': ('Speedframe', 'Placa ligera diseñada para acompañar la aceleración.'),
+    'carbonheel': ('Carbon heel lock', 'Refuerzo de carbono que ayuda a sujetar el talón en X Speedportal.'),
+    'vaporposite': ('Vaporposite+', 'Cubierta con malla de textura de agarre y revestimiento tejido para el contacto.'),
+    'speedcage': ('Speed Cage', 'Estructura de soporte que sujeta el pie durante aceleraciones y giros.'),
+    'zoomair': ('Zoom Air', 'Unidad de aire articulada integrada en la placa de la Mercurial Elite de referencia.'),
+    'fuzionplus': ('FUZIONFIT+', 'Banda de compresión adaptable que ayuda a sujetar el mediopié.'),
+    'gripcontrol': ('GripControl Pro', 'Acabado texturizado de la cubierta orientado al contacto con el balón.'),
+    'griptexture': ('Textura 3D', 'Relieve de la cubierta diseñado para mejorar el contacto con el balón.'),
+    'creatorzones': ('Advanced Creator Zones', 'Zonas de textura diferenciada en el antepié para el control del balón.'),
     'flyknit': ('Flyknit', 'Tejido de punto que combina sujeción y flexibilidad en la parte superior.'),
     'flyknit360': ('Flyknit 360', 'Construcción tejida que envuelve el pie para un ajuste continuo.'),
     'nikeskin': ('NikeSkin', 'Capa fina sobre la parte superior que ayuda a mantener un contacto cercano con el balón.'),
@@ -44,6 +67,7 @@ TECHNOLOGIES = {
 }
 
 PLATE_TECHNOLOGIES = {
+    'speedtraxion', 'sprintframe', 'sprintframe360', 'aeroplate', 'speedframe', 'zoomair',
     'chevron', 'anatomic', 'split', 'aerowtrac', 'torsionframe', 'torsionsystem',
     'speedunit', 'speedtrack', 'speedplate', 'speedsystem', 'dynamicmotion', 'rapidsprint',
 }
@@ -183,6 +207,15 @@ MODEL_DETAILS = {
         'https://soccercleats101.com/2016/01/04/what-is-new-with-the-puma-evospeed-1-4/',
         'La familia 1.4 tuvo versiones sintéticas y de cuero. Confirma el material de esta edición.'),
 }
+
+
+from .second_wave import SECOND_WAVE
+
+MODEL_DETAILS.update({
+    item['slug']: entry(item['description_es'], ' '.join(item['technologies']),
+                        item['source_url'], item['research_note'])
+    for item in SECOND_WAVE
+})
 
 
 def model_details(slug):
