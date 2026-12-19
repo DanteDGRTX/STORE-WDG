@@ -1,0 +1,41 @@
+[
+  {
+    "campaign": "hypervenom",
+    "photo": "codex-clipboard-d9e18d71-f4e9-4e20-a9af-57bd70cba8f3.png",
+    "reference": "codex-clipboard-f6fb7a69-c2ac-4a71-aea6-707e23df1e2d.jpg",
+    "photo_sha256": "5af72b1ed698c4c561f62846912565fe8021afe61b8da7be0ad1728b143fd423",
+    "reference_sha256": "23280fcf96d9521a9ba37cd64a7746f72a8157295727596105ec31850394d3da",
+    "desktop_crop": [
+      1350,
+      278,
+      2595,
+      1080
+    ]
+  },
+  {
+    "campaign": "f50",
+    "photo": "codex-clipboard-50b6ce0f-db54-4cac-a45c-72528c80f1d7.png",
+    "reference": "codex-clipboard-b8fef84d-9891-42a9-b356-a8e42bca905a.jpg",
+    "photo_sha256": "11cda91da94d310b00e32956c66fb56a4164a1e6f230077f9ce63e8c4b768397",
+    "reference_sha256": "b3467e0020b0c7be5a0ed05843b0df9c48f60eb6dce470682935c7dc07c50564",
+    "desktop_crop": [
+      1350,
+      278,
+      2595,
+      1080
+    ]
+  },
+  {
+    "campaign": "future",
+    "photo": "codex-clipboard-6fdeef3c-4925-4198-ba44-e36bfeb3ae70.png",
+    "reference": "codex-clipboard-5687c5ee-0fce-4aac-a06b-ffef40c1537e.jpg",
+    "photo_sha256": "7b9f0173117f5c432de50debcee9618b1acee663ee0860d3baad1bdb44658796",
+    "reference_sha256": "50dc61cdd538259c4bf2619ba79de66eccf5e0ca54ba48bbd7511d9afd7967e8",
+    "desktop_crop": [
+      1350,
+      278,
+      2595,
+      1080
+    ]
+  }
+]
