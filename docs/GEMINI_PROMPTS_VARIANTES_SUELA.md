@@ -1,6 +1,6 @@
 # Guía Gemini para imágenes de variantes de suela
 
-Este catálogo tiene **30 modelos**, y ahora incluye los cinco tipos de suela (FG, AG, TF, IN y FG/AG) en cada ficha. Se integraron **120 PNG ilustrativos**, cuatro por modelo, conservando la opción base existente. Los archivos están en `static/store/surface-variants/`; `catalog/products.json` relaciona cada ruta con su modelo y código de suela.
+La primera oleada contiene **30 modelos** y cinco opciones ilustrativas de suela en cada ficha. La segunda oleada añade otros **30 modelos**, con cuatro PNG transparentes por modelo: FG/AG, AG, TF e IN. Como la carpeta original no proporcionó un PNG FG independiente, esa opción no está asociada a las nuevas fichas. Los datos adicionales están en `shop/second_wave.py` y `shop/catalog_data.py`; las imágenes y sus huellas figuran en `catalog/second-wave-assets.json`.
 
 ## Flujo de trabajo en Gemini
 
@@ -70,7 +70,7 @@ Ruta de salida para todas: `static/store/surface-variants/`. Usa exactamente el 
 
 ## Integración actual
 
-Las cuatro variantes alternativas de cada modelo ya están recortadas a PNG individuales y asociadas en `catalog/products.json`; el registro interno conserva la procedencia ilustrativa. Ejecuta `python manage.py seed_catalog` para actualizar la base de datos local y crear las tallas de demostración. La interfaz muestra las cinco opciones y cambia galería y tallas al seleccionarlas. El stock sigue siendo simulado y el sitio declara que no realiza ventas ni despachos reales.
+Las cuatro variantes de la segunda oleada ya están importadas y asociadas con sus modelos. Ejecuta `python manage.py seed_catalog` para cargar el catálogo y crear las tallas de demostración. La interfaz cambia las imágenes y las tallas al elegir una suela. El stock sigue siendo simulado y el sitio declara que no realiza ventas ni despachos reales.
 
 ### Referencias oficiales
 

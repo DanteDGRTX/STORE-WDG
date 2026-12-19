@@ -27,6 +27,9 @@ Zapatillas Willyam Store reúne 60 modelos de chimpunes Nike, Adidas y Puma. Su 
   <img src="docs/assets/home-desktop.png" alt="Inicio de la tienda en computadora" width="740">
 </p>
 <p align="center">
+  <img src="docs/assets/home-mobile.png" alt="Inicio de la tienda en un teléfono" width="320">
+</p>
+<p align="center">
   <img src="docs/assets/catalog-transparent.png" alt="Catálogo con las fotografías sin fondo" width="740">
 </p>
 <p align="center">
@@ -49,6 +52,8 @@ Las capturas corresponden a la aplicación implementada, con una sesión públic
 Cada ficha incluye galería, descripción, tecnologías, referencia del modelo, precio en soles y tallas. Los 30 modelos iniciales ofrecen cinco suelas de demostración, FG, AG, TF, IN y FG/AG. La segunda oleada incorpora 120 PNG transparentes aportados, con cuatro suelas por modelo, FG/AG, AG, TF e IN. No se añadió FG independiente porque no se proporcionó una imagen para esa opción. La galería y las tallas cambian al elegir suela, que se conserva en el carrito y el pedido. La carga inicial crea 1,890 combinaciones simuladas de modelo, suela y talla. Los precios y cantidades se pueden modificar desde Administración. Las referencias externas describen los modelos o sus familias y no acreditan inventario ni disponibilidad comercial de cada combinación.
 
 La segunda oleada se define en [second_wave.py](shop/second_wave.py). El [registro de imágenes](catalog/second-wave-assets.json) conserva el nombre de origen y la huella de cada archivo. Para repetir la importación de los PNG desde su carpeta original, ejecuta `python -m scripts.import_second_wave "ruta/a/SEGUNDA OLEADA"` desde la raíz del proyecto. Después ejecuta `python manage.py seed_catalog` para cargar los modelos sin sobrescribir precios existentes.
+
+El inicio ahora presenta un carrusel con tres campañas de Nike, adidas y PUMA. Cambia automáticamente cada 30 segundos. Sus controles permiten avanzar, elegir una imagen o pausar la rotación. En la pantalla pequeña, las imágenes y los botones se reorganizan para mantener legibles los nombres y los enlaces.
 
 La guía de superficies distingue FG para césped natural firme, AG para césped artificial, TF para turf de césped corto e IN para superficies interiores lisas. FG/AG se muestra solo cuando el modelo está identificado para ambas superficies. Consulta las guías de [adidas Soccer](https://www.adidas.com/us/soccer), [Turf Cleats](https://www.adidas.com/us/cleats-turf) y [Indoor Soccer Shoes](https://www.adidas.com/us/soccer-shoes-indoor). La compatibilidad de cada variante se registra en su modelo y no se infiere a partir de la marca.
 
