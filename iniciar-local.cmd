@@ -11,10 +11,11 @@ if not exist ".venv\Scripts\python.exe" (
 )
 
 echo Zapatillas Willyam Store
-echo Abre http://127.0.0.1:8011/ en tu navegador.
+echo El navegador se abrira cuando la tienda este lista.
+echo Direccion: http://127.0.0.1:8011/
 echo Manten esta ventana abierta mientras usas la pagina.
 echo.
-".venv\Scripts\python.exe" manage.py runserver 127.0.0.1:8011
+".venv\Scripts\python.exe" scripts\serve_local.py %*
 set "result=%errorlevel%"
 popd
 if not "%result%"=="0" (

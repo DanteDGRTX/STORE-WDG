@@ -126,7 +126,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe manage.py runserver 127.0.0.1:8011
 ```
 
-En Windows, después de completar la instalación, puedes abrir `iniciar-local.cmd` con doble clic. Mantén su ventana abierta mientras usas la página y abre [localhost:8011](http://127.0.0.1:8011/). También puedes iniciar el servidor con el último comando del bloque anterior.
+En Windows, después de completar la instalación, abre `iniciar-local.cmd` con doble clic. El navegador se abrirá cuando la tienda esté lista. Mantén abierta la ventana del servidor mientras usas [localhost:8011](http://127.0.0.1:8011/). También puedes iniciar el servidor con el último comando del bloque anterior.
 
 Reemplaza `TU_CORREO` por el correo del propietario. El comando de administración genera una contraseña aleatoria y la guarda en un archivo privado dentro de `data/`, excluido de Git. Al ingresar a administración por primera vez, se configura una aplicación autenticadora.
 
