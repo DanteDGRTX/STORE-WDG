@@ -38,11 +38,13 @@ SECOND_WAVE = [
           'https://www.soccerbible.com/performance/football-boots/2015/03/retrospect-adidas-f50-messi-collection/',
           'La edición Mirosar10 se presentó en 2014 para la temporada 2014/15. Las suelas de la ficha son ilustrativas.'),
     model('adidas-f50-messi-2024-black-red-silver',
-          'Adidas F50 Messi · Negro / Rojo / Plata', 'F50 Messi', 'Negro / Rojo / Plata', 2024,
+          'Adidas F50 Elite Laceless · Negro / Rojo / Plata', 'F50 Elite', 'Laceless', 2024,
           'Negro / Rojo / Plata',
-          'La F50 Messi recupera la línea de velocidad de adidas con una cubierta suave y una lengüeta envolvente. '
-          'La placa Sprintframe 360 de la versión de referencia favorece el apoyo en aceleraciones y giros.',
-          'hybridtouch burrito sprintframe360', F50),
+          'La F50 Elite Laceless combina una cubierta Fibertouch sin cordones con la textura Sprintweb. '
+          'La placa Sprintframe 360 se diseñó para acelerar y cambiar de dirección sobre césped firme.',
+          'fibertouch sprintweb primeknit sprintframe360',
+          'https://www.adidas.co.uk/f50-elite-laceless-firm-ground-boots/IE1215.html',
+          'La referencia adidas corresponde a la versión laceless FG. Las otras suelas de la ficha son ilustrativas.'),
     model('adidas-f50-messi-2024-purple-volt',
           'Adidas F50 · Morado / Volt', 'F50', 'Morado / Volt', 2024, 'Morado / Volt',
           'La F50 de 2024 combina una cubierta ligera con textura de contacto y una placa orientada a la velocidad. '
@@ -107,12 +109,13 @@ SECOND_WAVE = [
           'Combina una cubierta NikeSkin con cuello Dynamic Fit y acabado ACC.',
           'nikeskin flyknit dynamicfit acc flywire', HYPER),
     model('nike-hypervenom-2-neymar-2016-white-black-red',
-          'Nike Hypervenom Phantom II · Blanco / Negro / Rojo', 'Hypervenom Phantom II', 'Neymar', 2016,
+          'Nike Hypervenom Phantom II · Ousadia Alegria', 'Hypervenom Phantom II', 'Ousadia Alegria', 2016,
           'Blanco / Negro / Rojo',
-          'La Phantom II combina una cubierta de malla con NikeSkin y un cuello tejido. '
-          'Flywire ayuda a sujetar el mediopié al ajustar los cordones.',
+          'Ousadia Alegria es la edición de Neymar con gráficos blancos y negros y detalles rojos. '
+          'La Phantom II combina NikeSkin, un cuello tejido y sujeción Flywire.',
           'nikeskin flyknit dynamicfit acc flywire',
-          'https://www.footyheadlines.com/2016/09/white-nike-hypervenom-phantom-ii-neymar-jordan-2016-2017-boots.html'),
+          'https://www.footyheadlines.com/2015/12/nike-hypervenom-phantom-ii-neymar-2016-boots.html',
+          'La edición de referencia se documenta en FG. Las demás suelas de la ficha son ilustrativas.'),
     model('nike-hypervenom-neymar-2013-purple-volt',
           'Nike Hypervenom Phantom · Morado / Volt', 'Hypervenom Phantom', 'Neymar', 2013,
           'Morado / Verde fluorescente',
@@ -227,9 +230,11 @@ SECOND_WAVE = [
           'fuzionplus gripcontrol dynamicmotion',
           'https://about.puma.com/en/newsroom/news/puma-drops-new-njr-brazil-collection'),
     model('puma-future-z-1-3-neymar-2022-black-red',
-          'Puma Future Z 1.3 Neymar · Negro / Rojo', 'Future Z 1.3', 'Neymar', 2022,
+          'Puma Future Z 1.3 · Batman', 'Future Z 1.3', 'Batman', 2022,
           'Negro / Rojo',
-          'Future Z 1.3 combina la banda adaptable FUZIONFIT+ con zonas de contacto texturizadas. '
-          'La placa Dynamic Motion System de referencia se diseñó para movimientos en varias direcciones.',
-          'fuzionplus creatorzones dynamicmotion', FUTURE13),
+          'La edición Batman de la Future Z 1.3 combina FUZIONFIT+ con zonas de contacto texturizadas. '
+          'Su placa Dynamic Motion System se diseñó para movimientos en varias direcciones.',
+          'fuzionplus creatorzones dynamicmotion',
+          'https://www.prodirectsport.com/products/puma-future-z-13-batman-fg-puma-black-high-risk-red-mens-boots-273429/',
+          'La referencia comercial corresponde a FG. Las demás suelas de la ficha son ilustrativas.'),
 ]
