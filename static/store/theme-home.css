@@ -1,0 +1,100 @@
+/* Home campaign carousel in a black cherry palette. */
+.campaign-hero {
+  border-color: #54313d;
+  background:
+    radial-gradient(ellipse at 76% 50%, #76283a4a, transparent 47%),
+    linear-gradient(115deg, #100d12 0%, #1b151c 50%, #21151d 100%);
+  box-shadow: 0 24px 64px #05030768, inset 0 1px #ffffff0b;
+}
+
+.campaign-hero::before {
+  position: absolute;
+  z-index: 1;
+  top: -32%;
+  right: 12%;
+  width: 42%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff34531c 0%, transparent 70%);
+  content: "";
+  pointer-events: none;
+}
+
+.campaign-copy h1 {
+  color: #fff7f8;
+}
+
+.campaign-copy > p {
+  color: #d0c4c9;
+}
+
+.campaign-actions .button.outline {
+  border-color: #68404c;
+  background: #171419b8;
+}
+
+.campaign-brands a {
+  color: #eee4e7;
+  transition: color .18s ease, text-shadow .18s ease;
+}
+
+.campaign-brands a:hover {
+  color: #ff8b9b;
+  text-shadow: 0 0 18px #ff466455;
+}
+
+.campaign-slide::after {
+  background: linear-gradient(to bottom, transparent, rgb(24 12 18 / 74%) 58%, rgb(13 10 14 / 96%));
+}
+
+.campaign-edition {
+  color: #ff899a;
+}
+
+.campaign-caption small {
+  color: #d2c4c9;
+}
+
+.campaign-controls {
+  padding: 4px;
+  border: 1px solid #57323d;
+  border-radius: 12px;
+  background: #130f15c9;
+  backdrop-filter: blur(10px);
+}
+
+.campaign-controls button:hover {
+  background: #ff46641a;
+  color: #ffd9df;
+}
+
+.campaign-dots button::after {
+  background: #79616a;
+  transition: width .2s ease, background .2s ease;
+}
+
+.campaign-dots button[aria-current="true"]::after {
+  background: var(--accent-gradient);
+  box-shadow: 0 0 12px #ff466459;
+}
+
+.campaign-controls .campaign-pause {
+  border-left: 1px solid #57323d;
+}
+
+@media (max-width: 600px) {
+  .campaign-hero {
+    border-color: #4a3039;
+    background:
+      linear-gradient(180deg, #100d12e8 0%, #171219c9 52%, #141116f2 100%),
+      radial-gradient(ellipse at 82% 22%, #8b2a404f, transparent 48%);
+  }
+
+  .campaign-hero::before {
+    display: none;
+  }
+
+  .campaign-controls {
+    background: #120e14e8;
+  }
+}
