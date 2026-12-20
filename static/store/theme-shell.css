@@ -1,0 +1,95 @@
+/* Site chrome: a quieter charcoal header with a clear crimson accent. */
+.demo-bar {
+  position: relative;
+  background: linear-gradient(90deg, #120d12, #1c1218 50%, #120d12);
+  border-bottom: 1px solid #43202a;
+  color: #d5c8cc;
+}
+
+.demo-bar::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: var(--accent-gradient);
+  content: "";
+}
+
+.site-header {
+  background: rgb(14 12 17 / 94%);
+  border-bottom-color: #34232b;
+}
+
+.header-inner {
+  min-height: 92px;
+}
+
+.site-header nav {
+  gap: clamp(14px, 1.65vw, 24px);
+}
+
+.site-header nav a {
+  position: relative;
+  transition: color .2s ease;
+}
+
+.site-header nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent-gradient);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .2s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  color: #ff8a9a;
+}
+
+.site-header nav a:hover::after,
+.site-header nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.brand-icons {
+  filter: drop-shadow(0 0 12px #ff456333);
+}
+
+.wordmark small {
+  color: #c4b4ba;
+}
+
+.header-actions {
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.header-actions > a,
+.admin-link {
+  transition: color .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.header-actions > a:hover,
+.admin-link:hover {
+  color: #ff9cab;
+}
+
+.cart-count {
+  background: linear-gradient(145deg, #ff4765, #b91f3c);
+  box-shadow: 0 3px 12px #ff37592f;
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .header-inner {
+    min-height: 76px;
+  }
+
+  .site-header nav a::after {
+    display: none;
+  }
+}
