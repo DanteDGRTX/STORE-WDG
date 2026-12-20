@@ -1,0 +1,99 @@
+/* Shared interaction styling for forms, selectors, and calls to action. */
+:root {
+  accent-color: var(--accent-red);
+}
+
+.button.primary,
+.small-button,
+.danger-button {
+  border-color: transparent;
+  background: var(--accent-gradient);
+  box-shadow: 0 8px 24px #ff37592b;
+  color: #fff;
+  transition: box-shadow .2s ease, filter .2s ease, transform .2s ease;
+}
+
+.button.primary:hover,
+.small-button:hover,
+.danger-button:hover {
+  background: var(--accent-gradient);
+  box-shadow: 0 10px 30px #ff37594a;
+  color: #fff;
+  filter: saturate(1.08) brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.button.outline,
+.icon-button {
+  border-color: #59414a;
+  background: linear-gradient(145deg, #ffffff05, #ff46640a);
+}
+
+.button.outline:hover,
+.icon-button:hover {
+  border-color: #a14b5d;
+  background: #ff466411;
+  color: #fff0f2;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+select,
+textarea {
+  border-color: #49363f;
+  background-color: #151218;
+  color: var(--text);
+  accent-color: var(--accent-red);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9c8991;
+  opacity: 1;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.search input:focus {
+  border-color: #d64a63;
+  box-shadow: 0 0 0 3px #ff46641f;
+}
+
+.search input {
+  border-color: #52343e;
+  background: linear-gradient(110deg, #17141a, #20161c);
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.search button:hover {
+  color: #ff8192;
+}
+
+.text-link,
+.source-link,
+.reset-link,
+.text-button {
+  color: #f5a2af;
+}
+
+.text-link:hover,
+.source-link:hover,
+.reset-link:hover,
+.text-button:hover {
+  color: #ffc4cc;
+}
+
+:focus-visible {
+  outline-color: #ff6b80;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button.primary,
+  .small-button,
+  .site-header nav a,
+  .search input {
+    scroll-behavior: auto;
+    transition-duration: .01ms !important;
+  }
+}
