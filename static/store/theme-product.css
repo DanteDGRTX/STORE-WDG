@@ -1,0 +1,177 @@
+/* Product detail and model technology panels. */
+.product-stage .product-spotlight {
+  border-color: #49303a;
+  background:
+    radial-gradient(ellipse at 78% 42%, #78273a38, transparent 58%),
+    linear-gradient(132deg, #211a21 0%, #19151b 53%, #141217 100%);
+  box-shadow: 0 20px 54px #06040742, inset 0 1px #ffffff08;
+}
+
+.product-stage .feature-pills span {
+  border-color: #553844;
+  background: #ff46640a;
+  color: #f2cbd2;
+}
+
+.product-stage .surface-choice {
+  border-color: #493941;
+  background: #171419;
+  color: #f2e9ec;
+  transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+}
+
+.product-stage .surface-choice:hover {
+  border-color: #b34a60;
+  background: #281820;
+}
+
+.product-stage .surface-choice.selected {
+  border-color: #ff5a73;
+  background: linear-gradient(135deg, #ff46641d, #ff466408);
+  box-shadow: inset 0 0 0 1px #ff6a7d55, 0 5px 18px #ff375915;
+}
+
+.product-stage .surface-choice.selected strong {
+  color: #ff9cab;
+}
+
+.product-stage .main-photo {
+  border: 1px solid #392830;
+  background: radial-gradient(ellipse at center, #57232e55 0%, #27191f66 48%, transparent 76%);
+}
+
+.product-stage .has-cutout .main-photo {
+  background: radial-gradient(ellipse at center, #7a263839, #26191f40 54%, transparent 76%);
+}
+
+.product-stage .thumbnails button {
+  border-color: #493741;
+  background: #19151b;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.product-stage .thumbnails button:hover,
+.product-stage .thumbnails button.active {
+  border-color: #ff6078;
+  box-shadow: 0 0 0 2px #ff466428;
+}
+
+.product-stage .purchase-panel {
+  padding: 16px;
+  border: 1px solid #3f2c35;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1e181e, #171419);
+}
+
+.product-stage .size-option span {
+  border-color: #59414a;
+  background: #171419;
+  transition: border-color .18s ease, background .18s ease, color .18s ease;
+}
+
+.product-stage .size-option input:checked + span {
+  border-color: #ff6078;
+  background: #7c283b;
+  box-shadow: 0 0 0 2px #ff466428;
+  color: white;
+}
+
+.related-brands a {
+  border-color: #513b45;
+  background: #171419;
+}
+
+.related-brands a:hover {
+  border-color: #a94c5f;
+  color: #ffd5dc;
+}
+
+.related-brands a[aria-current] {
+  border-color: #e64c67;
+  background: linear-gradient(120deg, #c8324d, #84243b);
+  box-shadow: 0 5px 16px #ff375924;
+  color: white;
+}
+
+.related-card {
+  border-color: #3f3038;
+  background: linear-gradient(120deg, #211a21, #171419);
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.related-card:hover {
+  border-color: #75404d;
+  box-shadow: 0 8px 24px #ff375910;
+}
+
+.related-photo {
+  background: radial-gradient(ellipse, #45212c 0%, #23191f 70%);
+}
+
+.related-actions a {
+  border-color: #59414a;
+}
+
+.related-actions a:hover {
+  border-color: #a94c5f;
+  background: #ff466412;
+}
+
+.model-details {
+  border-color: #4a3039;
+  background:
+    radial-gradient(ellipse at top right, #74283a44, transparent 48%),
+    linear-gradient(145deg, #211a21, #151318 70%);
+  box-shadow: 0 16px 44px #07050838, inset 0 1px #ffffff08;
+}
+
+.details-heading {
+  border-bottom-color: #43313a;
+}
+
+.details-color,
+.model-details .technology-grid > div {
+  border-color: #46343d;
+  background: linear-gradient(145deg, #251e25, #1b171d);
+}
+
+.details-index {
+  border-color: #ff64764a;
+  background: #ff466414;
+  color: #ff8e9e;
+}
+
+.details-label {
+  color: #ccabb3;
+}
+
+.details-surface {
+  border-color: #653543;
+  background: linear-gradient(150deg, #2b1b23, #1b171d 70%);
+}
+
+.details-surface .details-note {
+  border-left-color: #ff6078;
+  background: #ff46640b;
+}
+
+.details-references {
+  border-top-color: #43313a;
+}
+
+.details-references a {
+  border-color: #59414a;
+  background: #171419;
+  color: #f3dce1;
+}
+
+.details-references a:hover {
+  border-color: #cc5067;
+  color: #ff9cab;
+}
+
+@media (max-width: 600px) {
+  .product-stage .purchase-panel {
+    padding: 15px;
+  }
+}
