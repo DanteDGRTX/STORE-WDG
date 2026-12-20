@@ -1,0 +1,108 @@
+/* Catalog cards and filtering surfaces share the warmer red-black palette. */
+.product-card,
+.brand-tile,
+.filter-panel,
+.catalog-toolbar,
+.brand-spotlight {
+  border-color: #3e3038;
+  background-color: #171419;
+}
+
+.product-card {
+  background: linear-gradient(150deg, #201a20 0%, #171419 68%, #141217 100%);
+  box-shadow: 0 12px 32px #05040736;
+  transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease;
+}
+
+.product-card:hover {
+  border-color: #75404d;
+  box-shadow: 0 18px 42px #07040870, 0 0 28px #ff375910;
+  transform: translateY(-4px);
+}
+
+.card-photo {
+  background: radial-gradient(ellipse at 50% 66%, #43212c 0%, #241a20 42%, #19151b 76%);
+}
+
+.card-photo img {
+  filter: drop-shadow(0 12px 18px #09060980);
+}
+
+.favorite-button {
+  border-color: #6a414a;
+  background: #171419e8;
+  color: #f4dce1;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.favorite-button:hover,
+.favorite-button[aria-pressed="true"] {
+  background: #a92d48;
+  color: white;
+  transform: scale(1.06);
+}
+
+.brand-tile {
+  background: linear-gradient(145deg, #211a21, #171419 72%);
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.brand-tile:hover {
+  border-color: #78404d;
+  box-shadow: 0 14px 34px #ff375914;
+  transform: translateY(-3px);
+}
+
+.brand-tile::after {
+  background: radial-gradient(circle, #ff466412, transparent 68%);
+}
+
+.brand-spotlight,
+.brand-spotlight.brand-nike,
+.brand-spotlight.brand-adidas,
+.brand-spotlight.brand-puma {
+  --accent: var(--accent-red);
+  background: linear-gradient(145deg, #20171d, #151318 72%);
+  box-shadow: inset 0 1px #ffffff08;
+}
+
+.filter-panel {
+  background: linear-gradient(150deg, #201a20, #171419 72%);
+  box-shadow: 0 12px 30px #05040725;
+}
+
+.filter-panel legend,
+.results-toolbar > p strong {
+  color: #fff0f2;
+}
+
+.filter-panel .check:hover,
+.filter-panel label:hover {
+  color: #ffb0ba;
+}
+
+.filter-panel input[type="checkbox"],
+.filter-panel input[type="radio"] {
+  accent-color: var(--accent-red);
+}
+
+.results-toolbar select,
+.filter-panel select {
+  border-color: #56404a;
+  background-color: #171419;
+}
+
+.brand-tag,
+.surface-badge {
+  border-color: #6c3d49;
+  background: #29191f;
+  color: #ffc0c9;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .brand-tile,
+  .favorite-button {
+    transition-duration: .01ms !important;
+  }
+}
