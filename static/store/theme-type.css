@@ -1,0 +1,75 @@
+/* Refined type scale and restrained crimson gradients for prominent text. */
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+h1,
+.section-heading h2,
+.details-heading h2,
+.brand-explorer-heading h1,
+.brand-explorer-heading h2,
+.page-heading h1,
+.auth-story h1 {
+  letter-spacing: -.045em;
+}
+
+.campaign-copy h1,
+.campaign-copy h1 em,
+.product-stage .product-intro h1,
+.page-heading h1,
+.brand-explorer-heading h1,
+.auth-story h1 {
+  background-image: linear-gradient(115deg, #fff8fa 5%, #ffd9df 42%, #ff667f 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.campaign-copy h1 em {
+  font-weight: inherit;
+  background-image: linear-gradient(100deg, #ff385a 0%, #ff637a 64%, #ffafbb 100%);
+}
+
+.campaign-title,
+.campaign-price,
+.detail-price,
+.card-price,
+.page-heading .accent,
+.section-heading .accent {
+  background-image: linear-gradient(105deg, #fff3f5 0%, #ff9ead 48%, #ff4967 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.eyebrow,
+.gold,
+.details-label,
+.details-eyebrow,
+.brand-panel-heading .eyebrow {
+  color: var(--accent-red-light);
+}
+
+.eyebrow {
+  letter-spacing: .13em;
+}
+
+.card-body h3 a,
+.campaign-title,
+.text-link,
+.details-references a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: .22em;
+}
+
+.product-description,
+.details-heading p,
+.model-details dd,
+.muted {
+  color: var(--muted);
+}
