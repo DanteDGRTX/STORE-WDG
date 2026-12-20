@@ -1,0 +1,43 @@
+/* Night-charcoal surfaces and a shared crimson accent throughout the store. */
+:root {
+  color-scheme: dark;
+  --bg: #0a090d;
+  --panel: #171419;
+  --panel2: #211a20;
+  --line: #3a2a32;
+  --text: #f7f2f4;
+  --muted: #b7aab1;
+  --gold: #ff4664;
+  --green: #f4a3b1;
+  --accent-red: #ff3f5e;
+  --accent-red-light: #ff8495;
+  --accent-blush: #ffc3cc;
+  --accent-gradient: linear-gradient(112deg, #ff3759 0%, #ff5872 49%, #f3a0af 100%);
+  --accent-gradient-soft: linear-gradient(135deg, #24151c 0%, #171419 55%, #24151b 100%);
+  --accent-border: #693641;
+  --accent-glow: 0 10px 36px #ff37591c;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: #71414d #100d11;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 93% 9%, #57162438 0, transparent 32rem),
+    radial-gradient(ellipse at 2% 42%, #3a131f2b 0, transparent 34rem),
+    radial-gradient(ellipse at 86% 80%, #30111b21 0, transparent 31rem),
+    var(--bg);
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+::selection {
+  color: #fff8fa;
+  background: #d92d4b;
+}
+
+hr {
+  border-color: #392a32;
+}
