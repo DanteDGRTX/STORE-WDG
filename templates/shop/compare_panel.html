@@ -1,0 +1,12 @@
+{% load static %}
+<script src="{% static 'store/compare.js' %}" defer></script>
+<aside class="compare-tray" data-compare-tray hidden aria-label="Modelos para comparar">
+  <strong data-compare-count></strong>
+  <button type="button" data-compare-open>Comparar</button>
+  <button type="button" data-compare-clear>Vaciar</button>
+</aside>
+<span class="sr-only" data-compare-status role="status" aria-live="polite"></span>
+<dialog class="compare-dialog" data-compare-dialog aria-labelledby="compare-title">
+  <header><div><span class="eyebrow">TU SELECCIÓN</span><h2 id="compare-title">Comparar modelos</h2></div><button type="button" data-compare-close>Cerrar ×</button></header>
+  <div class="compare-columns" data-compare-columns></div>
+</dialog>

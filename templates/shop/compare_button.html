@@ -1,0 +1,5 @@
+{% load store_tags %}
+<button type="button" class="compare-toggle" hidden data-compare-toggle
+        data-id="{{ item.slug }}" data-name="{{ item.name }}" data-brand="{{ item.get_brand_display }}"
+        data-price="{{ item.full_price|pen }}" data-url="{{ item_url }}" data-photo="{{ item_photo|default:'' }}"
+        data-surface="{{ item_surface }}" aria-pressed="false"><span aria-hidden="true">＋</span> <span data-compare-label>Comparar modelo</span></button>

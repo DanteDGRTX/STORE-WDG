@@ -96,6 +96,7 @@
         {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
         <button class="favorite-text">{% include 'shop/icon.html' with icon='heart' %}{% if product.pk in favorite_ids %}Guardado en favoritos{% else %}Guardar en favoritos{% endif %}</button>
       </form>
+      {% include 'shop/compare_button.html' with item=product item_url=request.get_full_path item_photo=gallery.0 item_surface=selected_surface_code %}
       <p class="spotlight-security">{% include 'shop/icon.html' with icon='shield' %}Pago simulado, sin datos de tarjetas reales.</p>
     </div>
   </section>

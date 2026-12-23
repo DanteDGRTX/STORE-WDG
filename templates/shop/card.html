@@ -21,5 +21,7 @@
     <p class="muted card-note">Bajo pedido · Catálogo de demostración</p>
     <div class="card-price">{{ p.full_price|pen }} <small>pago completo</small></div>
     <a class="button outline full-width" href="{% if p.card_url %}{{ p.card_url }}{% else %}{% url 'product' p.slug %}{% endif %}">Elegir talla</a>
+    {% url 'product' p.slug as default_product_url %}
+    {% include 'shop/compare_button.html' with item=p item_url=p.card_url|default:default_product_url item_photo=p.card_photo|default:p.photo item_surface=p.card_surface|default:p.surface %}
   </div>
 </article>
