@@ -2,7 +2,7 @@
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
 {% block main_class %}product-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><link rel="stylesheet" href="{% static 'store/product-sections.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script><script src="{% static 'store/recent-models.js' %}" defer></script>{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><link rel="stylesheet" href="{% static 'store/product-sections.css' %}"><link rel="stylesheet" href="{% static 'store/size-guide.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script><script src="{% static 'store/recent-models.js' %}" defer></script>{% endblock %}
 {% block content %}
 <span hidden data-recent-product data-id="{{ product.slug }}" data-name="{{ product.name }}" data-brand="{{ product.get_brand_display }}" data-price="{{ product.full_price|pen }}" data-url="{{ request.get_full_path }}" data-photo="{{ gallery.0|default:'' }}"></span>
 <nav class="breadcrumb" aria-label="Ruta">
@@ -84,6 +84,7 @@
           </label>
           {% endfor %}
         </fieldset>
+        {% include 'shop/size_guide.html' %}
         <div class="purchase-options">
           <p class="stock-note">{% if product.needs_review %}Modelo en revisión.{% else %}Bajo pedido · Stock simulado{% endif %}</p>
           <label class="quantity-label">Cantidad<select name="quantity"><option>1</option><option>2</option><option>3</option></select></label>
