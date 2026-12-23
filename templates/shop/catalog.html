@@ -2,7 +2,7 @@
 {% load static %}
 {% block title %}Catálogo · Willyam Store{% endblock %}
 {% block main_class %}catalog-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/catalog-layout.css' %}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/catalog-layout.css' %}"><link rel="stylesheet" href="{% static 'store/catalog-filters.css' %}">{% endblock %}
 {% block content %}
 <div class="page-heading">
   <span class="eyebrow">NIKE · ADIDAS · PUMA</span>
@@ -47,6 +47,13 @@
     <a class="reset-link" href="{% url 'catalog' %}">Limpiar filtros</a>
   </form>
   <div class="catalog-results">
+    {% if active_filters %}
+    <nav class="active-filters" aria-label="Filtros activos">
+      <span>Filtros activos</span>
+      {% for filter in active_filters %}<a href="{{ filter.url }}" aria-label="Quitar {{ filter.label }}">{{ filter.label }} <span aria-hidden="true">×</span></a>{% endfor %}
+      <a class="clear-filters" href="{% url 'catalog' %}">Limpiar todos</a>
+    </nav>
+    {% endif %}
     <div class="results-toolbar">
       <p><strong>{{ page.paginator.count }}</strong> modelos encontrados{% if q %} para “{{ q }}”{% endif %}</p>
       <form method="get">

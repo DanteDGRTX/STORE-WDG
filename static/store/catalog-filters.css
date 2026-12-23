@@ -1,0 +1,23 @@
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+.active-filters > span { margin-right: 4px; color: var(--muted); font-size: 13px; font-weight: 650; }
+.active-filters a {
+  padding: 5px 11px;
+  border: 1px solid #653743;
+  border-radius: 999px;
+  background: #ff466414;
+  color: var(--accent-blush);
+  font-size: 13px;
+}
+.active-filters a span { margin-left: 4px; font-size: 16px; }
+.active-filters .clear-filters { border-color: transparent; background: transparent; text-decoration: underline; }

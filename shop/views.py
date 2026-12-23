@@ -26,6 +26,7 @@ from .security import client_ip
 from .surfaces import SURFACE_CHOICES,SURFACE_SOURCES,surface_details,surface_guide
 from .model_details import model_details
 from .catalog_display import available_variants,prepare_cards
+from .catalog_filters import active_filter_links
 from .brand_explorer import brand_collections
 from .home_campaigns import home_campaigns
 
@@ -85,7 +86,7 @@ def catalog(request):
     prepare_cards(page.object_list,surfaces,match_variants)
     querydict=request.GET.copy(); querydict.pop('pagina',None)
     surface_options=[{'code':code,'label':label,'description':surface_details(code),'count':surface_counts.get(code,0)} for code,label in SURFACE_CHOICES]
-    return render(request,'shop/catalog.html',{'page':page,'q':query,'brands':brands,'surfaces':surfaces,'size':size,'sort':order,'querystring':querydict.urlencode(),'all_brands':Product.BRANDS,'size_options':range(39,46),'surface_options':surface_options})
+    return render(request,'shop/catalog.html',{'page':page,'q':query,'brands':brands,'surfaces':surfaces,'size':size,'sort':order,'querystring':querydict.urlencode(),'all_brands':Product.BRANDS,'size_options':range(39,46),'surface_options':surface_options,'active_filters':active_filter_links(request.GET)})
 def product(request,slug):
     p=get_object_or_404(Product.objects.prefetch_related('photos','variants','surface_variants'),slug=slug,active=True)
     surface_options=list(p.surface_variants.all())
