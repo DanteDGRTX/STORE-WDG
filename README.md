@@ -16,7 +16,7 @@
 
 ## La experiencia
 
-Zapatillas Willyam Store reúne 60 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina azul noche, paneles gris azulado, texto blanco y detalles luminosos, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de marca y tipo de suela. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
+Zapatillas Willyam Store reúne 60 modelos de chimpunes Nike, Adidas y Puma. Su identidad combina negro carbón, tonos carmesí y títulos con degradados, con el balón y el emblema ZWS del logo original. La ficha muestra el modelo seleccionado en un panel grande y los demás en una lista lateral con filtros de marca y tipo de suela. En celular, esa lista aparece debajo del producto. El catálogo y el proceso de compra también se adaptan a cada pantalla.
 
 ![Ficha de Nike Mercurial CR7 Born Leader con fotografías transparentes](docs/assets/product-desktop.png)
 
@@ -54,6 +54,8 @@ Cada ficha incluye galería, descripción, tecnologías, referencia del modelo, 
 La segunda oleada se define en [second_wave.py](shop/second_wave.py). El [registro de imágenes](catalog/second-wave-assets.json) conserva el nombre de origen y la huella de cada archivo. Para repetir la importación de los PNG desde su carpeta original, ejecuta `python -m scripts.import_second_wave "ruta/a/SEGUNDA OLEADA"` desde la raíz del proyecto. Después ejecuta `python manage.py seed_catalog` para cargar los modelos sin sobrescribir precios existentes.
 
 El inicio ahora presenta un carrusel con tres campañas de Nike, adidas y PUMA. Cambia automáticamente cada 30 segundos. Sus controles permiten avanzar, elegir una imagen o pausar la rotación. En la pantalla pequeña, las imágenes y los botones se reorganizan para mantener legibles los nombres y los enlaces.
+
+El inicio incluye accesos al catálogo por tipo de cancha y una sección con los últimos seis modelos visitados. En el catálogo puedes quitar filtros individuales, elegir vista de lista o cuadrícula y comparar hasta tres modelos. Las fichas ofrecen un visor de fotos, enlaces a sus secciones y una guía ilustrada para medir el pie. La vista, la comparación y el historial se guardan en el navegador; el historial se puede limpiar desde el inicio.
 
 La guía de superficies distingue FG para césped natural firme, AG para césped artificial, TF para turf de césped corto e IN para superficies interiores lisas. FG/AG se muestra solo cuando el modelo está identificado para ambas superficies. Consulta las guías de [adidas Soccer](https://www.adidas.com/us/soccer), [Turf Cleats](https://www.adidas.com/us/cleats-turf) y [Indoor Soccer Shoes](https://www.adidas.com/us/soccer-shoes-indoor). La compatibilidad de cada variante se registra en su modelo y no se infiere a partir de la marca.
 
