@@ -2,7 +2,7 @@
 {% load static %}
 {% block title %}Catálogo · Willyam Store{% endblock %}
 {% block main_class %}catalog-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/catalog-layout.css' %}"><link rel="stylesheet" href="{% static 'store/catalog-filters.css' %}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/catalog-layout.css' %}"><link rel="stylesheet" href="{% static 'store/catalog-filters.css' %}"><link rel="stylesheet" href="{% static 'store/catalog-view.css' %}"><script src="{% static 'store/catalog-view.js' %}" defer></script>{% endblock %}
 {% block content %}
 <div class="page-heading">
   <span class="eyebrow">NIKE · ADIDAS · PUMA</span>
@@ -75,7 +75,12 @@
         <noscript><button class="button outline">Ordenar</button></noscript>
       </form>
     </div>
-    <div class="product-grid catalog-grid">
+    <div class="catalog-view-controls" data-view-controls hidden>
+      <span>Vista</span>
+      <button type="button" data-view="grid" aria-pressed="true">Cuadrícula</button>
+      <button type="button" data-view="list" aria-pressed="false">Lista</button>
+    </div>
+    <div class="product-grid catalog-grid" data-catalog-grid>
       {% for p in page %}{% include 'shop/card.html' %}
       {% empty %}
       <div class="empty-state">
