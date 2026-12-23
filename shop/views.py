@@ -49,7 +49,8 @@ def staff_required(view):
     return wrapper
 def home(request):
     products=Product.objects.filter(active=True).prefetch_related('photos')
-    return render(request,'shop/home.html',{'campaigns':home_campaigns(products),'products':products.filter(featured=True)[:8],'brand_groups':brand_collections()})
+    surfaces=[{'code':code,'label':label,'description':surface_details(code)} for code,label in SURFACE_CHOICES]
+    return render(request,'shop/home.html',{'campaigns':home_campaigns(products),'products':products.filter(featured=True)[:8],'brand_groups':brand_collections(),'surface_shortcuts':surfaces})
 def catalog(request):
     products=Product.objects.filter(active=True)
     query=request.GET.get('q','').strip()[:120]
