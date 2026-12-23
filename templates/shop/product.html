@@ -2,12 +2,18 @@
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
 {% block main_class %}product-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script>{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><link rel="stylesheet" href="{% static 'store/product-sections.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script>{% endblock %}
 {% block content %}
 <nav class="breadcrumb" aria-label="Ruta">
   <a href="{% url 'catalog' %}">Calzado</a><span>/</span>
   <a href="{% url 'catalog' %}?marca={{ product.brand }}">{{ product.get_brand_display }}</a><span>/</span>
   <span>{{ product.series }}</span>
+</nav>
+<nav class="product-sections" aria-label="Secciones del modelo">
+  <a href="#product-stage">Modelo y talla</a>
+  <a href="#detalles-modelo">Tecnologías y suela</a>
+  <a href="#modalidades">Modalidades</a>
+  <a href="#opiniones">Opiniones</a>
 </nav>
 <div class="product-stage" id="product-stage">
   <section class="product-detail product-spotlight" aria-labelledby="selected-product-name">
@@ -127,7 +133,7 @@
   </aside>
 </div>
 {% include 'shop/model_details.html' %}
-<section class="product-plans">
+<section class="product-plans" id="modalidades">
   <div class="section-heading"><div><span class="eyebrow">ELIGE TU MODALIDAD</span><h2>El precio total, siempre claro</h2></div></div>
   <div class="plans-grid">
     {% for plan in plans %}
@@ -140,7 +146,7 @@
   </div>
   <p class="muted">Importes ilustrativos. El total definitivo de la simulación se confirma en el checkout.</p>
 </section>
-<section class="reviews">
+<section class="reviews" id="opiniones">
   <h2>Opiniones de compradores</h2>
   {% for review in reviews %}
   <article class="review"><strong>{{ review.user.first_name }} · {{ review.rating }}/5</strong><p>{{ review.comment }}</p><small>{{ review.created_at|date:'d/m/Y' }}</small></article>

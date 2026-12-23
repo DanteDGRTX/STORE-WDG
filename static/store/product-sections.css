@@ -1,0 +1,22 @@
+.product-sections {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 3px 0 8px;
+  scrollbar-width: thin;
+}
+.product-sections a {
+  flex: 0 0 auto;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+}
+.product-sections a:hover, .product-sections a:focus-visible {
+  border-color: var(--accent-red);
+  color: var(--accent-blush);
+}
+#product-stage, #detalles-modelo, #modalidades, #opiniones { scroll-margin-top: 20px; }
