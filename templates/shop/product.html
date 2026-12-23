@@ -2,8 +2,9 @@
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
 {% block main_class %}product-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><link rel="stylesheet" href="{% static 'store/product-sections.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script>{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><link rel="stylesheet" href="{% static 'store/product-sections.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script><script src="{% static 'store/recent-models.js' %}" defer></script>{% endblock %}
 {% block content %}
+<span hidden data-recent-product data-id="{{ product.slug }}" data-name="{{ product.name }}" data-brand="{{ product.get_brand_display }}" data-price="{{ product.full_price|pen }}" data-url="{{ request.get_full_path }}" data-photo="{{ gallery.0|default:'' }}"></span>
 <nav class="breadcrumb" aria-label="Ruta">
   <a href="{% url 'catalog' %}">Calzado</a><span>/</span>
   <a href="{% url 'catalog' %}?marca={{ product.brand }}">{{ product.get_brand_display }}</a><span>/</span>

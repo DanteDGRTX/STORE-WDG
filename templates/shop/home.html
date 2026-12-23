@@ -4,6 +4,7 @@
 {% block extra_head %}
 <link rel="stylesheet" href="{% static 'store/home-campaign.css' %}">
 <link rel="stylesheet" href="{% static 'store/surface-shortcuts.css' %}">
+<script src="{% static 'store/recent-models.js' %}" defer></script>
 <script src="{% static 'store/home-campaign.js' %}" defer></script>
 {% endblock %}
 
@@ -78,6 +79,10 @@
 </section>
 
 {% include 'shop/home_brands.html' %}
+<section class="recent-models" data-recent-section hidden aria-labelledby="recent-title">
+  <div class="section-heading"><div><span class="eyebrow">TU RECORRIDO</span><h2 id="recent-title">Vistos recientemente</h2></div><button type="button" class="text-button" data-recent-clear>Limpiar historial</button></div>
+  <div class="recent-model-grid" data-recent-grid></div>
+</section>
 <section class="surface-shortcuts" aria-labelledby="surface-shortcuts-title">
   <div class="section-heading">
     <div><span class="eyebrow">GUÍA DE CANCHAS</span><h2 id="surface-shortcuts-title">Encuentra tu suela</h2></div>
