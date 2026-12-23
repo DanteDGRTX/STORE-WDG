@@ -2,7 +2,7 @@
 {% load static store_tags %}
 {% block title %}{{ product.name }} · Willyam Store{% endblock %}
 {% block main_class %}product-page{% endblock %}
-{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}">{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'store/product.css' %}"><link rel="stylesheet" href="{% static 'store/model-details.css' %}"><link rel="stylesheet" href="{% static 'store/gallery-zoom.css' %}"><script src="{% static 'store/gallery-zoom.js' %}" defer></script>{% endblock %}
 {% block content %}
 <nav class="breadcrumb" aria-label="Ruta">
   <a href="{% url 'catalog' %}">Calzado</a><span>/</span>
@@ -45,6 +45,16 @@
       <div class="main-photo">
         <img id="main-photo" src="{% if hero_cutout %}{% static 'store/hero-nemeziz.png' %}{% else %}{{ gallery.0 }}{% endif %}" alt="{{ product.name }}" width="1000" height="800">
       </div>
+      <button class="gallery-zoom-button" type="button" data-zoom-open hidden>Ampliar fotografía <span aria-hidden="true">↗</span></button>
+      <dialog class="gallery-zoom" data-zoom-dialog aria-label="Fotografía ampliada de {{ product.name }}">
+        <div class="gallery-zoom-toolbar"><strong>{{ product.name }}</strong><button type="button" data-zoom-close aria-label="Cerrar fotografía">Cerrar ×</button></div>
+        <img data-zoom-image alt="{{ product.name }}">
+        <div class="gallery-zoom-navigation">
+          <button type="button" data-zoom-prev aria-label="Fotografía anterior">← Anterior</button>
+          <span data-zoom-count aria-live="polite"></span>
+          <button type="button" data-zoom-next aria-label="Fotografía siguiente">Siguiente →</button>
+        </div>
+      </dialog>
       <div class="thumbnails" aria-label="Galería de fotografías">
         {% for photo in gallery %}
         <button type="button" data-gallery="{{ photo }}" aria-label="Ver fotografía {{ forloop.counter }} de {{ product.name }}" class="{% if forloop.first %}active{% endif %}">
